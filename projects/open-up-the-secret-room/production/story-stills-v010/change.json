@@ -1,0 +1,87 @@
+{
+  "date": "2026-11-28",
+  "fps": 24,
+  "masterStartFrame": 2242,
+  "masterEndFrameExclusive": 2923,
+  "frames": 681,
+  "note": "Seven approved animated society shots with listening still bookends. Timing unchanged. Provider sound excluded; song master aligned exactly. City clip reversed after trimming original.",
+  "selections": [
+    {
+      "id": "L3-I148",
+      "startFrame": 2295,
+      "endFrameExclusive": 2348,
+      "frames": 53,
+      "videoSource": "generated/kling-tests/colony-push-v001/colony-push-original-1080p.mp4",
+      "videoEdit": {
+        "sourceInFrame": 24,
+        "reverse": false
+      }
+    },
+    {
+      "id": "L3-I149",
+      "startFrame": 2348,
+      "endFrameExclusive": 2463,
+      "frames": 115,
+      "videoSource": "generated/kling-tests/cooperation-v003/cooperation-original-1080p.mp4",
+      "videoEdit": {
+        "sourceInFrame": 24,
+        "reverse": false
+      }
+    },
+    {
+      "id": "L3-I151",
+      "startFrame": 2463,
+      "endFrameExclusive": 2522,
+      "frames": 59,
+      "videoSource": "generated/kling-tests/distinct-roles-v001/distinct-roles-original-1080p.mp4",
+      "videoEdit": {
+        "sourceInFrame": 62,
+        "reverse": false
+      }
+    },
+    {
+      "id": "L3-I152",
+      "startFrame": 2522,
+      "endFrameExclusive": 2618,
+      "frames": 96,
+      "videoSource": "generated/kling-tests/shared-network-v001/shared-network-original-1080p.mp4",
+      "videoEdit": {
+        "sourceInFrame": 12,
+        "reverse": false
+      }
+    },
+    {
+      "id": "L3-I153",
+      "startFrame": 2618,
+      "endFrameExclusive": 2701,
+      "frames": 83,
+      "videoSource": "generated/kling-tests/stores-v001/stores-original-1080p.mp4",
+      "videoEdit": {
+        "sourceInFrame": 30,
+        "reverse": false
+      }
+    },
+    {
+      "id": "L8-I159",
+      "startFrame": 2701,
+      "endFrameExclusive": 2787,
+      "frames": 86,
+      "videoSource": "generated/kling-tests/hidden-city-v001/hidden-city-inward-original-1080p.mp4",
+      "videoEdit": {
+        "sourceInFrame": 24,
+        "reverse": true
+      }
+    },
+    {
+      "id": "L3-I154",
+      "startFrame": 2787,
+      "endFrameExclusive": 2877,
+      "frames": 90,
+      "videoSource": "generated/kling-tests/hidden-exterior-v001/hidden-exterior-original-1080p.mp4",
+      "videoEdit": {
+        "sourceInFrame": 36,
+        "reverse": false
+      }
+    }
+  ]
+}

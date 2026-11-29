@@ -1,0 +1,17 @@
+{
+  "date": "2026-11-28",
+  "change": "Replace18-frame dissolve with24-frame left-to-right feathered wipe; 30percent frame-width smooth blending band, stationary images.",
+  "pureDepartureFrames": [
+    2923,
+    2932
+  ],
+  "wipeFrames": [
+    2932,
+    2956
+  ],
+  "firstPureLaterFrame": 2956,
+  "fps": 24,
+  "timingUnchanged": true,
+  "previousComparison": "terminal-transition/v001",
+  "status": "pending user review"
+}

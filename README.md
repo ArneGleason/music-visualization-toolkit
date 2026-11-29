@@ -4,7 +4,7 @@
 
 | Project | Checkpoint |
 | --- | --- |
-| [Open Up the Secret Room](projects/open-up-the-secret-room/CONTINUE-HERE.md) | Checkpoint2026-11-27: all stills through160, scripts and notes backed up; v009 timing through2:01.792. Restore media from the project release manifest; rendered previews are reproducible. |
+| [Open Up the Secret Room](projects/open-up-the-secret-room/CONTINUE-HERE.md) | Full animatic v014 through Council request:43 shots,2:25.625. Image222 selected for trial; arm perspective remains a second-pass concern. Public checkpoint2026-11-28 includes stills through222 and source media; assembled previews excluded. |
 
 See [project workflow](docs/PROJECT_WORKFLOW.md) for handoff and retention.
 

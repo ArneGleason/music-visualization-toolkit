@@ -1,0 +1,67 @@
+{
+  "status": "user approved camera/world-building test; retained for edit selection",
+  "date": "2026-11-28",
+  "shotId": "L3-I148",
+  "lyric": "L22 Hear the story of the family",
+  "route": "Kling browser Omni reference",
+  "model": "Kling 4.0",
+  "durationRequested": 5,
+  "resolution": "1080p",
+  "aspectRatio": "16:9",
+  "outputs": 1,
+  "creditsDisplayed": 75,
+  "balanceBefore": 743,
+  "balanceAfter": 678,
+  "observedBalanceDifference": 65,
+  "costNote": "Button quoted75; visible account balance changed by65. Actual per-task billing not independently confirmed.",
+  "images": [
+    "generated/storyboard/society-moon-establishing-v001/image-158.png",
+    "generated/character-development/society-ant-reference-v001/image-161.png",
+    "generated/references/society-architecture-reference-v001/image-162.png"
+  ],
+  "prompt": "production/colony-push-kling-v001/motion.prompt.txt",
+  "page": "https://kling.ai/app/creations/grid?ac=1&designerRouteName=all-tools&project=927884373590937657&slotId=955656799439437857&materialId=327846336314013",
+  "edit": {
+    "startFrame": 2295,
+    "endFrameExclusive": 2348,
+    "fps": 24,
+    "frames": 53,
+    "provisionalSourceIn": 1.0,
+    "provisionalSourceOut": 3.2083333333333335,
+    "leadInSeconds": 1,
+    "leadOutSeconds": 1.7916666666666667,
+    "actualSourceFrames": 121,
+    "actualLeadOutFramesForProvisionalTrim": 44
+  },
+  "submission": "One click after verifying references158/161/162 and5s1080p16:9oneoutput. Queued card and Generate1 observed. No retry.",
+  "review": "Sampled frames show full moon opening, substantial rapid move into central hall around1.5\u20132.5s, and active workshop by~3s. Walking foreground ants and worktable activity visible; style broadly retains paper/watercolor/ink. Close interior is reinterpreted around reference162C, not proof of continuous geometric fidelity. Arm/hand continuity needs motion review. Output includes audio stream despite no-dialogue/music direction; do not use generated audio in musical edit. No canonical shot replacement. Enlarged4.2s frame confirms a limitation: several ants simplify toward two-arm silhouettes, and fine ink/paper texture becomes smoother at close range. Camera/scene test succeeds more than anatomy fidelity.",
+  "materialId": "327846336314013",
+  "slotId": "955656799439437857",
+  "downloadUrl": "https://v15-kling.klingai.com/klingai-stream-sgp/kling/download/original-MzI3ODQ2MzM2MzE0MDEzNDQ1NDY5MDI1?x-kcdn-pid=112372",
+  "source": "generated/kling-tests/colony-push-v001/colony-push-original-1080p.mp4",
+  "sourceSHA256": "c805f69ae42272e5c543dc39d23f5ab1fe1c433e80e657660165e465f27a3a9f",
+  "bytes": 20953212,
+  "probe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_type": "audio",
+        "r_frame_rate": "0/0",
+        "nb_frames": "219"
+      },
+      {
+        "codec_type": "video",
+        "width": 1920,
+        "height": 1080,
+        "r_frame_rate": "24/1",
+        "nb_frames": "121"
+      }
+    ],
+    "format": {
+      "duration": "5.041667"
+    }
+  },
+  "downloadNote": "Browser original-download navigation blocked by client; saved same UI-observed provider original URL directly and verified video. Blob-player download unavailable.",
+  "userReview": "User says came out much better than imagined and references built the close world effectively. Requests energetic camera/action for subsequent shots."
+}

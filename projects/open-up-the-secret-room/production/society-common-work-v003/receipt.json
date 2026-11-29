@@ -1,0 +1,13 @@
+{
+  "label": "Image 163",
+  "tool": "built-in image_gen",
+  "source": "/Users/arnegleason/.codex/generated_images/01a213d6-5dc3-7223-bfcc-c98aad91d8a8/exec-2cca3ba4-eeb6-4d06-94a2-b5220c418f92.png",
+  "output": "generated/storyboard/society-common-work-v003/image-163.png",
+  "references": [
+    "generated/storyboard/society-common-work-v002/image-157.png"
+  ],
+  "prompt": "production/society-common-work-v003/image-163.prompt.txt",
+  "status": "rejected: antennae coherent but wrong orientation for tilted head",
+  "review": "Two separate continuous antennae rooted in center head; four center arms still visible. Rest of scene composition retained.",
+  "userReview": "Antennae symmetric to frame rather than oriented with head; one appears rooted near nose."
+}

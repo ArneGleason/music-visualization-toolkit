@@ -1,0 +1,84 @@
+{
+  "date": "2026-11-28",
+  "fps": 24,
+  "totalFrames": 3495,
+  "previousTotalFrames": 3113,
+  "previousShotsUnchanged": 34,
+  "newShotCount": 43,
+  "status": "pending full animatic review",
+  "newTiming": [
+    {
+      "id": "L9-I192",
+      "imageLabel": "Image 192",
+      "startFrame": 2956,
+      "endFrameExclusive": 2968,
+      "frames": 12,
+      "reviewDirection": "Settle after the one-second time-passage wipe; Harper has already accessed the small terminal."
+    },
+    {
+      "id": "L10-I194",
+      "imageLabel": "Image 194",
+      "startFrame": 2968,
+      "endFrameExclusive": 3004,
+      "frames": 36,
+      "reviewDirection": "Harper studies the entrance diagram. Hacking access is already established; no typing montage."
+    },
+    {
+      "id": "L10-I31",
+      "imageLabel": "Image 31",
+      "startFrame": 3004,
+      "endFrameExclusive": 3019,
+      "frames": 15,
+      "reviewDirection": "Brief visual recall of the exposed entrance, NOT a present-day concealment shutdown."
+    },
+    {
+      "id": "L10-I195",
+      "imageLabel": "Image 195",
+      "startFrame": 3019,
+      "endFrameExclusive": 3113,
+      "frames": 94,
+      "reviewDirection": "Taffy joins Harper at the terminal. She quietly explains the available exit control without activating it."
+    },
+    {
+      "id": "L10-I196",
+      "imageLabel": "Image 196",
+      "startFrame": 3113,
+      "endFrameExclusive": 3177,
+      "frames": 64,
+      "reviewDirection": "SCREEN SIMULATION: concealment could be removed, exposing their hosts. The real entrance remains hidden."
+    },
+    {
+      "id": "L10-I197",
+      "imageLabel": "Image 197",
+      "startFrame": 3177,
+      "endFrameExclusive": 3303,
+      "frames": 126,
+      "reviewDirection": "Harper pauses with her hand withdrawn; Taffy looks to her. This is discovery, not the later deliberate refusal."
+    },
+    {
+      "id": "L11-I200",
+      "imageLabel": "Image 200",
+      "startFrame": 3303,
+      "endFrameExclusive": 3385,
+      "frames": 82,
+      "reviewDirection": "Historian alone beckons from behind. Both startle; it is unclear whether he saw the screen. No guard in this shot."
+    },
+    {
+      "id": "L12-I216",
+      "imageLabel": "Image 216",
+      "startFrame": 3385,
+      "endFrameExclusive": 3421,
+      "frames": 36,
+      "reviewDirection": "Direct cut to the shared Council chamber. Historian introduces the pair; no corridor travel."
+    },
+    {
+      "id": "L12-I222",
+      "imageLabel": "Image 222",
+      "startFrame": 3421,
+      "endFrameExclusive": 3495,
+      "frames": 74,
+      "reviewDirection": "Harper indicates their current ochre moon, then the blue destination; Taffy hangs back. Selected trial still; pointing-arm perspective remains a second-pass concern."
+    }
+  ],
+  "preserved": "Existing society six-frame centered dissolves, source clips/trims, and 24-frame feathered time-passage wipe."
+}

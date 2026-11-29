@@ -1,0 +1,15 @@
+{
+  "label": "Image 171",
+  "tool": "built-in image_gen",
+  "source": "/Users/arnegleason/.codex/generated_images/01a213d6-5dc3-7223-bfcc-c98aad91d8a8/exec-ea442143-1c80-4b28-843a-46452ee056fe.png",
+  "output": "generated/storyboard/society-distinct-roles-v003/image-171.png",
+  "references": [
+    "generated/storyboard/society-distinct-roles-v002/image-151.png",
+    "generated/character-development/society-ant-reference-v005/image-169.png"
+  ],
+  "prompt": "production/society-distinct-roles-v003/image-171.prompt.txt",
+  "shotId": "L3-I151",
+  "status": "flagged for repair; not approved for Kling",
+  "review": "Right workspace now cubes and tetrahedra with four visible working arms. Palette and room arrangement retained. Anatomy not fully solved: leftmost table worker, center pointing researcher and instrument operator still have only three clearly readable arms; telescope-to-head contact remains questionable. No automatic retry.",
+  "followupReview": "Close comparison of151,169 and171:171 has a floating far antenna on all five heads; root ends above crown.151 already had ambiguous crossed/triangular root geometry.169 B/C clearly anchored; A anchored but overlapping shafts remain a less clear example. Inference: edit may have inherited151 geometry and removed root connections instead of redrawing; cannot prove model cause. Far-left eye/head is muddled; eyes remain visible on sail sculptor, central researcher, instrument operator and solids worker in enlarged crops. Three-arm readability remains on far-left and two central workers. User accepts rightmost four-arm pose; preserve it. No generation requested in this review. Next repair should use169 B/C close-ups as head authority and distinguish near/far rooted antennae; preserve rightmost body pose and devices."
+}

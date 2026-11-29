@@ -1,0 +1,116 @@
+{
+  "format": "musical-anchors-v1",
+  "id": "story-stills-v014",
+  "promptLock": "TA REMAINDER LOCK v036: Realistic illustrated cinematic desert-colony caper; dimensional natural faces and material detail, not Disney or photoreal live action. Approved direct character references govern identity; Harper retains her established short hair and outfit; Taffy is portly with full cheeks and large rounded ears. Humanoid hands have four fingers plus one thumb and natural wrists. Scrapper is kind beaked ant alien with four arms, two bare clawed legs, metallic-knit sleeveless top, separate teal wrap and canvas powered-tool belt. Private guards wear cream uniforms and cobalt armor. Ship is the approved broad ivory/teal Harrier motorhome, stubby wings, one fin, four side vector nozzles, fixed recessed forward nose radar and missing machinery covers. No external radar dish or pre-Harrier twin engine pods. Clean landscape16:9 single starter frame, no titles, borders, rulers, readable Earth text or montage. Depict the setup just before action; all necessary visible participants and props already present, no duplicated characters or future outcomes prematurely enacted. END LOCK.",
+  "endAnchor": "line-038:start",
+  "shots": [
+    {
+      "id": "L9-I192",
+      "sceneId": "L9",
+      "startAnchor": "line-032:start",
+      "title": "A little later — Harper investigates",
+      "description": "Settle after the one-second time-passage wipe; Harper has already accessed the small terminal.",
+      "reviewDirection": "Settle after the one-second time-passage wipe; Harper has already accessed the small terminal.",
+      "starterImage": "generated/storyboard/terminal-later-v001/image-192.png",
+      "imageLabel": "Image 192",
+      "status": "animatic_still_review",
+      "animaticTreatment": "static_hold"
+    },
+    {
+      "id": "L10-I194",
+      "sceneId": "L10",
+      "startAnchor": "72.4.119",
+      "title": "A familiar entrance on the screen",
+      "description": "Harper studies the entrance diagram. Hacking access is already established; no typing montage.",
+      "reviewDirection": "Harper studies the entrance diagram. Hacking access is already established; no typing montage.",
+      "starterImage": "generated/storyboard/terminal-close-v002/image-194.png",
+      "imageLabel": "Image 194",
+      "status": "animatic_still_review",
+      "animaticTreatment": "static_hold"
+    },
+    {
+      "id": "L10-I31",
+      "sceneId": "L10",
+      "startAnchor": "line-033:start",
+      "title": "Recognizing the entrance",
+      "description": "Brief visual recall of the exposed entrance, NOT a present-day concealment shutdown.",
+      "reviewDirection": "Brief visual recall of the exposed entrance, NOT a present-day concealment shutdown.",
+      "starterImage": "generated/storyboard/crater-exterior-v004/image-31.png",
+      "imageLabel": "Image 31",
+      "status": "animatic_still_review",
+      "animaticTreatment": "static_hold"
+    },
+    {
+      "id": "L10-I195",
+      "sceneId": "L10",
+      "startAnchor": "73.4.844",
+      "title": "A possible way out",
+      "description": "Taffy joins Harper at the terminal. She quietly explains the available exit control without activating it.",
+      "reviewDirection": "Taffy joins Harper at the terminal. She quietly explains the available exit control without activating it.",
+      "starterImage": "generated/storyboard/terminal-explanation-v001/image-195.png",
+      "imageLabel": "Image 195",
+      "status": "animatic_still_review",
+      "animaticTreatment": "static_hold"
+    },
+    {
+      "id": "L10-I196",
+      "sceneId": "L10",
+      "startAnchor": "line-034:start",
+      "title": "What opening it would expose",
+      "description": "SCREEN SIMULATION: concealment could be removed, exposing their hosts. The real entrance remains hidden.",
+      "reviewDirection": "SCREEN SIMULATION: concealment could be removed, exposing their hosts. The real entrance remains hidden.",
+      "starterImage": "generated/storyboard/terminal-insert-v001/image-196.png",
+      "imageLabel": "Image 196",
+      "status": "animatic_still_review",
+      "animaticTreatment": "static_hold"
+    },
+    {
+      "id": "L10-I197",
+      "sceneId": "L10",
+      "startAnchor": "line-035:start",
+      "title": "Harper recognizes the consequence",
+      "description": "Harper pauses with her hand withdrawn; Taffy looks to her. This is discovery, not the later deliberate refusal.",
+      "reviewDirection": "Harper pauses with her hand withdrawn; Taffy looks to her. This is discovery, not the later deliberate refusal.",
+      "starterImage": "generated/storyboard/terminal-reaction-v001/image-197.png",
+      "imageLabel": "Image 197",
+      "status": "animatic_still_review",
+      "animaticTreatment": "static_hold"
+    },
+    {
+      "id": "L11-I200",
+      "sceneId": "L11",
+      "startAnchor": "line-036:start",
+      "title": "The historian interrupts",
+      "description": "Historian alone beckons from behind. Both startle; it is unclear whether he saw the screen. No guard in this shot.",
+      "reviewDirection": "Historian alone beckons from behind. Both startle; it is unclear whether he saw the screen. No guard in this shot.",
+      "starterImage": "generated/storyboard/historian-summons-v003/image-200.png",
+      "imageLabel": "Image 200",
+      "status": "animatic_still_review",
+      "animaticTreatment": "static_hold"
+    },
+    {
+      "id": "L12-I216",
+      "sceneId": "L12",
+      "startAnchor": "line-037:start",
+      "title": "Before the Council of Three",
+      "description": "Direct cut to the shared Council chamber. Historian introduces the pair; no corridor travel.",
+      "reviewDirection": "Direct cut to the shared Council chamber. Historian introduces the pair; no corridor travel.",
+      "starterImage": "generated/storyboard/council-arrival-v010/image-216.png",
+      "imageLabel": "Image 216",
+      "status": "animatic_still_review",
+      "animaticTreatment": "static_hold"
+    },
+    {
+      "id": "L12-I222",
+      "sceneId": "L12",
+      "startAnchor": "83.2.23",
+      "title": "We are still here — asking for passage",
+      "description": "Harper indicates their current ochre moon, then the blue destination; Taffy hangs back. Selected trial still; pointing-arm perspective remains a second-pass concern.",
+      "reviewDirection": "Harper indicates their current ochre moon, then the blue destination; Taffy hangs back. Selected trial still; pointing-arm perspective remains a second-pass concern.",
+      "starterImage": "generated/storyboard/council-explanation-v009/image-222.png",
+      "imageLabel": "Image 222",
+      "status": "animatic_still_review",
+      "animaticTreatment": "static_hold"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "label": "Image 212",
+  "tool": "built-in image_gen",
+  "source": "/Users/arnegleason/.codex/generated_images/01a213d6-5dc3-7223-bfcc-c98aad91d8a8/exec-5531a71b-3122-4523-909d-fd8cc1c41543.png",
+  "output": "generated/storyboard/council-arrival-v007/image-212.png",
+  "references": [
+    "generated/storyboard/council-arrival-v006/image-201.png",
+    "generated/character-development/council-living-stability-v005/image-209.png",
+    "generated/character-development/council-living-expression-v003/image-210.png",
+    "generated/character-development/council-living-understanding-v002/image-211.png",
+    "generated/character-development/pair-height-reference-v001/image-75.png"
+  ],
+  "prompt": "production/council-arrival-v007/image-212.prompt.txt",
+  "status": "pending user review; Understanding fourth arm needs correction",
+  "review": "Room layout, six figures, palette, historian sash and pair continuity retained. Stability and Expression four arms traceable. Understanding on right has only three clearly readable arms; fourth not clearly represented, requires correction before animation. Do not claim animation-ready."
+}

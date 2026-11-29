@@ -1,0 +1,49 @@
+# Story-stills pacing review v014
+
+Beginning through the Council request. Existing motion and society dissolves retained; terminal discovery is a simulated possibility, not an actual shutdown. Stops before Council refusal. All cuts derive from the cached musical grid. Static holds indicate room for acting, not frozen final footage.
+
+| Time | Length | Image / shot | Direction |
+| --- | --- | --- | --- |
+| 0:00–0:04 | 4.58s | S01-SH01 — Only a few steps | They leave the resting craft and take a few tentative steps toward the revealed underground city. |
+| 0:04–0:08 | 4.12s | S01-SH02 — Something noticed | They approach the monumental beaked-ant ancestor statue. Taffy raises the flashlight up it; lights and dormant systems activate around the statue. |
+| 0:08–0:13 | 5.00s | Image 16 — The three pillars | Rear view: Harper and Taffy take only two or three tentative slow steps into the antechamber, then pause near the entrance to absorb the three civic statues. No travel across the hall. Still hold for animatic; walking is intended future action, not generated motion. Dark cavern revision: tower buildings recede into blue-black distance, sparse amber area light and necessary flashlight. No residents visible. |
+| 0:13–0:16 | 2.75s | Image 31 — The exposed entrance | Establish exterior geography: skid slope, partially hidden wreck, guardian entrance and living concealment rim. |
+| 0:16–0:19 | 2.75s | Image 17 — Bewildered discovery | Reverse close two-shot: Harper and Taffy exchange bewildered discovery; visible breach behind connects to preceding exterior. Static pre-effect hold. |
+| 0:19–0:22 | 3.62s | Image 35 — The optical iris forms | Partial optical closure grows inward from living rim. This still suggests fluid construction; final motion will synchronize with interior light loss. |
+| 0:22–0:24 | 1.83s | Image 32 — Concealment settles | Completed optical rock disguise. Intermediate still replaces the former hard flicker sequence; failure/recovery choreography remains for later motion. |
+| 0:24–0:26 | 1.83s | Image 34 — Daylight disappears | Matched interior after closure: external daylight disappears, flashlight and local amber lights remain. Reaction and lighting will share exterior event timing. |
+| 0:26–0:30 | 3.62s | Image 33 — An ordinary crater wall | Wider camouflaged exterior locates the concealed opening in the landscape and reserves terrain for later search activity. |
+| 0:30–0:37 | 7.46s | Image 99 — A living threshold | Move into ant territory: plain stone, dignified statue and living lights; no relief-reading. |
+| 0:37–0:44 | 7.00s | Image 102 — The route leads downward | Follow the stairs toward the dignified gateway; living machinery pulses and works below. |
+| 0:44–0:48 | 3.67s | Image 105 — A platform over the depths | Board the large solid platform. Its motion is supported invisibly; no gears or energy bridge. |
+| 0:48–0:51 | 2.92s | Image 106 — Descending into the world | Closer on the pair as the platform descends; the entrance recedes high above them. |
+| 0:51–0:54 | 3.75s | Image 109 — Something beyond the dark hall | Approach through a wide dark hall. Keep the gathering indistinct until the chorus reveal. |
+| 0:54–0:58 | 3.33s | Image 112 — Harper smiles | Cut onto Harper smiling on “I gotta smile on”; Taffy watches from deeper shadow. |
+| 0:58–1:00 | 2.00s | Image 120 — The secret is a living society | Reveal the communal comedy on “Open up the secret room”; a broad audience joins the performance. |
+| 1:00–1:04 | 4.46s | Image 122 — Come on through | Harper beckons Taffy into the sheltered aisle. Both remain unnoticed. |
+| 1:04–1:07 | 2.75s | Image 123 — Hiding from the surveyors | Human mineral prospectors scan the crater. Concealment makes the hidden city appear unpromising. |
+| 1:07–1:12 | 5.21s | Image 124 — Faster than we go | The complete survey craft accelerates away; hold on the apparently ordinary crater wall. |
+| 1:12–1:16 | 3.54s | Image 125 — Back to the comedy | The woodlouse reaches for the offered snack; performers play the comic beat. |
+| 1:16–1:20 | 4.50s | Image 127 — Still here together | Taffy suppresses a laugh; Harper shares the moment. They have not yet noticed the guard. |
+| 1:20–1:24 | 3.50s | Image 132 — Backing into the waiting guard | Detected, they recoil into the guard already behind them. His lamp reveals the encounter. |
+| 1:24–1:29 | 5.58s | Image 133 — A courteous direction | Reverse angle: the guard gestures down the hall. Polite guidance also removes their freedom to roam. |
+| 1:29–1:33 | 3.62s | Image 188 — Comfortable hospitality | Arrive in the waiting chamber: food, curved seating and a welcoming host. Settle before the story. |
+| 1:33–1:35 | 2.21s | Image 189 — Before they understand | The storyteller begins. Harper and Taffy both look worried and puzzled; neither smiles. Contrast with their different responses afterward. |
+| 1:35–1:37 | 2.21s | Image 158 — The family beneath the rock | The whole hidden community: connected homes, shared places and living infrastructure. A portrait of society. |
+| 1:37–1:42 | 4.79s | Image 170 — All for one and one for all | Different ant collaborators and living infrastructure contribute to one shared sound-and-light artwork. |
+| 1:42–1:45 | 2.46s | Image 172 — Different roles, connected spaces | Art, research and biological co-design occupy distinct adjoining spaces. Teal, jade and amber color phase. |
+| 1:45–1:49 | 4.00s | Image 178 — One living network supports all | One caretaker supports four occupied rooms through a living junction. Both lower hands use pads; upper hands hold a measuring instrument and gesture toward the community. Ochre and olive. |
+| 1:49–1:52 | 3.46s | Image 180 — Collective reserves | Workers put gathered and produced goods into their fitted storage niches. One clear placement action; quiet, purposeful movement. |
+| 1:52–1:56 | 3.58s | Image 183 — Keeping quiet to itself | Pull back from inhabited central arcade to wider connected city, using reversed inward camera generation; then cut farther out to154. |
+| 1:56–1:59 | 3.75s | Image 154 — Hidden from the outside | Gentle pullback; survey craft scans barren surface, finds nothing and calmly turns away. Cutaway is audience-only; rock and hidden city remain unchanged. |
+| 1:59–2:01 | 1.92s | Image 190 — A smile and an understanding | Only Taffy smiles in fascination. Harper is serious and thoughtful, understanding why the civilization must remain hidden. |
+| 2:01–2:03 | 1.38s | Image 191 — The historian leaves | Historian leaves. Hold9frames, then24-frame soft left-to-right wipe to later room, finishing on Open up the secret room. |
+| 2:03–2:03 | 0.50s | Image 192 — A little later — Harper investigates | Settle after the one-second time-passage wipe; Harper has already accessed the small terminal. |
+| 2:03–2:05 | 1.50s | Image 194 — A familiar entrance on the screen | Harper studies the entrance diagram. Hacking access is already established; no typing montage. |
+| 2:05–2:05 | 0.62s | Image 31 — Recognizing the entrance | Brief visual recall of the exposed entrance, NOT a present-day concealment shutdown. |
+| 2:05–2:09 | 3.92s | Image 195 — A possible way out | Taffy joins Harper at the terminal. She quietly explains the available exit control without activating it. |
+| 2:09–2:12 | 2.67s | Image 196 — What opening it would expose | SCREEN SIMULATION: concealment could be removed, exposing their hosts. The real entrance remains hidden. |
+| 2:12–2:17 | 5.25s | Image 197 — Harper recognizes the consequence | Harper pauses with her hand withdrawn; Taffy looks to her. This is discovery, not the later deliberate refusal. |
+| 2:17–2:21 | 3.42s | Image 200 — The historian interrupts | Historian alone beckons from behind. Both startle; it is unclear whether he saw the screen. No guard in this shot. |
+| 2:21–2:22 | 1.50s | Image 216 — Before the Council of Three | Direct cut to the shared Council chamber. Historian introduces the pair; no corridor travel. |
+| 2:22–2:25 | 3.08s | Image 222 — We are still here — asking for passage | Harper indicates their current ochre moon, then the blue destination; Taffy hangs back. Selected trial still; pointing-arm perspective remains a second-pass concern. |

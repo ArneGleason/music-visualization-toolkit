@@ -1,0 +1,79 @@
+{
+  "status": "proposed editorial breakdown; not applied to canonical shotlist",
+  "fps": 24,
+  "source": "production/story-stills-v013/lyrics.compiled.json",
+  "range": [
+    2956,
+    3113
+  ],
+  "shots": [
+    {
+      "startFrame": 2956,
+      "endFrameExclusive": 2968,
+      "image": 192,
+      "action": "Brief settled wide after wipe",
+      "anchor": "line-032 Open to up"
+    },
+    {
+      "startFrame": 2968,
+      "endFrameExclusive": 3004,
+      "image": 194,
+      "action": "Harper at terminal; recognizable entrance diagram",
+      "anchor": "line-032 up to line-033 Come"
+    },
+    {
+      "startFrame": 3004,
+      "endFrameExclusive": 3019,
+      "image": 31,
+      "action": "Brief recognition insert of entrance, explicitly recall/visual association, not present-day deactivation",
+      "anchor": "line-033 Come to through",
+      "starterImage": "generated/storyboard/crater-exterior-v004/image-31.png",
+      "status": "proposed reuse for recognition insert"
+    },
+    {
+      "startFrame": 3019,
+      "endFrameExclusive": 3113,
+      "image": 195,
+      "action": "Return to same terminal, Taffy now close over Harper shoulder; Harper silently explains and indicates available control, not pressed",
+      "anchor": "line-033 through to line-034 How",
+      "starterImage": "generated/storyboard/terminal-explanation-v001/image-195.png",
+      "status": "pending user review"
+    }
+  ],
+  "nextBlock": {
+    "startFrame": 3113,
+    "endFrameExclusive": 3303,
+    "action": "Show concealment consequence on hide out from outside; control remains unused. Summons begins3303.",
+    "starterCandidate": 196,
+    "starterImage": "generated/storyboard/terminal-insert-v001/image-196.png",
+    "starterStatus": "196 user approved",
+    "motionDirection": "Screen-only simulated peel-back of concealment to preview exposed entrance; hand waits, actual concealment stays engaged. Then return to reaction before summons.",
+    "reactionCandidate": {
+      "image": 197,
+      "starterImage": "generated/storyboard/terminal-reaction-v001/image-197.png",
+      "status": "pending user review",
+      "action": "Harper pauses with hand withdrawn, considering consequence; Taffy looks to her. Not the later deliberate refusal. Escort arrives afterward."
+    }
+  },
+  "notes": [
+    "194 accepted as improved starter; no motion authorized by this approval.",
+    "Hacking access is inferred from her competence; no typing/puzzle/break-in montage required.",
+    "Taffy joins Harper at terminal physically, do not fake seated bench geography to include him.",
+    "Existing compiled SC10/SC11 scene-track descriptions describe older story actions; do not follow their live deactivation/test or signal-flashlight ideas. This proposal follows lyric track and revised story."
+  ],
+  "summons": {
+    "startFrame": 3303,
+    "endFrameExclusive": 3385,
+    "starterCandidate": 200,
+    "starterImage": "generated/storyboard/historian-summons-v003/image-200.png",
+    "status": "200 user approved",
+    "action": "Modest widening from reaction setup: historian alone behind startled pair, quietly beckoning. NO guard in shot. Preserve close terminal/bench geometry, no doorway-entry tableau. Unclear to pair whether historian noticed screen."
+  },
+  "councilArrival": {
+    "starterCandidate": 201,
+    "starterImage": "generated/storyboard/council-arrival-v006/image-201.png",
+    "status": "pending review; arm anatomy needs scrutiny",
+    "timing": "proposed within3385\u20133495 request block, exact arrival/explanation split not applied",
+    "action": "Direct cut to all three seated in working chamber; historian introduces pair; central display ready for next explanation."
+  }
+}

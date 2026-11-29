@@ -1,0 +1,16 @@
+{
+  "label": "Image 201",
+  "tool": "built-in image_gen",
+  "source": "/Users/arnegleason/.codex/generated_images/01a213d6-5dc3-7223-bfcc-c98aad91d8a8/exec-b45eac93-6843-4efc-9430-e2b02254240f.png",
+  "output": "generated/storyboard/council-arrival-v006/image-201.png",
+  "references": [
+    "generated/storyboard/council-arrival-v005/image-83.png",
+    "generated/storyboard/council-deliberation-v003/image-89.png",
+    "generated/character-development/storyteller-reference-v002/image-187.png",
+    "generated/character-development/pair-height-reference-v001/image-75.png",
+    "generated/storyboard/historian-summons-v003/image-200.png"
+  ],
+  "prompt": "production/council-arrival-v006/image-201.prompt.txt",
+  "status": "pending user review; councillor arm anatomy needs scrutiny",
+  "review": "Six figures: three seated representatives, pair foreground rear view, historian left with ivory stripe/emblem. No guard or extra elder. Circular track/armless backed seats/central display recognizable; Taffy shorter. Anatomical concern: not all four arms independently traceable on seated councillors, especially Expression and Understanding; do not call this motion-ready. Missing/overlapping lower-arm attachments need review/cleanup. No planets yet. No Kling, canonical timing unchanged."
+}

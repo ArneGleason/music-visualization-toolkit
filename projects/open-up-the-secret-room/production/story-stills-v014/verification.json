@@ -1,0 +1,22 @@
+{
+  "fps": 24,
+  "totalFrames": 3495,
+  "durationSeconds": 145.625,
+  "shotCount": 43,
+  "contiguous": true,
+  "first34ShotsUnchanged": true,
+  "lyricAnchoredNewBoundaries": true,
+  "allCurrentMediaDependenciesInRelease": true,
+  "mediaFiles": 296,
+  "sampledFrames": [
+    2968,
+    3019,
+    3145,
+    3260,
+    3340,
+    3400,
+    3450
+  ],
+  "reviewStatus": "assistant frame QA passed; user full playback review pending",
+  "knownIssue": "Image222 selected for trial despite imperfect pointing-arm perspective."
+}

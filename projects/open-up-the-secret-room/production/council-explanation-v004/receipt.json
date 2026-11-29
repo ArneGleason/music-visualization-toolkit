@@ -1,0 +1,23 @@
+{
+  "label": "Image 217",
+  "tool": "built-in image_gen",
+  "source": "/Users/arnegleason/.codex/generated_images/01a213d6-5dc3-7223-bfcc-c98aad91d8a8/exec-4d40ee7a-980f-481a-86e2-0217f87b73bc.png",
+  "output": "generated/storyboard/council-explanation-v004/image-217.png",
+  "references": [
+    "generated/storyboard/council-arrival-v010/image-216.png",
+    "generated/character-development/council-shared-scale-v001/image-215.png",
+    "generated/character-development/harper-angle-reference-v001/image-64.png",
+    "generated/character-development/taffy-angle-reference-v002/image-66.png",
+    "generated/storyboard/council-explanation-v003/image-86.png"
+  ],
+  "prompt": "production/council-explanation-v004/image-217.prompt.txt",
+  "status": "pending user review",
+  "review": "Tighter cross-display composition in same chamber; Harper points beside current ochre moon with ant marker. Blue destination upper right, violet parent planet and two minor satellites. Three living councillors retain palette; Understanding small with footrest and four arms. Stability lower far hand partially hidden by Harper. Taffy gaze reads toward central/current display rather than unmistakably blue moon; can redirect during motion or revise after review. No Kling, no timeline update.",
+  "timingContext": {
+    "fps": 24,
+    "arrivalAndRequestStartFrame": 3385,
+    "arrivalAndRequestEndFrameExclusive": 3495,
+    "exactShotSplit": "not yet assigned",
+    "lyric": "We\u2019re still here, here on the moon"
+  }
+}

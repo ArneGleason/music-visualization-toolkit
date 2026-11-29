@@ -1,0 +1,13 @@
+{
+  "label": "Image 213",
+  "tool": "built-in image_gen",
+  "source": "/Users/arnegleason/.codex/generated_images/01a213d6-5dc3-7223-bfcc-c98aad91d8a8/exec-19a2d8d5-6fc8-4c14-9fbc-cab8129c44ed.png",
+  "output": "generated/storyboard/council-arrival-v008/image-213.png",
+  "references": [
+    "generated/storyboard/council-arrival-v007/image-212.png",
+    "generated/character-development/harper-angle-reference-v001/image-64.png"
+  ],
+  "prompt": "production/council-arrival-v008/image-213.prompt.txt",
+  "status": "pending Harper likeness review",
+  "review": "Harper visible profile corrected toward approved64: more coherent nose/lips/chin. Output reveals slightly more profile than212 despite pose-preservation instruction; user to judge. Hair silhouette and scene composition broadly retained. Understanding still has only three clearly readable arms; unrelated known issue not addressed. No Kling."
+}

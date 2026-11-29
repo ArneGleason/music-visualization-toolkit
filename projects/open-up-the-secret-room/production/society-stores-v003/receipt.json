@@ -1,0 +1,18 @@
+{
+  "label": "Image 180",
+  "tool": "built-in image_gen",
+  "source": "/Users/arnegleason/.codex/generated_images/01a213d6-5dc3-7223-bfcc-c98aad91d8a8/exec-8c43658d-e049-43f8-b780-09f8d4857146.png",
+  "output": "generated/storyboard/society-stores-v003/image-180.png",
+  "references": [
+    "generated/storyboard/society-stores-v002/image-179.png"
+  ],
+  "prompt": "production/society-stores-v003/image-180.prompt.txt",
+  "shotId": "L3-I153",
+  "status": "user approved for Kling experiment",
+  "review": "Removed disconnected curling hand at screen-right lip of right worker container. Connected foreground supporting hand preserved; scene broadly retained. Tiny copper nub remains at far rim; fourth limb on right worker is not clearly traceable, do not certify anatomy. Awaiting explicit review of edited180, no Kling.",
+  "userReview": {
+    "date": "2026-11-28",
+    "approved": true,
+    "caveat": "User accepts tucked-under spare arm; requests traveling camera toward background workers."
+  }
+}

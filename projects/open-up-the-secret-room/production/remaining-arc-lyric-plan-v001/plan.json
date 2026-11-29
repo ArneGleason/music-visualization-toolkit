@@ -1,0 +1,154 @@
+{
+  "status": "proposal; not applied to canonical edit",
+  "fps": 24,
+  "startFrame": 2923,
+  "endFrameExclusive": 5588,
+  "remainingFrames": 2665,
+  "remainingSeconds": 111.04166666666667,
+  "sourceLyrics": "production/story-stills-v011/lyrics.compiled.json",
+  "principles": [
+    "Existing opening through2923 unchanged.",
+    "Future shot boundaries derive from compiled musical lyric frame markers. Blocks include following musical gaps.",
+    "First override encounter previews consequence only; summons interrupts before activation. Second encounter is deliberate refusal and is witnessed.",
+    "Three councillors all present. Council of Three is proposed collective name.",
+    "Escape from confinement precedes launch. Keep pair on moon through final still-here lyric.",
+    "No batch images or Kling generation; one starter at a time after timing review."
+  ],
+  "blocks": [
+    {
+      "startFrame": 2923,
+      "endFrameExclusive": 3004,
+      "frames": 81,
+      "seconds": 3.375,
+      "title": "Open the terminal",
+      "action": "Harper attempts the room control and opens a deeper interface layer. Closed exit and emptied food tray can establish confinement and elapsed time without a separate waiting montage.",
+      "lyricAnchor": "Gonna open / Open up the secret room"
+    },
+    {
+      "startFrame": 3004,
+      "endFrameExclusive": 3113,
+      "frames": 109,
+      "seconds": 4.541666666666667,
+      "title": "A possible way out",
+      "action": "Harper traces the displayed exit; Taffy comes closer and follows her discovery. No actual release or concealment shutdown.",
+      "lyricAnchor": "Come on through, we got no other stuff to do"
+    },
+    {
+      "startFrame": 3113,
+      "endFrameExclusive": 3303,
+      "frames": 190,
+      "seconds": 7.916666666666667,
+      "title": "The price of that exit",
+      "action": "Recognizable entrance appears in an interface preview; concealment would be removed and exterior surveyors could find the inhabited world. Harper reaches toward the uncommitted override.",
+      "lyricAnchor": "How to hide out from the outside / From things faster than we go"
+    },
+    {
+      "startFrame": 3303,
+      "endFrameExclusive": 3385,
+      "frames": 82,
+      "seconds": 3.4166666666666665,
+      "title": "Interrupted summons",
+      "action": "Door opens for returning host and escort. Harper withdraws her hand before activation. Cut directly to council; omit corridor travel.",
+      "lyricAnchor": "Open up the secret room"
+    },
+    {
+      "startFrame": 3385,
+      "endFrameExclusive": 3495,
+      "frames": 110,
+      "seconds": 4.583333333333333,
+      "title": "Ask the Three",
+      "action": "Shared moon display already coming up as pair arrive. Taffy identifies the destination, Harper indicates their departure moon and asks for passage. Three councillors present.",
+      "lyricAnchor": "We’re still here, here on the moon"
+    },
+    {
+      "startFrame": 3495,
+      "endFrameExclusive": 3673,
+      "frames": 178,
+      "seconds": 7.416666666666667,
+      "title": "Refusal",
+      "action": "Brief exchange among councillors; route dismissed, measured refusal, escort indicates return. Pair react. Council needs request, refusal, and enforced return rather than extended silent speeches.",
+      "lyricAnchor": "Sink on back and wait for wishes / Just so stuck up from the show; following gap"
+    },
+    {
+      "startFrame": 3673,
+      "endFrameExclusive": 3840,
+      "frames": 167,
+      "seconds": 6.958333333333333,
+      "title": "Back under concealment",
+      "action": "Return to waiting room. Reuse exact interface and entrance image. Harper can recall the override immediately.",
+      "lyricAnchor": "Easy staying out of sight"
+    },
+    {
+      "startFrame": 3840,
+      "endFrameExclusive": 4151,
+      "frames": 311,
+      "seconds": 12.958333333333334,
+      "title": "The deliberate choice",
+      "action": "Harper sees the consequence again, deliberately cancels and takes her hand away; concealment remains intact. She returns to Taffy, accepting confinement. Curious elder witnesses decision unnoticed; allow held reactions.",
+      "lyricAnchor": "Let the dark hold down the light / I gotta sign off; following gap"
+    },
+    {
+      "startFrame": 4151,
+      "endFrameExclusive": 4386,
+      "frames": 235,
+      "seconds": 9.791666666666666,
+      "title": "A private release",
+      "action": "Elder decides to help, opens a quiet route and beckons them through. First great escape means release from confinement, not off-world launch.",
+      "lyricAnchor": "I gotta sign off / Till you make your ways aways / You make the great escape"
+    },
+    {
+      "startFrame": 4386,
+      "endFrameExclusive": 4683,
+      "frames": 297,
+      "seconds": 12.375,
+      "title": "A concealed route to the pod",
+      "action": "Pair follow elder through protected passage. Brief familiar surveyor/rock cutaway can contrast outside searching with hidden movement below. No new chase or antagonist.",
+      "lyricAnchor": "Come on through / How to hide out from the outside / From things faster than we go; following gap"
+    },
+    {
+      "startFrame": 4683,
+      "endFrameExclusive": 4903,
+      "frames": 220,
+      "seconds": 9.166666666666666,
+      "title": "The launch chamber",
+      "action": "Hidden pod hatch opens. Elder programs the same destination moon motif shown to Council. Harper and Taffy board the cramped three-place pod; show third place empty.",
+      "lyricAnchor": "Open up the secret room / Till you make your ways aways / You make a great escape"
+    },
+    {
+      "startFrame": 4903,
+      "endFrameExclusive": 5060,
+      "frames": 157,
+      "seconds": 6.541666666666667,
+      "title": "Still on the moon",
+      "action": "Pod is loaded but stationary inside launch tube. Seats/supports settle; departure is imminent, not yet accomplished.",
+      "lyricAnchor": "We’re still here, here on the moon; following gap"
+    },
+    {
+      "startFrame": 5060,
+      "endFrameExclusive": 5255,
+      "frames": 195,
+      "seconds": 8.125,
+      "title": "Behind the window",
+      "action": "Pair framed by pod window, looking back toward room and helper. Reverse view through window; launch system prepares. Avoid a new literal painting or mythology subplot.",
+      "lyricAnchor": "Been stuck behind the picture / Time still staring at the room"
+    },
+    {
+      "startFrame": 5255,
+      "endFrameExclusive": 5317,
+      "frames": 62,
+      "seconds": 2.5833333333333335,
+      "title": "Farewell",
+      "action": "Small farewell through viewport; helper steps clear, stays behind.",
+      "lyricAnchor": "I gotta sign off"
+    },
+    {
+      "startFrame": 5317,
+      "endFrameExclusive": 5588,
+      "frames": 271,
+      "seconds": 11.291666666666666,
+      "title": "Open and launch",
+      "action": "Launch aperture opens on final secret-room phrase. Pod leaves moon, rises away; final visual recalls destination moon. Use remaining musical tail for departure and emotional release.",
+      "lyricAnchor": "Open up the secret room; musical ending"
+    }
+  ]
+}

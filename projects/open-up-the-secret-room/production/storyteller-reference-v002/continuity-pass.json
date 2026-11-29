@@ -1,0 +1,28 @@
+{
+  "reference": "generated/character-development/storyteller-reference-v002/image-187.png",
+  "referenceApproval": true,
+  "workflow": "One image at a time, review each before proceeding; no batch generation.",
+  "scenes": [
+    {
+      "sourceImage": 134,
+      "candidateImage": 188,
+      "status": "approved and selected in canonical shotlist"
+    },
+    {
+      "sourceImage": 156,
+      "status": "approved and selected in canonical shotlist",
+      "candidateImage": 189
+    },
+    {
+      "sourceImage": 155,
+      "status": "approved and selected in canonical shotlist",
+      "candidateImage": 190
+    },
+    {
+      "sourceImage": 185,
+      "status": "approved departure starter; future timeline placement pending",
+      "candidateImage": 191
+    }
+  ],
+  "status": "all four continuity updates approved; preview refresh pending"
+}

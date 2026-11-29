@@ -7,6 +7,7 @@ import subprocess
 import sys
 import textwrap
 from PIL import Image, ImageDraw, ImageFont, ImageOps
+from society_transitions import dissolve_frames
 BASE = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(BASE.parents[1] / 'tools'))
 from timeline import MusicalGrid
@@ -44,6 +45,7 @@ def main():
     font_path='/System/Library/Fonts/Supplemental/Arial.ttf'
     font={n:ImageFont.truetype(font_path,n) for n in [18,22,27,38]}
     master=BASE/project['sources']['audio']
+    dissolves=dissolve_frames(BASE,shots,(1280,720))
     proc=subprocess.Popen(['ffmpeg','-v','error','-n','-f','rawvideo','-pix_fmt','rgb24','-s','1280x720','-r',str(fps),'-i','pipe:0','-i',str(master),'-af',f'apad=whole_dur={total/fps}','-frames:v',str(total),'-t',str(total/fps),'-c:v','libx264','-preset','veryfast','-crf','20','-pix_fmt','yuv420p','-c:a','aac','-b:a','256k','-movflags','+faststart',str(movie)],stdin=subprocess.PIPE)
     hashes={}; thumbs=[]; report=['# Story-stills pacing review '+tag,'',score.get('reviewScope','Full master; current artwork followed by explicitly unfinished story cards.')+' All cuts derive from the cached musical grid. Static holds indicate room for acting, not frozen final footage.','','| Time | Length | Image / shot | Direction |','| --- | --- | --- | --- |']
     try:
@@ -53,7 +55,8 @@ def main():
             if s.get('videoSource'):
                 source=(BASE/s['videoSource']).resolve()
                 first=s['videoEdit']['sourceInFrame']
-                decoder=subprocess.Popen(['ffmpeg','-v','error','-i',str(source),'-vf',f'trim=start_frame={first}:end_frame={first+s["frames"]},setpts=PTS-STARTPTS,scale=1280:720,setsar=1','-frames:v',str(s['frames']),'-f','rawvideo','-pix_fmt','rgb24','pipe:1'],stdout=subprocess.PIPE)
+                reverse='reverse,' if s['videoEdit'].get('reverse') else ''
+                decoder=subprocess.Popen(['ffmpeg','-v','error','-i',str(source),'-vf',f'trim=start_frame={first}:end_frame={first+s["frames"]},{reverse}setpts=PTS-STARTPTS,scale=1280:720,setsar=1','-frames:v',str(s['frames']),'-f','rawvideo','-pix_fmt','rgb24','pipe:1'],stdout=subprocess.PIPE)
             elif s.get('starterImage'):
                 source=(BASE/s['starterImage']).resolve()
                 still=ImageOps.fit(Image.open(source).convert('RGB'),(1280,720))
@@ -72,12 +75,13 @@ def main():
             previous=None; pixels=None
             for frame in range(s['startFrame'],s['endFrameExclusive']):
                 lyric=next((t for a,b,t in lyrics if a<=frame<b),'')
-                key=(frame//fps,lyric)
+                key=(frame//fps,lyric,frame if frame in dissolves else None)
                 if decoder:
                     raw=decoder.stdout.read(1280*720*3)
                     if len(raw)!=1280*720*3: raise RuntimeError('Short source video: '+str(source))
                     card=Image.frombytes('RGB',(1280,720),raw)
                 elif key!=previous: card=still.copy()
+                if frame in dissolves: card=dissolves[frame]
                 if decoder or key!=previous:
                     overlay=Image.new('RGBA',(1280,720)); draw=ImageDraw.Draw(overlay)
                     draw.rectangle((0,0,1280,40),fill=(5,12,18,205))

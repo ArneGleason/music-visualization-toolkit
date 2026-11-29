@@ -1,0 +1,16 @@
+{
+  "label": "Image 200",
+  "tool": "built-in image_gen",
+  "source": "/Users/arnegleason/.codex/generated_images/01a213d6-5dc3-7223-bfcc-c98aad91d8a8/exec-26d2796b-625a-489d-9de2-3927e66d2a32.png",
+  "output": "generated/storyboard/historian-summons-v003/image-200.png",
+  "references": [
+    "generated/storyboard/terminal-reaction-v001/image-197.png",
+    "generated/storyboard/terminal-close-v002/image-194.png",
+    "generated/storyboard/terminal-later-v001/image-192.png",
+    "generated/character-development/storyteller-reference-v002/image-187.png",
+    "generated/character-development/pair-height-reference-v001/image-75.png"
+  ],
+  "prompt": "production/historian-summons-v003/image-200.prompt.txt",
+  "status": "user approved historian-only summons",
+  "review": "Only three figures. Modest waist/thigh-up widening of reaction setup: Harper right immediately adjacent to terminal, shorter stocky Taffy left, historian behind at left beckoning, no doorway tableau or guard. Bench remains left, cave diagram retained, pair look back apprehensively. Historian four arms/two antennae readable, ivory stripe/emblem retained. Some image-generation geometry variation persists; not pixel-exact camera extension. No Kling or canonical timing edit."
+}

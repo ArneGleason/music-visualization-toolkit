@@ -1,0 +1,40 @@
+{
+  "purpose": "Living leaders retain statue anatomy/silhouette but wear simpler practical control-room clothes, distinct signature color for each. One image at a time.",
+  "characters": [
+    {
+      "name": "Stability",
+      "statue": 10,
+      "candidate": 209,
+      "path": "generated/character-development/council-living-stability-v005/image-209.png",
+      "status": "user accepted mineral teal/charcoal209",
+      "color": "deep mineral teal with narrow charcoal stripe"
+    },
+    {
+      "name": "Expression",
+      "statue": 11,
+      "status": "user accepted garnet/ivory210",
+      "color": "rich garnet red toward plum, narrow warm ivory stripe",
+      "candidate": 210,
+      "path": "generated/character-development/council-living-expression-v003/image-210.png"
+    },
+    {
+      "name": "Understanding",
+      "statue": 12,
+      "status": "user accepted pearl gray/charcoal211",
+      "color": "pale pearl gray, narrow charcoal stripe",
+      "candidate": 211,
+      "path": "generated/character-development/council-living-understanding-v002/image-211.png"
+    }
+  ],
+  "consumer": "Council216 user approved: living councillor palette, Harper profile, smaller Understanding with elevated footrest and four clear arms. No Kling generation requested.",
+  "note": "Reference-seat props do not supersede established circular-track armless chairs.",
+  "paletteStatus": "User accepted recommendation to try deep mineral teal/charcoal Stability, garnet/ivory Expression, pearl/charcoal Understanding. Dark/medium/light value hierarchy. Preserve outfit cuts; one image then review. Historian retains distinctive broad ivory sash.",
+  "paletteComparison": "generated/wip/previews/council-palette/v001/council-palette-204-206-207.jpg",
+  "comparisonNote": "Old comparison204/206/207 superseded. Rebuild with209/210/211 after Understanding review. Independent reference sheets do not establish comparative heights.",
+  "sharedScaleReference": {
+    "candidate": 215,
+    "path": "generated/character-development/council-shared-scale-v001/image-215.png",
+    "status": "pending user review",
+    "note": "Use shared seated trio for relative scale and chair accommodations, individual sheets for detail. All four arms clear each. No canonical centimeter heights yet."
+  }
+}

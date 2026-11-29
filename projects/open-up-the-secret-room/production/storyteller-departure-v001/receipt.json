@@ -1,0 +1,22 @@
+{
+  "label": "Image 184",
+  "tool": "built-in image_gen",
+  "source": "/Users/arnegleason/.codex/generated_images/01a213d6-5dc3-7223-bfcc-c98aad91d8a8/exec-78c354e0-0b8f-47d4-85b1-b959bd2464f6.png",
+  "output": "generated/storyboard/storyteller-departure-v001/image-184.png",
+  "references": [
+    "generated/storyboard/guest-arrival-v007/image-134.png",
+    "generated/storyboard/story-listening-intro-v001/image-156.png",
+    "generated/character-development/harper-angle-reference-v001/image-64.png",
+    "generated/character-development/taffy-angle-reference-v002/image-66.png"
+  ],
+  "prompt": "production/storyteller-departure-v001/image-184.prompt.txt",
+  "status": "pending user starter review; no Kling generation",
+  "sha256": "87b5096254c04564336741cdf93d690dc6525387bfd23e732c07a51f9c4cd456",
+  "review": "Same bench-left/door-right room layout, food foreground and rug retained. Host walking out in rear three-quarter pose, four separate arms/hands and two legs visible; two rooted antennae. Harper standing near modest wall touchscreen, gaze still toward departure rather than down at terminal; can turn in animation. Taffy seated stocky with snack. Original warm lighting retained for before-time-passage frame. No animation quality certification; awaits user scrutiny.",
+  "plannedTiming": {
+    "startFrame": 2923,
+    "nextLyricFrame": 2956,
+    "fps": 24,
+    "note": "Proposed33-frame Gonna open buffer. Departure glimpse15frames followed by18-frame time-passage dissolve into future matching later-room still. Not applied to shotlist."
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "format": "musical-anchors-v1",
+  "id": "story-stills-v012",
+  "promptLock": "TA REMAINDER LOCK v036: Realistic illustrated cinematic desert-colony caper; dimensional natural faces and material detail, not Disney or photoreal live action. Approved direct character references govern identity; Harper retains her established short hair and outfit; Taffy is portly with full cheeks and large rounded ears. Humanoid hands have four fingers plus one thumb and natural wrists. Scrapper is kind beaked ant alien with four arms, two bare clawed legs, metallic-knit sleeveless top, separate teal wrap and canvas powered-tool belt. Private guards wear cream uniforms and cobalt armor. Ship is the approved broad ivory/teal Harrier motorhome, stubby wings, one fin, four side vector nozzles, fixed recessed forward nose radar and missing machinery covers. No external radar dish or pre-Harrier twin engine pods. Clean landscape16:9 single starter frame, no titles, borders, rulers, readable Earth text or montage. Depict the setup just before action; all necessary visible participants and props already present, no duplicated characters or future outcomes prematurely enacted. END LOCK.",
+  "endAnchor": "line-034:start",
+  "shots": [
+    {
+      "id": "L9-I191",
+      "sceneId": "L9",
+      "startAnchor": "line-031:start",
+      "title": "The historian leaves",
+      "description": "Brief departure glimpse, then a passage-of-time dissolve to Harper already using the small terminal.",
+      "reviewDirection": "Historian leaves. Hold15frames; dissolve18frames into later/dimmer room, finishing on Open up the secret room.",
+      "starterImage": "generated/storyboard/storyteller-departure-v003/image-191.png",
+      "imageLabel": "Image 191",
+      "starterApproval": true,
+      "status": "still_transition_review"
+    },
+    {
+      "id": "L9-I192",
+      "sceneId": "L9",
+      "startAnchor": "line-032:start",
+      "title": "A little later \u2014 Harper investigates",
+      "description": "Dimmer same room, food eaten, historian gone; Harper works at the small terminal and Taffy watches.",
+      "reviewDirection": "Matched later room; empty trays and dimmer glow mark elapsed time. Static starter timing test; closer interface reveal still to develop.",
+      "starterImage": "generated/storyboard/terminal-later-v001/image-192.png",
+      "imageLabel": "Image 192",
+      "starterApproval": false,
+      "status": "starter_and_transition_review",
+      "transitionIn": {
+        "type": "dissolve",
+        "frames": 18,
+        "alignment": "end"
+      }
+    }
+  ]
+}

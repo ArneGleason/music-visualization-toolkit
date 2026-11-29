@@ -1,0 +1,18 @@
+{
+  "label": "Image 176",
+  "tool": "built-in image_gen",
+  "source": "/Users/arnegleason/.codex/generated_images/01a213d6-5dc3-7223-bfcc-c98aad91d8a8/exec-4c68a31e-b187-47fa-8a6f-e134efe86dfb.png",
+  "output": "generated/storyboard/society-shared-network-v005/image-176.png",
+  "references": [
+    "generated/storyboard/society-shared-network-v004/image-175.png",
+    "generated/character-development/society-ant-reference-v005/image-169.png"
+  ],
+  "prompt": "production/society-shared-network-v005/image-176.prompt.txt",
+  "shotId": "L3-I152",
+  "status": "approval withdrawn by user; arm attachments invalid; blocked for Kling",
+  "review": "Downward jaw hook removed; closed head underside now clean above neck. User-approved175 arm pose retained: two hands on pads, one handheld device, one dangling hand. Network/four rooms retained in layout, with minor generated texture drift; not pixel-identical. Pending approval of176; no Kling.",
+  "userReview": {
+    "date": "2026-11-28",
+    "verdict": "User retracts approval: arms appear distributed three on one side, rather than two on each side. Total hand count is insufficient; thorax attachments must be corrected."
+  }
+}

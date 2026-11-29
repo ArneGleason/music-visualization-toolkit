@@ -1,6 +1,6 @@
 # Stable image labels
 
-Labels identify assets, not shot order. Never reuse or renumber. Next label: Image 161. Face-picker 03A is separate.
+Labels identify assets, not shot order. Never reuse or renumber. Next label: Image 223. Face-picker 03A is separate.
 
 | Image | Description | Status |
 | --- | --- | --- |
@@ -261,3 +261,125 @@ Labels identify assets, not shot order. Never reuse or renumber. Next label: Ima
 | Image 159 | [Keeping quiet to itself — resting stores](generated/storyboard/society-quiet-stores-v001/image-159.png) | approved; v008; wider alternative160 pending |
 
 | Image 160 | [Quiet storage hall — stairway caretaker](generated/storyboard/society-quiet-stores-v002/image-160.png) | approved; selected in v009 |
+
+| Image 161 | [Society ant reference — A robust, B slender, C compact](generated/character-development/society-ant-reference-v001/image-161.png) | flagged antenna geometry; use approved166 for retry |
+
+| Image 162 | [Colony construction — A pavilion, B stairs/platforms, C shared workspace, D living junction](generated/references/society-architecture-reference-v001/image-162.png) | pending review |
+
+| Image 164 | [Shared work — perspective-aware center antenna repair](generated/storyboard/society-common-work-v004/image-164.png) | pending explicit starter approval; Kling held |
+
+| Image 165 | [Shared work — center head facing camera](generated/storyboard/society-common-work-v005/image-165.png) | user approved center frontal head/starter; Kling still held for reference repair |
+
+| Image 166 | [Society ant reference — repaired antennae and frontal B head](generated/character-development/society-ant-reference-v002/image-166.png) | user approved for cooperation retry; A projected antenna overlap noted |
+
+| Image 167 | [Wider B head — oral beak with hidden chin](generated/character-development/society-ant-reference-v003/image-167.png) | rejected: dome lacks projecting beak ridge |
+
+| Image 168 | [C head adapted to B — same angle and antennae](generated/character-development/society-ant-reference-v004/image-168.png) | approved fallback |
+
+| Image 169 | [B head slight angle alternate](generated/character-development/society-ant-reference-v005/image-169.png) | approved; used for Take3 |
+
+| Image 170 | [Cooperation starter with revised B head](generated/storyboard/society-common-work-v006/image-170.png) | user approved; used for Take3 |
+
+| Image 171 | [Distinct roles — sails, spheres and angular solids](generated/storyboard/society-distinct-roles-v003/image-171.png) | candidate for review; anatomy still needs checking |
+
+| Image 172 | [Fresh adjoining workshops — three workers](generated/storyboard/society-distinct-roles-v004/image-172.png) | user approved; selected third-shot starter |
+
+| Image 173 | [One caretaker, four connected modules](generated/storyboard/society-shared-network-v002/image-173.png) | pending review; one arm blends into network |
+
+| Image 174 | [Caretaker facing network — four reachable pads](generated/storyboard/society-shared-network-v003/image-174.png) | pending explicit starter approval |
+
+| Image 175 | [Two pads, handheld instrument and relaxed arm](generated/storyboard/society-shared-network-v004/image-175.png) | pending review; mouth hook persists |
+
+| Image 176 | [Network caretaker — closed beak correction](generated/storyboard/society-shared-network-v005/image-176.png) | approval withdrawn; arm attachments need correction |
+
+| Image 177 | [Fresh network caretaker — frontal three-quarter view](generated/storyboard/society-shared-network-v006/image-177.png) | pending explicit starter approval |
+
+| Image 178 | [Lower hands on pads, upper arm gestures to community](generated/storyboard/society-shared-network-v007/image-178.png) | user approved; selected network starter |
+
+| Image 179 | [Fresh communal stores — two workers](generated/storyboard/society-stores-v002/image-179.png) | pending explicit starter approval |
+
+| Image 180 | [Storage workers — container hand cleanup](generated/storyboard/society-stores-v003/image-180.png) | user approved; storage travel take1 completed |
+
+| Image 181 | [Living concealment boundary above active stores](generated/storyboard/society-quiet-stores-v003/image-181.png) | candidate replacement for160; pending review |
+
+| Image 182 | [Deep stores beneath layered rock](generated/storyboard/society-quiet-stores-v004/image-182.png) | candidate for reversed inward move; pending review |
+
+| Image 183 | [Closer view inside154 — central city terraces](generated/storyboard/society-hidden-interior-v001/image-183.png) | user approved; reversed city take1 awaiting review |
+
+| Image 184 | [Storyteller departs — Gonna open](generated/storyboard/storyteller-departure-v001/image-184.png) | pending starter review; no Kling |
+
+| Image 185 | [Departure — smaller Taffy](generated/storyboard/storyteller-departure-v002/image-185.png) | pending user review |
+
+| Image 186 | [Storyteller reference — ivory stripe](generated/character-development/storyteller-reference-v001/image-186.png) | pending review; rear stripe shoulder continuity unresolved |
+
+| Image 187 | [Storyteller — historian mark](generated/character-development/storyteller-reference-v002/image-187.png) | pending user review |
+
+| Image 188 | [Arrival — historian stripe and emblem](generated/storyboard/guest-arrival-v008/image-188.png) | candidate replacement for134; pending review |
+
+| Image 189 | [Story introduction — historian stripe and emblem](generated/storyboard/story-listening-intro-v002/image-189.png) | pending review; candidate replacement for156 |
+
+| Image 190 | [Story response — pale shoulder stripe](generated/storyboard/story-listening-response-v002/image-190.png) | pending review; candidate replacement for155 |
+
+| Image 191 | [Departure — historian stripe and emblem](generated/storyboard/storyteller-departure-v003/image-191.png) | pending review; candidate replacement for185 |
+
+| Image 192 | [A little later — Harper at terminal](generated/storyboard/terminal-later-v001/image-192.png) | pending user review |
+
+| Image 193 | [Harper — terminal discovery close-up](generated/storyboard/terminal-close-v001/image-193.png) | pending user review; no Kling |
+
+| Image 194 | [Terminal close-up — adjacent bench, solo Harper](generated/storyboard/terminal-close-v002/image-194.png) | pending user review; revises193 room geometry |
+
+| Image 195 | [Harper explains — Taffy joins at terminal](generated/storyboard/terminal-explanation-v001/image-195.png) | pending user review; no Kling |
+
+| Image 196 | [Terminal insert — concealment diagram](generated/storyboard/terminal-insert-v001/image-196.png) | user approved recognizable insert |
+
+| Image 197 | [Terminal discovery — close reaction](generated/storyboard/terminal-reaction-v001/image-197.png) | pending user review; no Kling |
+
+| Image 198 | [Storyteller and escort interrupt terminal investigation](generated/storyboard/historian-summons-v001/image-198.png) | pending review; screen continuity issue |
+
+| Image 199 | [Startled pair — historian behind, guard in front](generated/storyboard/historian-summons-v002/image-199.png) | pending review; room geometry drift |
+
+| Image 200 | [Storyteller beckons — three-person terminal shot](generated/storyboard/historian-summons-v003/image-200.png) | user approved; guard removed |
+
+| Image 201 | [Council arrival — refreshed continuity](generated/storyboard/council-arrival-v006/image-201.png) | pending review; councillor arm anatomy needs scrutiny |
+
+| Image 202 | [Living Stability — standing and seated](generated/character-development/council-living-stability-v001/image-202.png) | pending user review; based on statue10 |
+
+| Image 203 | [Stability — practical blue working clothes](generated/character-development/council-living-stability-v002/image-203.png) | pending user review |
+
+| Image 204 | [Stability — light ivory practical clothing](generated/character-development/council-living-stability-v003/image-204.png) | user accepted; replaces rejected blue203 |
+
+| Image 205 | [Living Expression — pale lavender workwear](generated/character-development/council-living-expression-v001/image-205.png) | pending user review; derived from statue11 |
+
+| Image 206 | [Expression — plum with teal/ochre stripe](generated/character-development/council-living-expression-v002/image-206.png) | user accepted; revises205 palette |
+
+| Image 207 | [Living Understanding — black practical workwear](generated/character-development/council-living-understanding-v001/image-207.png) | pending user review; based on statue12 |
+
+| Image 208 | [Stability — teal with black stripe](generated/character-development/council-living-stability-v004/image-208.png) | pending user review; new coordinated palette |
+
+| Image 209 | [Stability — deep mineral teal and narrow charcoal stripe](generated/character-development/council-living-stability-v005/image-209.png) | pending user review |
+
+| Image 210 | [Expression — garnet with narrow warm ivory stripe](generated/character-development/council-living-expression-v003/image-210.png) | pending user review |
+
+| Image 211 | [Understanding — pearl gray with narrow charcoal stripe](generated/character-development/council-living-understanding-v002/image-211.png) | pending user review |
+
+| Image 212 | [Council chamber — living councillors in coordinated palette](generated/storyboard/council-arrival-v007/image-212.png) | pending review; Understanding fourth arm unclear |
+
+| Image 213 | [Council chamber — Harper profile likeness correction](generated/storyboard/council-arrival-v008/image-213.png) | pending likeness review; Understanding fourth arm still unclear |
+
+| Image 214 | [Smaller Understanding with chair footrest](generated/storyboard/council-arrival-v009/image-214.png) | shared scale reference requested; fourth arm unclear |
+
+| Image 215 | [Council shared seated scale reference](generated/character-development/council-shared-scale-v001/image-215.png) | pending review; four arms each clearly visible |
+
+| Image 216 | [Council chamber — Understanding four clear arms](generated/storyboard/council-arrival-v010/image-216.png) | user approved Council arrival still |
+
+| Image 217 | [Council request — present moon and blue destination](generated/storyboard/council-explanation-v004/image-217.png) | Harper arm geometry rejected; see218 |
+
+| Image 218 | [Council request — Harper closer, two clear arms](generated/storyboard/council-explanation-v005/image-218.png) | pending user review |
+
+| Image 219 | [Harper height correction](generated/storyboard/council-explanation-v006/image-219.png) | relaxed Council arm revision requested |
+
+| Image 220 | [Taller Harper, relaxed Council gestures](generated/storyboard/council-explanation-v007/image-220.png) | pending user review |
+
+| Image 221 | [Harper shifted clear of Expression arm](generated/storyboard/council-explanation-v008/image-221.png) | pending user review |
+
+| Image 222 | [Harper lower gesture clear of Expression](generated/storyboard/council-explanation-v009/image-222.png) | selected for animatic trial; arm perspective concern retained |

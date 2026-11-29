@@ -1,0 +1,16 @@
+{
+  "label": "Image 198",
+  "tool": "built-in image_gen",
+  "source": "/Users/arnegleason/.codex/generated_images/01a213d6-5dc3-7223-bfcc-c98aad91d8a8/exec-db46f615-b06e-4377-ba76-e8fd63f4572d.png",
+  "output": "generated/storyboard/historian-summons-v001/image-198.png",
+  "references": [
+    "generated/storyboard/terminal-later-v001/image-192.png",
+    "generated/character-development/storyteller-reference-v002/image-187.png",
+    "generated/storyboard/guest-arrival-v008/image-188.png",
+    "generated/character-development/harper-angle-reference-v001/image-64.png",
+    "generated/character-development/taffy-angle-reference-v002/image-66.png"
+  ],
+  "prompt": "production/historian-summons-v001/image-198.prompt.txt",
+  "status": "pending user review; screen continuity issue",
+  "review": "Harper and Taffy startled at terminal, historian composed at threshold with ivory stripe/emblem, separate escort behind with three-dot badge. Four arms and two legs readable on each ant; two rooted antennae each. Empty trays retained, bench/pier/door relationships recognizable. ISSUE: screen reverted to192 simple branching nodes rather than195/196 cave diagram requested. Do not silently infer Harper closed interface; this requires correction or explicit editorial choice before motion. No Kling or canonical timing edits."
+}

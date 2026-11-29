@@ -1,5 +1,53 @@
 # Open Up the Secret Room story notes
 
+## Image208 — coordinated palette revision, Stability first (2026-11-28)
+
+After three-way comparison user specifies all three: Stability TEAL with BLACK stripe, Expression brighter RED with WHITE stripe, Understanding LIGHT GRAY with WHITE stripe. Keep outfit types/cuts. Generated ONLY Stability208 first, recolor of204; teal and consistent anatomical-left black stripe in both poses, four-arm anatomy retained. Pending review. Saved `generated/character-development/council-living-stability-v004/image-208.png`; prompt/receipt in matching production folder. Next: recolor206 red/white then207 light-gray/white, preserving one-image-at-a-time feedback. Prior204/206/207 color comparison superseded; rebuild when new set ready. No scene/timeline/Kling changes. Next image209.
+
+## Image203 — practical colored council clothing (2026-11-28)
+
+User clarifies living leaders should register against statues anatomically, NOT dress like statues: simplify ceremonial clothes into practical council/control-room workwear, each leader a unique clothing color. Assistant proposes deep blue Stability, plum Expression, sage green Understanding (exact palette not yet approved). Generated ONLY Stability203 revision from202: blue sleeveless fitted wrap with four arm openings, short split hip garment, small pocket/belt, no ornate mantle/gold tabard. Four arms/two legs per standing/seated pose readable, copper chitin/head maintained. Pending user review. Saved `generated/character-development/council-living-stability-v002/image-203.png`; prompt/receipt in production equivalent. Queue updated: review203, then Expression11→living plum, then Understanding12→living sage, one at a time. Chair remains pose support, council rail seating unchanged. No scenes/Kling/timeline edits. Next image204.
+
+## Image200 — historian-only summons, modest widening (2026-11-28)
+
+User removes guard entirely because it complicates staging; requests previous reaction shot only a little wider, stable room proportions, storyteller behind beckoning. Generated ONE200 from197/194/192/187/75. Three figures only, Harper still right beside terminal, shorter stocky Taffy left, historian left-rear with four arms and ivory historian stripe. Pair turn back apprehensively, cave screen retained, bench left. Pending review. Saved `generated/storyboard/historian-summons-v003/image-200.png`; prompt/receipt in matching production folder.199 guard staging superseded; do not reintroduce guard in this summons shot. No Kling, canonical timeline/animatic unchanged. Next image201.
+
+## Image199 — new summons blocking and smaller Taffy (2026-11-28)
+
+User rejects198 scale/blocking: wants widening from prior reaction shot, historian BEHIND pair already inside, guard IN FRONT unable to see what historian can. Generated ONE199 using197,187,188 guard,75 scale and196 screen. Taffy visibly shorter, pair startled turning back, historian rear-left, guard foreground-right back/side to terminal, cave diagram preserved. Pending review. Caveat: bench/terminal spatial relationship drifted and Harper is farther from terminal than prior close-up; not an exact pullback match. Guard badge now reads on rear/side wrap. No additional automatic revision. Saved `generated/storyboard/historian-summons-v002/image-199.png`, prompt/receipt in matching production folder. First tool attempt rejected for6refs before generation; retried with5refs, only one image generated. No Kling/canonical edit. Next image200.
+
+## Image198 — storyteller returns, pair caught off guard (2026-11-28)
+
+User makes the returning host the established storyteller: Harper/Taffy startled and slightly frightened, uncertain whether he saw their terminal investigation; he pretends not to have noticed. Generated ONE198 with historian at threshold, guard a step behind, pair beside terminal. Historian ivory stripe/emblem, guard three-dot badge, four arms/two legs per ant, empty trays and room geometry retained. ISSUE for review: image reverted terminal to192 branching nodes rather than the cave diagram. Do not invent interface concealment/reset action to explain it; correct or explicitly decide with user before animation. Candidate pending review, no Kling. Saved `generated/storyboard/historian-summons-v001/image-198.png`, prompt/receipt in matching production folder. Planned summons3303–3385; no canonical edit/render changes. Next image199.
+
+## Terminal discovery — recognition insert and shared explanation (2026-11-28)
+
+194 geometry accepted. User proposes brief actual-entrance recall between terminal close-up and return with Taffy now crowded close over Harper's shoulder. Harper silently explains the screen control; hacking access is assumed, no break-in exposition required. Establish she knows how to open the way if she chooses/has opportunity; she does not activate it now. Cutaway is recognition/recall, not evidence concealment has actually disengaged. Preserve later interrupted first opportunity and deliberate witnessed refusal.
+
+Checked lyric frames: post-wipe2956–3113 gives157frames/6.542s; following concealment lines3113–3303 add190frames/7.917s before summons. Proposed subdivisions in `production/terminal-discovery-edit-v001/plan.json`:12frames settled192,36frames194,15frames entrance recall,94frames new close two-shot. Boundaries follow lyric-word markers2956/2968/3004/3019/3113. Not yet applied to canonical edit. Next visual candidate: same terminal with Taffy physically joining Harper, within her shoulder space; preserve192 room geography. One image at a time, no new image or Kling this turn. Next image195.
+
+## Kling colony introduction — ambitious take v001 (2026-11-28)
+
+User asks to execute the stronger camera approach, introducing the active city rather than a gentle push. One Kling4.0 Omni reference5s1080p16:9 output submitted using158 as opening scene,161 as ant design,162 as infrastructure reference. Correct references/settings visually checked before one click; no retries or gentle comparison generated. Generate quoted75credits; visible balance743→678 (65difference), so per-task billed cost remains unconfirmed. Material327846336314013, slot955656799439437857. Prompt and receipt: `production/colony-push-kling-v001/`.
+
+Original retained at `generated/kling-tests/colony-push-v001/colony-push-original-1080p.mp4`:1920x1080,24fps,121frames,5.041667s,20.95MB. SHA256 and provider link in receipt. Browser download link was blocked by client; downloaded the exact observed provider original link and verified stream. Original source remains canonical outside WIP. Source contains audio; disregard it for the music edit.
+
+Sampled review: begins with whole moon, rapid strong approach into central amber hall around1.5–2.5s, active workshop by~3s with foreground walkers and worktable inhabitants. Paper/watercolor/ink look broadly retained. Interior is reconstructed around162C; do not claim strict continuity of every original city building. Inspect transition and arm/hand continuity in playback. Full take awaiting user review. No automatic retry or further generation.
+
+Musical slot remains L22/L3-I148 frames2295–2348,53frames (2.208s). Planned source window frames24–77 exclusive leaves24-frame lead and44-frame tail on the actual121frame source; this selection may barely reach the final activity, so inspect source-slip choices with user before inserting. No retiming or replacement of canonical v009. Review samples under `generated/wip/previews/colony-push/v001/`, reproducible recipe recorded. No source cleanup. Next image label163 unchanged.
+
+## Image 162 — colony construction references / ambitious camera test (2026-11-28)
+
+User approves161 and asks for enlarged construction components derived from later colony imagery, to guide detail revealed by a dramatic move into158.162 is one four-study reference sheet from158/151/160: A open pavilion, B connected stairs/platforms with low curbs, C shared work/storage bay, D stone/tissue/membrane/light-node junction. Same paper/watercolor/ink material. Pending review. A reads as work pavilion, not distinctly domestic; B some light panels are rectangular. No new inhabitants;161 separately supplies ant designs. Next label163. Prompt/receipt under `production/society-architecture-reference-v001/`; output under `generated/references/society-architecture-reference-v001/`.
+
+Two future Kling trials requested in principle: (1) restrained gentle push, (2) deliberately ambitious move from the moon cutaway into a much closer busy colony with inhabitants walking and doing activities. User explicitly wants an extreme test to discover coherence limits, not a promise that the difficult move will succeed. Do not silently soften the ambitious test into another gentle zoom. Image158 governs opening composition,161 ant design,162 infrastructure detail. Keep paper textures attached to surfaces and avoid architecture morphing. The reference-sheet layout itself must never appear in footage. Actual reference binding/model/settings and clip duration must be checked before spending credits. Preserve source lead-in and lead-out and the53-frame edit window; a longer experiment need not change song timing. No Kling submission yet; one sheet generated for feedback. Canonical shotlist/animatic v009 unchanged.
+
+## Image 161 — society ant animation reference (2026-11-28)
+
+User requests one reference sheet before the first Kling test, to maintain coherence between opening society image158 and subsequent157/151.161 derives three adult silhouettes from those approved later shots: A robust chestnut, B tall slender ochre, C compact bronze. Full figures with four visible arms/two legs and matching enlarged beaked heads; dark eyes, segmented appendages, neutral wraps, artist-paper/watercolor/ink finish. Candidate pending review. Not a new cast of leaders or a replacement for main-story character references. Head angle variation remains modest; not a full turnaround. Prompt/receipt under `production/society-ant-reference-v001/`; image under `generated/character-development/society-ant-reference-v001/`. Next label162.
+
+Proposed first Kling test remains L22 (Hear the story of the family), canonical L3-I148 using158, frames2295–2348 (53frames/2.208s). Direction discussed: gentle push toward city, restrained living-network glow and small resident motions, preserve paper texture/ink geometry. Proposed5-second take includes lead-in/out: initial edit source1.0–3.208s, subject to review of actual action. No task submitted. Supporting sheet guides species/material only;158 still governs composition/palette. Reference binding method and provider settings remain to be checked before submission. User reviews this one sheet before proceeding. Canonical edit/v009 unchanged. No new video or animatic rendered.
+
 ## Animatic v009 — putting away, then quietly patrolling (2026-11-27)
 
 User approves160 and the complementary movement across this long passage:153 workers putting goods away;160 caretaker patrolling and keeping everything quiet and in place. Replaced159 with160 in stable shot L8-I159, updated directions for both shots. Timing unchanged:153 frames2618–2701 (3.458s),160 frames2701–2787 (3.583s). Gentle pullback/rightward drift planned for160. All other artwork, boundaries and prompt locks unchanged. No re-planning required for artwork/direction-only update.
@@ -966,3 +1014,46 @@ is in [STORY-TIMELINE.md](STORY-TIMELINE.md); the editable scene source is
 [scenes.json](production/story-timing-v002/scenes.json). After reviewing this
 scene pass, break selected scenes into shots, merge the shot plan, then develop
 starter images. No new imagery or paid motion is needed for this review.
+
+
+## 2026-11-28 — Energetic cooperation animation test
+
+User approves the first ambitious city approach. Carry that energy into L23: the central collaborator needs help steadying a vane; left and right collaborators step in and align it together, activating a coordinated light response. A forward dolly with shallow right arc makes the action spatially engaging.157 governs the cool scene palette/materials,161 only ant anatomy; no162 infrastructure reference needed.8-second source with moving handles around the115-frame song slot; prompt and submission receipt in production/cooperation-kling-v001. Canonical timing remains unchanged pending review.
+
+Cooperation test completed: original8.042s/193frames retained locally; sampled frames show help/combined lift/light response and wide-to-close movement, cool palette preserved. Center ant partially obscured by the vane. Await playback feedback; no canonical edit changed.
+
+
+### Required pre-Kling review (2026-11-28)
+Never submit Kling until both assistant review and explicit user approval of the exact starter image. Every revised starter resets approval. Inspect antenna attachment/orientation as well as count, arm roots and visibility, hands and geometry. Do not infer approval from a prior request to retry. Cooperation take1 retained as fallback; v002 held pending corrected starter approval.
+
+
+## 2026-11-28 — Cooperation retry after starter approval
+
+User approved frontal starter165 and corrected anatomy reference166, then explicitly authorized one retry. Cooperation v002 completed8.042s/193frames at24fps1080p. Stronger sampled center arm continuity: lower pair readable at controls through shared lift and payoff, upper far arm sometimes occluded by vane. Corrected antennae retained more coherently; no anatomy perfection claim. Keep v001 as fallback and both original takes locally. Await user selection, canonical v009 unchanged.
+
+
+### Cooperation anatomy lesson — 2026-11-28
+User review supersedes sampled optimism: take2 still merges center arms and turns the head incorrectly. Establish rational broad beak geometry in reference first, then approved starter. No separate human-like nose/chin: broad oral plate with corner cusps and lowest center cusp hides lower jaw.167 candidate pending. Future motion keeps lower pair planted/readable on table while upper pair handles apparatus. No additional video authorized before starter approval.
+
+
+## 2026-11-28 — cooperation Take3 experiment
+
+Starter170 and reference169 approved. One8-second Kling take submitted with lighter direction: a single four-arm/two-leg anatomy reminder and the center ant’s lower hands resting on separate lower controls throughout. Upper hands do the vane work and brief beckon. Retain collaboration, lively movement and forward/right-arc camera. Exact prompt and experiment rationale: `production/cooperation-kling-v003/`.
+
+Working observation from user: small ambiguities and broken details present in both starter and reference may be amplified into motion as the model rationalizes them. Improved inputs matter. Center four-arm continuity remains uncertain despite visible arms in the still; side characters have fared better. Low sample size, changed starter/head, prompt and stochastic generation prevent causal conclusions; possible provider-side changes are unverified. Compare Take3, don’t automatically retry or replace the edit.
+
+## Departure into interrupted hack — Image184 (2026-11-28)
+
+Approved direction: brief storyteller exit during Gonna open, dissolve into same room after a short wait, dimmer general lighting and empty food trays; unchanged clothing. Laptop-screen-size wall terminal with two substantial controls. Harper opens deeper interface on Open up the secret room, Taffy joins during Come on through. First departure still184 generated for review; later matching frame and Kling await review. Room architecture should remain registered during proposed18-frame passage-of-time dissolve, camera push follows after dissolve. No canonical timing changes yet.
+
+## Storyteller as later witness — continuity direction (2026-11-28)
+
+User proposes the storyteller also witnesses Harper deliberately refusing the concealment override, with a recognizable clothing detail maintained across appearances. Treat storyteller as intended witness for the next planning pass; whether this same character performs the eventual breakout remains open. This replaces the separate curious elder as the default witness in the latest pacing proposal, subject to continuing review. Existing host appearances:134 welcoming arrival,156 story introduction,155 cropped foreground shoulder/head/hand,185 departure. Broad species and teal/ochre wrap identity consistent, but neckline/drapery and small pattern vary; no strong unique costume identifier yet. Proposed, not yet approved or generated: a broad pale-ivory band along the existing deep-teal shoulder wrap, continuous front/shoulder/back, avoiding limb roots; no new complex accessory or anatomy feature. Review one revised starter first, then apply approved cue to earlier views as needed. No image batch, paid generation or timeline changes.185 composition and smaller Taffy approved before this costume discussion. Next image186.
+
+## Storyteller reference before scene updates (2026-11-28)
+
+User approves broad pale stripe concept and requests separate reference sheet before revising earlier appearances. Image186 gives three full-body directions, pending review. Rear stripe appears to switch shoulders; not yet definitive clothing continuity. No scene updates or paid animation. Next image187.
+
+## Image192 — later terminal frame (2026-11-28)
+
+191 approved, all historian continuity scenes accepted.192 is matching later room for passage-of-time dissolve: empty food trays, subdued lighting, host absent, Harper at laptop-sized wall terminal, Taffy seated watching. Open corridor preserved; no containment proof or exterior override activation depicted. Pending starter review; no footage.
