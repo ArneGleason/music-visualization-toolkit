@@ -6,7 +6,7 @@ User selects Image222 for animatic trial, retaining concern about the arm perspe
 
 Canonical shotlist updated via shotplan --merge; frozen inputs, preparation recipe, change/verification receipts and timing review in `production/story-stills-v014/`. No new generated footage. Remaining story resumes with Council refusal; planned block3495–3673. Continue one starter at a time, and no Kling until exact starter reviewed.
 
-GitHub backup prepared at public release `secret-room-20261128-council-v001`: all stills through222, alternatives/references, source audio/timing, retained original Kling takes and two reused opening clips; **no assembled MP4 previews/WIP/caches**. Restore via `media-manifest.json`;296 files with SHA256 checksums. Release/push status recorded in checkpoint receipt after verification. Retention audit found no eligible deletion; no original media removed. Next image223.
+GitHub backup prepared at public release `secret-room-20261128-council-v001`: all stills through222, alternatives/references, source audio/timing, retained original Kling takes and two reused opening clips; **no assembled MP4 previews/WIP/caches**. Restore via `media-manifest.json`;296 files with SHA256 checksums. Published and verified: commit `e242e49` pushed to main; GitHub archive SHA256 matches local manifest. Receipt: `production/checkpoint-20261128/publication.json`. Retention audit found no eligible deletion; no original media removed. Next image223.
 
 ## Image222 — lower gesture separates Harper hand from Expression (2026-11-28)
 
