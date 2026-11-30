@@ -2,7 +2,7 @@
 
 ## GitHub checkpoint — 2026-11-30
 
-Checkpoint through Image296 and full animatic v019 (67 shots,5588 frames). Scripts, prompts, notes and timing snapshots in Git; 376 retained media files in public release `secret-room-20261130-ending-v001`. Archive verified locally; publication confirmation is recorded in `production/checkpoint-20261130/publication.json`. Assembled previews, decoded caches and runtime logs/PIDs excluded. Image295 approved;296 awaits review. Whole-moon reference next. No new footage generated.
+Checkpoint through Image296 and full animatic v019 (67 shots,5588 frames). Scripts, prompts, notes and timing snapshots in Git; 376 retained media files in public release `secret-room-20261130-ending-v001`. Archive verified locally and GitHub SHA256 matches; publication confirmation is recorded in `production/checkpoint-20261130/publication.json`. Assembled previews, decoded caches and runtime logs/PIDs excluded. Image295 approved;296 awaits review. Whole-moon reference next. No new footage generated.
 
 ## Image296 — high-altitude moon reference (2026-11-29)
 
