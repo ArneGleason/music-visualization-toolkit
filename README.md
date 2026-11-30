@@ -4,7 +4,7 @@
 
 | Project | Checkpoint |
 | --- | --- |
-| [Open Up the Secret Room](projects/open-up-the-secret-room/CONTINUE-HERE.md) | Full animatic v014 through Council request:43 shots,2:25.625. Image222 selected for trial; arm perspective remains a second-pass concern. Public checkpoint2026-11-28 includes stills through222 and source media; assembled previews excluded. |
+| [Open Up the Secret Room](projects/open-up-the-secret-room/CONTINUE-HERE.md) | Full animatic v019 ready:67 shots,3:52.83, approved293 replaces244 in shot57. Notes player localhost:8795. Pod reference295 approved; high-altitude moon296 pending, whole-moon reference next. Public checkpoint through296; release secret-room-20261130-ending-v001. |
 
 See [project workflow](docs/PROJECT_WORKFLOW.md) for handoff and retention.
 

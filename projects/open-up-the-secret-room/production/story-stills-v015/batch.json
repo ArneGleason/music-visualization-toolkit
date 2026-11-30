@@ -1,0 +1,142 @@
+{
+  "format": "musical-anchors-v1",
+  "id": "story-stills-v015",
+  "promptLock": "TA REMAINDER LOCK v036: Realistic illustrated cinematic desert-colony caper; dimensional natural faces and material detail, not Disney or photoreal live action. Approved direct character references govern identity; Harper retains her established short hair and outfit; Taffy is portly with full cheeks and large rounded ears. Humanoid hands have four fingers plus one thumb and natural wrists. Scrapper is kind beaked ant alien with four arms, two bare clawed legs, metallic-knit sleeveless top, separate teal wrap and canvas powered-tool belt. Private guards wear cream uniforms and cobalt armor. Ship is the approved broad ivory/teal Harrier motorhome, stubby wings, one fin, four side vector nozzles, fixed recessed forward nose radar and missing machinery covers. No external radar dish or pre-Harrier twin engine pods. Clean landscape16:9 single starter frame, no titles, borders, rulers, readable Earth text or montage. Depict the setup just before action; all necessary visible participants and props already present, no duplicated characters or future outcomes prematurely enacted. END LOCK.",
+  "endAnchor": "line-041:start",
+  "shots": [
+    {
+      "id": "L11-I200",
+      "startAnchor": "line-035:start",
+      "title": "Absorbed, then interrupted — one continuous shot",
+      "reviewDirection": "0–2.42s absorbed at terminal; 2.42–5.25s pull back to historian and startled turn. Reverse-generation plan from200; still represents ending pose, not animated footage.",
+      "actionTimes": [
+        {
+          "startFrame": 3177,
+          "endFrameExclusive": 3235,
+          "text": "Tight on pair absorbed in terminal. Cloak remains active. Still200 shows the planned END pose."
+        },
+        {
+          "startFrame": 3235,
+          "endFrameExclusive": 3303,
+          "text": "SAME SHOT: pull back, reveal historian beckoning; pair turn startled. End in this pose."
+        }
+      ],
+      "generationPlan": "Generate forward from200: push in while pair return attention to screen; historian lowers hand. Reverse finished take. Keep historian planted and speech minimal.",
+      "sceneId": "L11",
+      "starterImage": "generated/storyboard/historian-summons-v003/image-200.png",
+      "imageLabel": "Image 200",
+      "description": "0–2.42s absorbed at terminal; 2.42–5.25s pull back to historian and startled turn. Reverse-generation plan from200; still represents ending pose, not animated footage.",
+      "status": "animatic_still_review",
+      "animaticTreatment": "static_hold"
+    },
+    {
+      "id": "L12-I216",
+      "startAnchor": "line-036:start",
+      "title": "Council of Three — establish the chamber",
+      "reviewDirection": "Establish all Three, their circular seating and shared display for4.92s. Historian presents the pair; councillors invite an explanation.",
+      "actionTimes": [
+        {
+          "startFrame": 3303,
+          "endFrameExclusive": 3385,
+          "text": "Establish the Council room, all Three and circular display. Historian introduces the visitors."
+        },
+        {
+          "startFrame": 3385,
+          "endFrameExclusive": 3421,
+          "text": "SAME SHOT: the Three attend to the pair; an inviting gesture asks why they are here."
+        }
+      ],
+      "sceneId": "L12",
+      "starterImage": "generated/storyboard/council-arrival-v010/image-216.png",
+      "imageLabel": "Image 216",
+      "description": "Establish all Three, their circular seating and shared display for4.92s. Historian presents the pair; councillors invite an explanation.",
+      "status": "animatic_still_review",
+      "animaticTreatment": "static_hold"
+    },
+    {
+      "id": "L12-I223",
+      "startAnchor": "83.2.23",
+      "title": "Harper explains; Taffy wishes — one continuous shot",
+      "reviewDirection": "Harper indicates current moon, then yields to Taffy, who eagerly indicates blue destination. No cut between speakers;224 is acting reference only.",
+      "actionReferenceImage": "generated/storyboard/council-taffy-wishes-v001/image-224.png",
+      "actionTimes": [
+        {
+          "startFrame": 3421,
+          "endFrameExclusive": 3495,
+          "text": "Harper explains and indicates their current moon. Taffy listens, ready to contribute."
+        },
+        {
+          "startFrame": 3495,
+          "endFrameExclusive": 3533,
+          "text": "SAME SHOT: Taffy eagerly indicates the blue destination; Harper turns to listen. No cut to224."
+        }
+      ],
+      "sceneId": "L12",
+      "starterImage": "generated/storyboard/council-explanation-reverse-v001/image-223.png",
+      "imageLabel": "Image 223",
+      "description": "Harper indicates current moon, then yields to Taffy, who eagerly indicates blue destination. No cut between speakers;224 is acting reference only.",
+      "status": "animatic_still_review",
+      "animaticTreatment": "static_hold"
+    },
+    {
+      "id": "L12-I89",
+      "startAnchor": "line-039:start",
+      "title": "Council assessment — earlier design placeholder",
+      "reviewDirection": "Reverse to councillors: a brief exchanged look and measured refusal. Earlier89 stages the beat; living costumes need the approved209/210 references.",
+      "continuityStatus": "Earlier story-pass placeholder; superseded Council costumes, not generation-ready.",
+      "actionTimes": [
+        {
+          "startFrame": 3533,
+          "endFrameExclusive": 3576,
+          "text": "Council exchanges a look; a restrained gesture signals refusal. Earlier costume design is a placeholder."
+        }
+      ],
+      "sceneId": "L12",
+      "starterImage": "generated/storyboard/council-deliberation-v003/image-89.png",
+      "imageLabel": "Image 89",
+      "description": "Reverse to councillors: a brief exchanged look and measured refusal. Earlier89 stages the beat; living costumes need the approved209/210 references.",
+      "status": "animatic_still_review",
+      "animaticTreatment": "static_hold"
+    },
+    {
+      "id": "L12-I91",
+      "startAnchor": "line-039:end",
+      "title": "The decision lands — earlier reaction placeholder",
+      "reviewDirection": "On the echoes, Taffy loses hope and Harper understands they must stay. Hold their reaction; no extra exposition. Earlier91 is a staging placeholder.",
+      "continuityStatus": "Earlier story-pass character/room treatment; review before final generation.",
+      "actionTimes": [
+        {
+          "startFrame": 3576,
+          "endFrameExclusive": 3673,
+          "text": "Taffy’s hope fades. Harper understands they must remain. Hold the reaction through the echoes."
+        }
+      ],
+      "sceneId": "L12",
+      "starterImage": "generated/storyboard/pair-council-reaction-v001/image-91.png",
+      "imageLabel": "Image 91",
+      "description": "On the echoes, Taffy loses hope and Harper understands they must stay. Hold their reaction; no extra exposition. Earlier91 is a staging placeholder.",
+      "status": "animatic_still_review",
+      "animaticTreatment": "static_hold"
+    },
+    {
+      "id": "L13-I96",
+      "startAnchor": "line-040:start",
+      "title": "Back out of sight — earlier return placeholder",
+      "reviewDirection": "Return to holding room. They remain confined to protect the hidden world. Earlier96 stages the return; do not imply the final moral choice has happened.",
+      "continuityStatus": "Earlier escort/room staging placeholder; current historian/character continuity needs review.",
+      "actionTimes": [
+        {
+          "startFrame": 3673,
+          "endFrameExclusive": 3840,
+          "text": "They are taken back to the holding room, kept out of sight. The later choice at the terminal is still ahead."
+        }
+      ],
+      "sceneId": "L13",
+      "starterImage": "generated/storyboard/holding-return-v001/image-96.png",
+      "imageLabel": "Image 96",
+      "description": "Return to holding room. They remain confined to protect the hidden world. Earlier96 stages the return; do not imply the final moral choice has happened.",
+      "status": "animatic_still_review",
+      "animaticTreatment": "static_hold"
+    }
+  ]
+}

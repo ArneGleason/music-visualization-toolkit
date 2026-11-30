@@ -1,0 +1,8 @@
+{
+  "image": 273,
+  "status": "pending review",
+  "source": "build.py",
+  "reproduce": "./.venv/bin/python3 projects/open-up-the-secret-room/production/pod-cradle-blockout-v005/build.py",
+  "change": "Floor RGB220,199,153 only; geometry, camera and two lights preserved from272",
+  "verification": "Rendered and visually inspected floor/wall contrast and retained cast shadows."
+}

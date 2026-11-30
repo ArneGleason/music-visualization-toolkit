@@ -1,0 +1,21 @@
+{
+  "status": "ready for playback review",
+  "date": "2026-11-29",
+  "fps": 24,
+  "fullFrames": 3840,
+  "sectionFrames": 821,
+  "shots": 45,
+  "timingUnchanged": true,
+  "approvedImages": [
+    225,
+    226,
+    228
+  ],
+  "checks": [
+    "Preparation asserts first42 shots unchanged and every cut frame unchanged.",
+    "Renderer validates24fps,3840 frames and audio; section export validates821 frames and audio.",
+    "Review API returns45 shots and3840 frames.",
+    "Sampled frames3533,3576,3673; visually inspected historian caption/screen."
+  ],
+  "newVideoGeneration": false
+}

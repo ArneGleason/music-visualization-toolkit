@@ -1,0 +1,20 @@
+{
+  "label": "Image 251",
+  "tool": "built-in image_gen",
+  "source": "/Users/arnegleason/.codex/generated_images/01a213d6-5dc3-7223-bfcc-c98aad91d8a8/exec-fe79e24e-4e17-47d9-81d8-fd3d9996b70f.png",
+  "output": "generated/storyboard/launch-order-console-v003/image-251.png",
+  "prompt": "production/launch-order-console-v003/image-251.prompt.txt",
+  "references": [
+    "generated/storyboard/launch-order-console-v002/image-250.png",
+    "generated/character-development/storyteller-reference-v002/image-187.png"
+  ],
+  "status": "superseded by252: close launch-tube wall and entrance rim",
+  "shotId": "L16-E05",
+  "startFrame": 4985,
+  "endFrameExclusive": 5060,
+  "durationFrames": 75,
+  "fps": 24,
+  "lyric": "Musical space after here on the moon",
+  "review": "Recomposed: historian right, camera behind left shoulder, sash/back emblem clearly visible, anatomical left hand on console. Council display retained on left. No Harper/Taffy or compressed pod hatch. Checked against243 after generation was submitted: console is established immediately left of pod hatch when viewed from bay. Preserve that physical placement; tight251 crops hatch out and therefore does not establish exact console/hatch adjacency. Background is generalized bay architecture. Pending user review; no Kling or preview render.",
+  "layoutReference": "generated/storyboard/launch-bay-reveal-v001/image-243.png"
+}

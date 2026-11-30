@@ -1,0 +1,16 @@
+{
+  "label": "Image 223",
+  "tool": "built-in image_gen",
+  "source": "/Users/arnegleason/.codex/generated_images/01a213d6-5dc3-7223-bfcc-c98aad91d8a8/exec-a5c91882-0d6b-4b3b-8560-aaaf5cc5d9db.png",
+  "output": "generated/storyboard/council-explanation-reverse-v001/image-223.png",
+  "references": [
+    "generated/storyboard/council-explanation-v009/image-222.png",
+    "generated/character-development/harper-angle-reference-v001/image-64.png",
+    "generated/character-development/taffy-angle-reference-v002/image-66.png",
+    "generated/character-development/pair-height-reference-v001/image-75.png"
+  ],
+  "prompt": "production/council-explanation-reverse-v001/image-223.prompt.txt",
+  "status": "user approved; selected replacement for Image222 request coverage",
+  "review": "True reverse medium two-shot from Council side: Harper right near-frontal, Taffy left, visitor doorway background, circular display foreground. Violet parent planet cropped at far left, blue and ochre moons separate between faces; amber ant icon identifies present moon. Harper has two clear arms, natural bent pointing elbow, other hand down; Taffy stocky and shorter. Faces and gestures unobstructed. Warm amber architecture with cool hologram illumination. User to review likeness/style and geography. Existing animatic remains v014 with216/222 until review. No Kling requested or submitted.",
+  "userReview": "Much simpler, much better; easy to get in one shot. Follow with Council questions/reactions and Taffy explaining destination."
+}

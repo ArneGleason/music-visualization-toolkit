@@ -1,0 +1,20 @@
+{
+  "label": "Image 258",
+  "tool": "built-in image_gen",
+  "source": "/Users/arnegleason/.codex/generated_images/01a213d6-5dc3-7223-bfcc-c98aad91d8a8/exec-83459a1c-c384-4e69-810a-0445a3e6a309.png",
+  "output": "generated/storyboard/pod-launch-reaction-v001/image-258.png",
+  "prompt": "production/pod-launch-reaction-v001/image-258.prompt.txt",
+  "references": [
+    "generated/storyboard/pod-appeal-exterior-v002/image-256.png",
+    "generated/storyboard/pod-boarding-v001/image-244.png",
+    "generated/character-development/harper-angle-reference-v001/image-64.png",
+    "generated/character-development/taffy-angle-reference-v002/image-66.png"
+  ],
+  "status": "superseded by259: corrected seating geometry",
+  "shotId": "L16-E10A",
+  "startFrame": 5409,
+  "endFrameExclusive": 5457,
+  "durationFrames": 48,
+  "fps": 24,
+  "review": "Tight oblique two-shot inside closed pod, Harper left/Taffy nearer right, startled mutual gaze and reachable grips. Both sit against backrests, restored amber/cyan light; no exterior hatch border. Taffy larger in foreground perspective; assess likeness/scale before animation. Two hands each, readable grasp poses. No Kling or preview render."
+}

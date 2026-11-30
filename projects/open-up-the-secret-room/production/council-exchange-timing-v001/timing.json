@@ -1,0 +1,95 @@
+{
+  "status": "proposal, not applied to canonical edit",
+  "fps": 24,
+  "date": "2026-11-29",
+  "sourceShotlist": "shots/shotlist.json",
+  "sourceLyrics": "production/story-stills-v014/lyrics.compiled.json",
+  "currentEditEndsFrameExclusive": 3495,
+  "recommendation": "One continuous112-frame Harper-to-Taffy shot from3421 to3533, starting from223.224 is pose/acting reference, not an approved new cut or mandated end frame.",
+  "cutRule": "Each cut should make a significant camera/framing change unless a deliberate match cut. Avoid slight position-change jump cuts.",
+  "rows": [
+    {
+      "startFrame": 3385,
+      "endFrameExclusive": 3421,
+      "frames": 36,
+      "durationSeconds": 1.5,
+      "startTime": "2:21.042",
+      "endTime": "2:22.542",
+      "lyric": "We’re still here",
+      "coverage": "Council arrival — Image216",
+      "direction": "Cut into chamber; the Three invite an explanation."
+    },
+    {
+      "startFrame": 3421,
+      "endFrameExclusive": 3495,
+      "frames": 74,
+      "durationSeconds": 3.0833333333333335,
+      "startTime": "2:22.542",
+      "endTime": "2:25.625",
+      "lyric": "Here on the moon",
+      "coverage": "Harper explains — Image223",
+      "direction": "Harper indicates the current moon; Taffy watches and readies his response."
+    },
+    {
+      "startFrame": 3495,
+      "endFrameExclusive": 3533,
+      "frames": 38,
+      "durationSeconds": 1.5833333333333333,
+      "startTime": "2:25.625",
+      "endTime": "2:27.208",
+      "lyric": "Sink on back and wait for wishes",
+      "coverage": "Taffy takes over — same continuous shot",
+      "direction": "Harper lowers her hand and turns to listen; Taffy eagerly indicates the blue destination. Image224 is an acting reference, not a separate cut."
+    },
+    {
+      "startFrame": 3533,
+      "endFrameExclusive": 3576,
+      "frames": 43,
+      "durationSeconds": 1.7916666666666667,
+      "startTime": "2:27.208",
+      "endTime": "2:29.000",
+      "lyric": "Just so stuck up from the show",
+      "coverage": "Reverse to Council reaction — new still needed",
+      "direction": "One measured exchanged look and a restrained refusal gesture; no extended conversation."
+    },
+    {
+      "startFrame": 3576,
+      "endFrameExclusive": 3673,
+      "frames": 97,
+      "durationSeconds": 4.041666666666667,
+      "startTime": "2:29.000",
+      "endTime": "2:33.042",
+      "lyric": "Show echoes / musical tail",
+      "coverage": "Decision lands / pair reaction",
+      "direction": "Return to pair for hope fading and acceptance of enforced stay. Exact internal split, if needed, awaits listening review; individual echoes are not timed in the lyric file."
+    },
+    {
+      "startFrame": 3673,
+      "endFrameExclusive": 3840,
+      "frames": 167,
+      "durationSeconds": 6.958333333333333,
+      "startTime": "2:33.042",
+      "endTime": "2:40.000",
+      "lyric": "Easy staying out of sight",
+      "coverage": "Back in the holding room",
+      "direction": "Their continued confinement protects the concealed civilization."
+    }
+  ],
+  "comparison": {
+    "separateShotsFrames": [
+      74,
+      38
+    ],
+    "continuousShotFrames": 112,
+    "continuousShotSeconds": 4.666666666666667,
+    "totalCouncilFrames": 288,
+    "totalCouncilSeconds": 12.0
+  },
+  "generationPlanningOnly": {
+    "leadInFrames": 24,
+    "leadOutFrames": 24,
+    "minimumUsefulCoverageFrames": 160,
+    "minimumUsefulCoverageSeconds": 6.666666666666667,
+    "note": "One-second handles are proposed capture slack, not extra timeline duration. No provider duration chosen and no generation authorized by this timing review. Select actual trim after playback."
+  }
+}

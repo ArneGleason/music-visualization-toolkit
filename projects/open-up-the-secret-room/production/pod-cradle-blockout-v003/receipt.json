@@ -1,0 +1,12 @@
+{
+  "image": 271,
+  "type": "deterministic3D lighting study",
+  "status": "pending user review",
+  "source": "build.py",
+  "reproduce": "./.venv/bin/python3 projects/open-up-the-secret-room/production/pod-cradle-blockout-v003/build.py",
+  "geometry": "geometry.json",
+  "model": "pod-cradles.obj",
+  "cameraAndLight": "camera.json",
+  "verification": "Rendered and visually inspected rim shadow, cradle shadows and floor contacts. Same geometry/camera as270.",
+  "limits": "Simplified surfaces and approximate filtered point-light shadows; not production artwork."
+}

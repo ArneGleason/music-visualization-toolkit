@@ -1,0 +1,20 @@
+{
+  "label": "Image 259",
+  "tool": "built-in image_gen",
+  "source": "/Users/arnegleason/.codex/generated_images/01a213d6-5dc3-7223-bfcc-c98aad91d8a8/exec-6183b0f9-2c1e-425a-8131-231c22205cad.png",
+  "output": "generated/storyboard/pod-launch-reaction-v002/image-259.png",
+  "prompt": "production/pod-launch-reaction-v002/image-259.prompt.txt",
+  "references": [
+    "generated/storyboard/pod-launch-reaction-v001/image-258.png",
+    "generated/storyboard/pod-boarding-v001/image-244.png",
+    "generated/character-development/harper-angle-reference-v001/image-64.png",
+    "generated/character-development/taffy-angle-reference-v002/image-66.png"
+  ],
+  "status": "layout liked; superseded by260 for headroom and circulation",
+  "shotId": "L16-E10A",
+  "startFrame": 5409,
+  "endFrameExclusive": 5457,
+  "durationFrames": 48,
+  "fps": 24,
+  "review": "Rebuilt layout: Harper rear chair facing hatch/camera, Taffy right side facing center-left, empty chair left facing center-right; three chairs total with wall-backed seats and shared central footwell, fourth side entry/camera. Wider interior view makes geometry visible. Pair braces with restored lighting. Anatomical hands and body support readable. Slight camera perspective foreshortening; no exact geometric measurement claimed. Pending review; no Kling or preview render."
+}

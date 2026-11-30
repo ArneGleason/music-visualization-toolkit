@@ -1,0 +1,42 @@
+{
+  "eye": [
+    -1.3,
+    -8.0,
+    2.1
+  ],
+  "target": [
+    0.0,
+    -2.05,
+    0.95
+  ],
+  "focalPixels": 2076.802101841829,
+  "principalPoint": [
+    1253.9880317514344,
+    474.54993151891546
+  ],
+  "width": 1672,
+  "height": 941,
+  "projection": "perspective",
+  "apertureDiameterM": 1.8,
+  "lightPosition": [
+    -0.65,
+    -3.6,
+    2.55
+  ],
+  "lightTarget": [
+    0.0,
+    0.0,
+    0.5
+  ],
+  "shadowMap": 2048,
+  "ambient": 0.2,
+  "ceilingLightPosition": [
+    0.0,
+    0.0,
+    2.65
+  ],
+  "lightWeights": [
+    0.56,
+    0.56
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "label": "Image 239",
+  "tool": "built-in image_gen",
+  "source": "/Users/arnegleason/.codex/generated_images/01a213d6-5dc3-7223-bfcc-c98aad91d8a8/exec-d487d5de-9c7f-4971-b4a7-bac32b2b8f5b.png",
+  "output": "generated/storyboard/release-pair-glance-v001/image-239.png",
+  "prompt": "production/release-pair-glance-v001/image-239.prompt.txt",
+  "references": [
+    "generated/storyboard/holding-release-v001/image-237.png",
+    "generated/character-development/harper-angle-reference-v001/image-64.png",
+    "generated/character-development/taffy-angle-reference-v002/image-66.png",
+    "generated/character-development/pair-height-reference-v001/image-75.png"
+  ],
+  "status": "user approved",
+  "startFrame": 4345,
+  "endFrameExclusive": 4386,
+  "durationFrames": 41,
+  "fps": 24,
+  "review": "Tight shoulders/head two-shot, Taffy left/Harper right, mutual wary questioning eyeline. Clear substantial framing change from237. Adult identities based on64/66; no extra hands or figures. Harper upper hair cropped by tight composition. No Kling."
+}

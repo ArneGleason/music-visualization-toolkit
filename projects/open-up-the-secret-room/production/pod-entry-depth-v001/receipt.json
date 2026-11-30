@@ -1,0 +1,14 @@
+{
+  "label": "Image 261",
+  "tool": "built-in image_gen",
+  "source": "/Users/arnegleason/.codex/generated_images/01a213d6-5dc3-7223-bfcc-c98aad91d8a8/exec-0eb905d3-feab-4838-88fe-0daac684c313.png",
+  "output": "generated/storyboard/pod-entry-depth-v001/image-261.png",
+  "prompt": "production/pod-entry-depth-v001/image-261.prompt.txt",
+  "references": [
+    "generated/storyboard/pod-launch-reaction-v003/image-260.png",
+    "generated/storyboard/launch-bay-reveal-v001/image-243.png"
+  ],
+  "status": "user approved as spatial reference",
+  "role": "Architectural/entry-depth continuity reference; not automatically the launch-action starter",
+  "review": "Near threshold separated from three wall-backed seats by clear flat entrance landing; substantial side return walls and short structural entry throat/sealing collar. Harper rear, Taffy right, empty left; raised dome retained. Foreground floor now substantial, assess compactness against desired pod. No need to reveal seated faces through every exterior angle. Character blocking can bring them forward later. No Kling/render."
+}

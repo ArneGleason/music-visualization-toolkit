@@ -1,0 +1,20 @@
+{
+  "label": "Image 256",
+  "tool": "built-in image_gen",
+  "source": "/Users/arnegleason/.codex/generated_images/01a213d6-5dc3-7223-bfcc-c98aad91d8a8/exec-97e58861-864b-40c8-9aaa-caacca77dba0.png",
+  "output": "generated/storyboard/pod-appeal-exterior-v002/image-256.png",
+  "prompt": "production/pod-appeal-exterior-v002/image-256.prompt.txt",
+  "references": [
+    "generated/storyboard/historian-sash-decision-v001/image-254.png",
+    "generated/storyboard/pod-stall-reaction-v001/image-248.png",
+    "generated/storyboard/pod-appeal-exterior-v001/image-253.png"
+  ],
+  "status": "user approved",
+  "shotId": "L16-E06",
+  "startFrame": 5060,
+  "endFrameExclusive": 5137,
+  "durationFrames": 77,
+  "fps": 24,
+  "lyric": "Been stuck behind the picture",
+  "review": "Rebuilt253 geometry: full circular frame removed, only blurred near-left entrance edge; chair cushions visibly support both bodies, backrests immediately behind, rear third seat empty. Dark cabin and same expressions. Chair inward rotation modest, requires user review. Separate254 Taffy chair inward rotation/possible hatch occlusion remains follow-up, not silently changed. No Kling or preview render."
+}

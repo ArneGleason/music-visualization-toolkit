@@ -1,0 +1,27 @@
+{
+  "label": 268,
+  "type": "deterministic3D blockout",
+  "status": "pending user review",
+  "source": "build.py",
+  "model": "pod-cradles.obj",
+  "geometry": "geometry.json",
+  "viewer": "cradle-layout.html",
+  "reproduce": "./.venv/bin/python3 projects/open-up-the-secret-room/production/pod-cradle-blockout-v001/build.py",
+  "verification": [
+    "PNG visually inspected",
+    "viewer JavaScript syntax checked",
+    "headless browser overview rendered",
+    "view selection and rotation dispatched; interior view visually inspected"
+  ],
+  "dimensions": {
+    "interiorSphereDiameterM": 3.7,
+    "centerHeadroomM": 2.8,
+    "standingCircleDiameterM": 0.9
+  },
+  "limitations": [
+    "Human proxies and rectangular supports are layout placeholders",
+    "No finished material or character design",
+    "Wireframe shell is intentionally see-through",
+    "No video generated"
+  ]
+}

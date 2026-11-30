@@ -1,0 +1,125 @@
+{
+  "status": "applied to canonical edit and v015 animatic; user playback review pending",
+  "fps": 24,
+  "sourceLyrics": "production/story-stills-v014/lyrics.compiled.json",
+  "sourceEdit": "shots/shotlist.json",
+  "supersedesProposal": "production/council-exchange-timing-v001/timing.json",
+  "userDirection": "Use200 as reverse-generation starter to combine terminal absorption and interruption, freeing former41 for earlier Council establishment.",
+  "rows": [
+    {
+      "startFrame": 3113,
+      "endFrameExclusive": 3177,
+      "frames": 64,
+      "seconds": 2.6666666666666665,
+      "lyric": "How to hide out from the outside",
+      "direction": "Keep Image196 screen insert: consequence preview only."
+    },
+    {
+      "startFrame": 3177,
+      "endFrameExclusive": 3235,
+      "frames": 58,
+      "seconds": 2.4166666666666665,
+      "lyric": "From things faster than we go",
+      "direction": "First phase of one continuous reversed take based on200: pair absorbed in terminal; historian outside tighter crop."
+    },
+    {
+      "startFrame": 3235,
+      "endFrameExclusive": 3303,
+      "frames": 68,
+      "seconds": 2.8333333333333335,
+      "lyric": "Go echoes / musical space",
+      "direction": "Same take pulls back; historian revealed and beckons, pair turn startled. End near approved200 composition."
+    },
+    {
+      "startFrame": 3303,
+      "endFrameExclusive": 3421,
+      "frames": 118,
+      "seconds": 4.916666666666667,
+      "lyric": "Open up the secret room / We’re still here",
+      "direction": "Cut to Council chamber216. Establish Three, circular seats and shared display for4.917s."
+    },
+    {
+      "startFrame": 3421,
+      "endFrameExclusive": 3495,
+      "frames": 74,
+      "seconds": 3.0833333333333335,
+      "lyric": "Here on the moon",
+      "direction": "Cut to223; Harper explains."
+    },
+    {
+      "startFrame": 3495,
+      "endFrameExclusive": 3533,
+      "frames": 38,
+      "seconds": 1.5833333333333333,
+      "lyric": "Sink on back and wait for wishes",
+      "direction": "Stay on same223-based take; Taffy indicates blue destination, Harper listens."
+    },
+    {
+      "startFrame": 3533,
+      "endFrameExclusive": 3576,
+      "frames": 43,
+      "seconds": 1.7916666666666667,
+      "lyric": "Just so stuck up from the show",
+      "direction": "Reverse to Council assessment/refusal."
+    },
+    {
+      "startFrame": 3576,
+      "endFrameExclusive": 3673,
+      "frames": 97,
+      "seconds": 4.041666666666667,
+      "lyric": "Show echoes / musical tail",
+      "direction": "Decision lands and pair react; internal cut awaits playback."
+    },
+    {
+      "startFrame": 3673,
+      "endFrameExclusive": 3840,
+      "frames": 167,
+      "seconds": 6.958333333333333,
+      "lyric": "Easy staying out of sight",
+      "direction": "Back in holding room."
+    }
+  ],
+  "continuousGroups": [
+    {
+      "startFrame": 3177,
+      "endFrameExclusive": 3303,
+      "frames": 126,
+      "seconds": 5.25,
+      "sourceImage": 200,
+      "treatment": "generate push-in, reverse clip for pull-back and startled turn; no internal cut at3235",
+      "actingPhasesFrames": [
+        58,
+        68
+      ]
+    },
+    {
+      "startFrame": 3421,
+      "endFrameExclusive": 3533,
+      "frames": 112,
+      "seconds": 4.666666666666667,
+      "sourceImage": 223,
+      "treatment": "Harper-to-Taffy handoff, no internal cut at3495;224 acting reference"
+    }
+  ],
+  "councilEstablishment": {
+    "previousFrames": 36,
+    "proposedFrames": 118,
+    "gainedFrames": 82,
+    "seconds": 4.916666666666667
+  },
+  "reverseGenerationPlan": {
+    "status": "direction only; no request submitted",
+    "starterImage": "generated/storyboard/historian-summons-v003/image-200.png",
+    "generatedForwardAction": "Start on200 with pair startled toward historian and his hand raised; camera pushes in toward pair and terminal as they turn away from him, settle and become absorbed in screen. Historian stays planted and gently lowers raised hand, disappearing naturally outside tighter crop. Hold absorbed pose at end for reversal lead-in.",
+    "reversedScreenAction": "Begin tight on pair absorbed; pull back reveals historian, his hand rises in invitation and pair turn startled toward him; briefly hold composition near200 before Council cut.",
+    "constraints": [
+      "Do not ask model to make reverse-looking motion; generate normal forward physical motion then reverse the finished clip locally.",
+      "No walking, flowing effects or elaborate speech/gestures that would betray reversal. Historian stays in place.",
+      "Terminal stays in preview state; no actual concealment shutdown.",
+      "Retain identities, sash/emblem and clear four-arm historian anatomy.",
+      "Exact68-frame interruption/58-frame absorption allocation is an editorial target, not guaranteed generated choreography.",
+      "Preserve lead-in/out handles; final take and trim require review."
+    ]
+  },
+  "implementedBy": "production/story-stills-v015/shotlist.json"
+}

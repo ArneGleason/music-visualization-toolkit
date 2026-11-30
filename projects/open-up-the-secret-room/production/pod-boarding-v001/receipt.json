@@ -1,0 +1,22 @@
+{
+  "label": "Image 244",
+  "tool": "built-in image_gen",
+  "source": "/Users/arnegleason/.codex/generated_images/01a213d6-5dc3-7223-bfcc-c98aad91d8a8/exec-27e5e149-1549-4917-9d3f-e9160d08cb2e.png",
+  "output": "generated/storyboard/pod-boarding-v001/image-244.png",
+  "prompt": "production/pod-boarding-v001/image-244.prompt.txt",
+  "references": [
+    "generated/storyboard/launch-bay-reveal-v001/image-243.png",
+    "generated/world-concepts-v005/image-27.png",
+    "generated/character-development/harper-angle-reference-v001/image-64.png",
+    "generated/character-development/taffy-angle-reference-v002/image-66.png",
+    "generated/character-development/storyteller-reference-v002/image-187.png"
+  ],
+  "status": "user approved",
+  "shotId": "L16-E02",
+  "startFrame": 4774,
+  "endFrameExclusive": 4840,
+  "durationFrames": 66,
+  "fps": 24,
+  "lyric": "Till you make your ways aways",
+  "review": "Reverse interior with Taffy left, Harper right seated inward; empty third-seat edge foreground. Two arms/hands each visible. Historian outside open hatch, sash on, console correctly on right in reversed view. Small blue moon on cabin panel. Cabin somewhat broader than initial snug concept; user review of scale/continuity pending. Historian far-side lower arm partly occluded by console. No alarm or launch, no Kling or preview render."
+}

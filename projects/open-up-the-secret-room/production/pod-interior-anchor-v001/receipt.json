@@ -1,0 +1,16 @@
+{
+  "imageLabel": "Image 278",
+  "source": "/Users/arnegleason/.codex/generated_images/01a213d6-5dc3-7223-bfcc-c98aad91d8a8/exec-c8b0b0d4-e5e1-4c21-9f31-74cb6be62784.png",
+  "output": "generated/storyboard/pod-interior-anchor-v001/image-278.png",
+  "reference": "generated/storyboard/pod-boarding-v001/image-244.png",
+  "prompt": "image-278.prompt.txt",
+  "reviewStatus": "pending user review",
+  "revision": {
+    "date": "2026-11-29",
+    "interiorAnchor": "Image 244",
+    "pendingClosedDoorImage": "Image 278",
+    "status": "pending user review",
+    "direction": "Use Image244 camera and seating throughout the interior sequence; hatch closed before Council interruption. Omit boarding and exterior tube views; a hallway segue may precede the interior. Historian works at a separate console away from the tube with no direct view of passengers. Exterior is a spherical pod with compact advanced propulsion. Retain existing frame timings.",
+    "supersedes": "Images277 and prior multi-angle pod geometry requirements; Image276 retained as an approved asset but omitted from the current staging."
+  }
+}

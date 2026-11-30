@@ -1,0 +1,48 @@
+{
+  "date": "2026-11-29",
+  "status": "267 rejected; three reclining wall cradle3D layout268 pending review",
+  "userObservation": "243 and244 establish more coherent wall-backed inward-facing seating. Later248/253/254/256/258 drift into forward-facing rows, space behind bodies/chairs, exterior wall-facing positions. Consider Harper in rear seat to reveal both from storyteller angle.",
+  "analysis": "Exterior243 console is left of hatch; interior reverse244 console appears right, as expected from reverse viewpoint. Exact distance/angle may vary but side swap alone is not a contradiction. Main correction is fixed chair positions/orientations and occupancy, not moving pod wall to suit camera.",
+  "proposedLayout": {
+    "coordinateSystem": "All left/right defined while standing outside hatch looking into pod",
+    "rearSeat": "Harper, back against rear shell, facing center and hatch",
+    "rightSeat": "Taffy at3oclock facing9oclock; chair at90degrees to rear Harper",
+    "leftSeat": "Empty at9oclock facing3oclock; fourth side6oclock entry, no seat",
+    "console": "Outside left of hatch as243; right when looking out from inside",
+    "camera": "Outside just left of hatch, near storyteller/console eyeline; Harper more frontal, Taffy three-quarter/profile, accepting occlusion. Interior launch view varies camera without moving seats."
+  },
+  "revisionScope": [
+    "Create ONE master occupied-pod layout image, approve first",
+    "244 boarding occupancy/view if rear-seat Harper adopted",
+    "248 reaction geometry, retaining lighting/compositional intent",
+    "256 replacement of253, with corrected seat positions",
+    "254 visible pod seating only, preserve historian/console",
+    "258 launch reaction after seating locked"
+  ],
+  "preserve": [
+    "243 architecture reference",
+    "252 console close view",
+    "255 sash insert",
+    "257 closed hatch view, which does not expose seat layout"
+  ],
+  "constraints": [
+    "Do not regenerate entire batch",
+    "No Kling until exact starters approved",
+    "No timing changes",
+    "Current selected stills retained pending user decision"
+  ],
+  "candidateLayoutImage": 261,
+  "nextBoardingRevision": "Once layout reviewed, redo244 as interior shot with storyteller just outside entrance/peering in. Accept occlusion and adjust camera/character blocking rather than moving walls/chairs.",
+  "clearanceRevision": "Raise dome and provide usable center floor so Harper can rise from seat and approach hatch; ducking through hatch acceptable. Maintain exact three-sided seat arrangement, do not add fourth chair.",
+  "entryDepthRevision": "User requires side chairs well behind port edge, substantial launch-tube wall/closure space and clear continuous floor buffer. Do not distort architecture to show inside and outside simultaneously; characters may stand and approach entrance as blocking requires.",
+  "exteriorCandidateImage": 262,
+  "tubeRevision": "Widen entire cylinder to contain new domed cabin plus shell/launch clearance; keep thick entry wall, floor landing and recessed seats as261. Keep console outside left. 243 remains selected until262 approved.",
+  "reviewWorkflow": "User wants existing shots displayed in timeline order, review then update if necessary. Do not automatically generate replacement on request to see next shot.",
+  "boardingCandidateImage": 263,
+  "boardingCandidateStatus": "263 rejected, deferred",
+  "launchCandidateImage": 267,
+  "doorGeometry": "Opposite Harper across center; equal offset across Taffy/empty-seat centerline. Closed sliding panel with circular exterior-view display.",
+  "acceptedLaunchLayoutImage": 265,
+  "layoutReset": "Three cradles120degrees around spherical lower shell, reclined wall supports and entry between two. Validate rough3D before polished scene.",
+  "layoutCandidateImage": 268
+}

@@ -1,0 +1,30 @@
+{
+  "label": "Image 231",
+  "tool": "built-in image_gen",
+  "source": "/Users/arnegleason/.codex/generated_images/01a213d6-5dc3-7223-bfcc-c98aad91d8a8/exec-364e4218-b584-4049-936b-8666f2d75dcc.png",
+  "output": "generated/storyboard/choice-screen-risk-v001/image-231.png",
+  "prompt": "production/choice-screen-risk-v001/image-231.prompt.txt",
+  "references": [
+    "generated/storyboard/choice-terminal-appeal-v002/image-230.png",
+    "generated/storyboard/terminal-insert-v001/image-196.png",
+    "generated/storyboard/survey-flyby-v001/image-124.png"
+  ],
+  "status": "pending user review",
+  "startFrame": 3908,
+  "endFrameExclusive": 4010,
+  "durationFrames": 102,
+  "fps": 24,
+  "actionTimes": [
+    {
+      "startFrame": 3908,
+      "endFrameExclusive": 3978,
+      "action": "Read nearby survey craft/scanner and intact concealment; pending control, finger pauses."
+    },
+    {
+      "startFrame": 3978,
+      "endFrameExclusive": 4010,
+      "action": "On I gotta sign off, dismiss pending control and withdraw hand; mesh stays intact."
+    }
+  ],
+  "review": "Tight recognizable terminal with amber-left/teal-right physical buttons, cave/gateway and cyan mesh. Survey craft matches124 silhouette, scanner fan ends at outside mesh boundary. Amber proximity arcs and haloed available control with linked node; three-node status strip retained. One freckled hand with hovering fingertip; does not obscure icon. No early exposure/cancellation. Pending user readability/anatomy review; no Kling or edit changes."
+}

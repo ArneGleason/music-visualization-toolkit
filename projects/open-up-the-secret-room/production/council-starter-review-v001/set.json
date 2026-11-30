@@ -1,0 +1,40 @@
+{
+  "date": "2026-11-29",
+  "status": "approved starters applied to v016; playback review pending",
+  "fps": 24,
+  "shots": [
+    {
+      "purpose": "Council reaction",
+      "startFrame": 3533,
+      "endFrameExclusive": 3576,
+      "frames": 43,
+      "seconds": 1.7916666666666667,
+      "candidateImage": 225,
+      "replacesImage": 89,
+      "status": "user approved"
+    },
+    {
+      "purpose": "Harper and Taffy absorb decision, corrected chamber background",
+      "startFrame": 3576,
+      "endFrameExclusive": 3673,
+      "frames": 97,
+      "seconds": 4.041666666666667,
+      "replacesImage": 91,
+      "status": "user accepted",
+      "candidateImage": 226
+    },
+    {
+      "purpose": "Historian privately watches live holding-room feed, storytelling artifacts in own room",
+      "startFrame": 3673,
+      "endFrameExclusive": 3840,
+      "frames": 167,
+      "seconds": 6.958333333333333,
+      "replacesImage": 96,
+      "status": "user approved circular-screen revision",
+      "candidateImage": 228,
+      "supersededCandidate": 227
+    }
+  ],
+  "currentAnimatic": "production/story-stills-v016/shotlist.json",
+  "policy": "No batch image generation; retain current edit until starters reviewed, then update still animatic. No Kling without exact starter approval."
+}

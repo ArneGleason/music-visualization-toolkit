@@ -1,0 +1,21 @@
+{
+  "label": "Image 253",
+  "tool": "built-in image_gen",
+  "source": "/Users/arnegleason/.codex/generated_images/01a213d6-5dc3-7223-bfcc-c98aad91d8a8/exec-1be7b080-ad65-42fe-8e38-0f5513ebd7c4.png",
+  "output": "generated/storyboard/pod-appeal-exterior-v001/image-253.png",
+  "prompt": "production/pod-appeal-exterior-v001/image-253.prompt.txt",
+  "references": [
+    "generated/storyboard/pod-boarding-v001/image-244.png",
+    "generated/storyboard/pod-stall-reaction-v001/image-248.png",
+    "generated/character-development/harper-angle-reference-v001/image-64.png",
+    "generated/character-development/taffy-angle-reference-v002/image-66.png"
+  ],
+  "status": "superseded by256: hatch scale and seating geometry",
+  "shotId": "L16-E06",
+  "startFrame": 5060,
+  "endFrameExclusive": 5137,
+  "durationFrames": 77,
+  "fps": 24,
+  "lyric": "Been stuck behind the picture",
+  "review": "Outside open hatch, near-centered seated-eye-level two-shot. Harper left concerned, Taffy right pleading with palm-up hand, smaller/portly. Dark screens and cabin, bay light on faces; empty third seat behind. Hatch rim frames both sides; no glass/closure. Human anatomy readable, hands two each. Pending user review. No Kling or preview render."
+}

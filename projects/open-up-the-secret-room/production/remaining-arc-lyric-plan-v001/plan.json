@@ -150,5 +150,324 @@
       "action": "Launch aperture opens on final secret-room phrase. Pod leaves moon, rises away; final visual recalls destination moon. Use remaining musical tail for departure and emotional release.",
       "lyricAnchor": "Open up the secret room; musical ending"
     }
-  ]
+  ],
+  "councilExchangeReview20261129": {
+    "status": "creative direction; proposed coverage, not yet retimed or generated",
+    "approvedRequestImage": 223,
+    "availableCouncilFrames": [
+      3385,
+      3673
+    ],
+    "availableSeconds": 12.0,
+    "spokenSubtextOnly": [
+      "Council: Why are you here?",
+      "Harper: We were trying to leave this moon; we bought a spacecraft at the spaceport and crashed.",
+      "Council: Why did you want to leave?",
+      "Taffy: My sister works for a large corporation on a project on another nearby moon; she has money, and we hope for a better life there.",
+      "Council: You must remain until we can be sure you will not expose our civilization. This could mean forever."
+    ],
+    "proposedNextStill": "Tight Council reverse reaction: Understanding asks a measured question, Expression listens. Curious assessment before refusal; four arms each with clear attachment and separation. Preserve compact Understanding scale and raised seat. No large holographic planet blocking faces.",
+    "coverageOrder": [
+      "Existing arrival216 suggests initial inquiry",
+      "Approved223: Harper explanation with moon display",
+      "New Council question/reaction",
+      "Return to pair; Taffy takes over and indicates blue destination, Harper listens",
+      "Brief Council deliberation and measured decision",
+      "Pair reaction and enforced return"
+    ],
+    "readabilityLimit": "Exact sister, corporation, money and crash-purchase history are acting subtext, not claims the silent images can independently communicate. Prioritize destination, hope and denial. About12 seconds total includes1.5-second arrival and current3.083-second explanation; remaining7.417 seconds requires economical reactions, not a literal full dialogue. Preserve lyric-linked refusal and return; revisit timing in animatic before extending Council passage."
+  },
+  "councilLyricCoverageProposal20261129": {
+    "status": "proposal for user review; canonical edit unchanged",
+    "fps": 24,
+    "basis": "Actual compiled lyric word starts and ends; echo tail treated as one block because echo words have no individual timing markers.",
+    "principle": "Compress literal conversation into request, hope, assessment and confinement. Sister/corporation/wealth are character motivation rather than separately illustrated exposition.",
+    "shots": [
+      {
+        "startFrame": 3385,
+        "endFrameExclusive": 3421,
+        "lyric": "We’re still here",
+        "image": "216 existing arrival / Council inquiry conveyed by attentive posture",
+        "action": "Pair face Three; Council invites explanation."
+      },
+      {
+        "startFrame": 3421,
+        "endFrameExclusive": 3495,
+        "lyric": "here on the moon",
+        "image": 223,
+        "action": "Harper indicates current ochre moon while explaining their predicament; same system and blue destination visible."
+      },
+      {
+        "startFrame": 3495,
+        "endFrameExclusive": 3533,
+        "lyric": "Sink on back and wait for wishes",
+        "image": "new tighter Taffy response, matched geography223",
+        "action": "Taffy takes over, hopeful look and small indication of blue destination. Sister and better life inform acting."
+      },
+      {
+        "startFrame": 3533,
+        "endFrameExclusive": 3576,
+        "lyric": "Just so stuck up from the show",
+        "image": "new tight Council reaction / exchange",
+        "action": "Brief exchanged look and measured closed-hand/no gesture; request meets resistance, not villainous caricature."
+      },
+      {
+        "startFrame": 3576,
+        "endFrameExclusive": 3673,
+        "lyric": "show echoes and musical tail",
+        "image": "decision and pair response; internal cut to be reviewed against audio",
+        "action": "Council indicates they must remain; return to pair as hope falls. Blue destination recedes or dims while present moon remains, without introducing a new screen language."
+      },
+      {
+        "startFrame": 3673,
+        "endFrameExclusive": 3840,
+        "lyric": "Easy staying out of sight",
+        "image": "return to holding room",
+        "action": "Confinement within protected hidden world; lead naturally to later refusal to expose it."
+      }
+    ],
+    "nextStarterSuggestion": "Taffy hopeful destination response for wishes, derived from223 with Harper listening; alternatively Council reaction can be developed first but plays after this beat.",
+    "timingCaution": "Wishes line only38 frames (1.583s). No detailed gestural story about employment or money; no added crash flashback. Do not expand before reviewing remaining story/lyrics."
+  },
+  "postV015Review20261129": {
+    "status": "user directs historian watching remotely from own room; composition to develop one image at a time",
+    "accepted": "Image223 and revised timing work.",
+    "requiredRevisions": [
+      {
+        "image": 89,
+        "change": "Match living Council outfits: Stability209 mineral teal/charcoal, Expression210 garnet/ivory. Preserve distinct silhouettes and four clear arms each."
+      },
+      {
+        "image": 91,
+        "change": "Rebuild background to match reverse geography of223: visitor/entrance side of current chamber. Preserve character identity and make camera change significant."
+      },
+      {
+        "image": 96,
+        "change": "Replace literal escorted return on Easy staying out of sight with action that visibly expresses concealment; storyteller candidate."
+      }
+    ],
+    "proposedStorytellerBeat": {
+      "startFrame": 3673,
+      "endFrameExclusive": 3840,
+      "seconds": 6.958333333333333,
+      "lyric": "Easy staying out of sight",
+      "setting": "Historian’s private working room, a new environment with storytelling artifacts and materials; technological, inhabited, maintained, not a fantasy wizard study.",
+      "action": "Historian in subdued light watches a clear live view of Harper and Taffy in their familiar holding room. Their presence on the display establishes return to confinement without an escort shot. He watches privately; they do not visibly acknowledge surveillance.",
+      "compositionProposal": "Three-quarter view including historian’s recognizable head and broad pale sash/emblem, a single inset viewing surface and a few readable storytelling objects. Display is large enough to identify the pair and familiar room, with no tiny multi-camera grid or text-dependent UI.",
+      "environmentProposal": [
+        "Geometric stone/composite architecture shaped by ants, restrained organic luminous infrastructure integrated into walls.",
+        "Collected flat illustrated story panels, patterned archive tiles or layered paper/ink narrative materials that recall the society-story visual sequence.",
+        "A few carefully stored objects/models used to tell stories; avoid clutter that competes with the live feed.",
+        "Warm low room lighting, cooler light from viewing surface; coherent shared illumination and four clear arms."
+      ],
+      "narrativePurpose": "Establish remote observer before Harper declines the override; return to this room later for his response and decision to help.",
+      "motivation": "Curiosity and concern now; assistance becomes committed after witnessing Harper’s choice.",
+      "avoid": [
+        "No need for a separate camera-installation or concealed-camera explanation shot.",
+        "Do not show the decisive refusal on this first surveillance cutaway; that still belongs to the next lyric/action.",
+        "Do not prepare or launch escape before witnessed choice.",
+        "Do not make the room a threatening surveillance command center or imply malicious intent.",
+        "No Earth-home furniture, medieval scroll-room tropes, or human police iconography."
+      ],
+      "laterBridge": "Let the dark hold down the light returns to Harper at the terminal; after her cancellation, cut back to historian in established room, now moved to help."
+    },
+    "supersededStorytellerBeat": {
+      "startFrame": 3673,
+      "endFrameExclusive": 3840,
+      "seconds": 6.958333333333333,
+      "lyric": "Easy staying out of sight",
+      "action": "Near holding-room threshold, storyteller briefly watches toward the room, then withdraws behind a stone pier into subdued biological light, remaining unnoticed. Broad pale sash/emblem initially establish identity before shadow obscures him. A narrow sightline remains toward the room.",
+      "narrativePurpose": "Establish the observer before Harper later declines the override. We need not show an escort journey; the following interior can establish that the pair are back in confinement.",
+      "motivation": "Curiosity and concern; has not yet decided to release them.",
+      "avoid": [
+        "Do not prepare or activate escape pod before witnessing Harper’s choice.",
+        "Do not imply historian already knows she will refuse the override.",
+        "No new security-disabling mechanism, terminal or surveillance diagram needed.",
+        "Shadow must follow actual room lighting; pale sash should not glow invisibly in darkness."
+      ],
+      "laterBridge": "Return to Harper at terminal on Let the dark hold down the light; her cancellation protects concealment, then historian reaction confirms he witnessed the choice."
+    }
+  },
+  "deliberateChoiceCoverageProposal20261129": {
+    "status": "user accepts shot-set proposal; first starter229 generated pending review",
+    "fps": 24,
+    "userDirection": "Taffy urges Harper to get them out, motivated by sister and better life. Harper reopens override, recognizes consequences and proximity threat, cancels confirmation, shakes head. Taffy frustrated, saddened/resigned or angry. Make sacrifice visually clear and dramatic.",
+    "recommendedStructure": "Three shots across3840–4151, then historian response on next I gotta sign off. Keep screen danger and cancellation as phases of one shot, not a similar-angle cut.",
+    "prelapOption": {
+      "startFrame": 3755,
+      "endFrameExclusive": 3840,
+      "note": "Optional acting within228 display only: toward end of historian shot, Taffy rises from bench and approaches Harper, beginning appeal. Keep entire historian shot duration unchanged; no extra cut. Not essential if next shot starts with Taffy beside her."
+    },
+    "shots": [
+      {
+        "startFrame": 3840,
+        "endFrameExclusive": 3908,
+        "frames": 68,
+        "seconds": 2.8333333333333335,
+        "lyric": "Let the dark hold down the…",
+        "coverage": "Medium oblique two-shot at terminal, both already beside screen; different view from circular surveillance display.",
+        "action": "Taffy urgently indicates controls/exit, appealing for better life. Harper hesitates then calls up known entrance override. No long walk or literal pantomime of all sister/corporate details.",
+        "candidateImage": 230,
+        "status": "Image230 user approved",
+        "starterScreenState": "Entrance/concealment overview already visible; motion opens override details, with proximity risk and cancellation reserved for next insert."
+      },
+      {
+        "startFrame": 3908,
+        "endFrameExclusive": 4010,
+        "frames": 102,
+        "seconds": 4.25,
+        "lyric": "…light, musical breath, I gotta sign off",
+        "coverage": "Tight readable terminal insert with Harper hand, same screen angle maintained throughout threat and cancellation.",
+        "actionTimes": [
+          {
+            "startFrame": 3908,
+            "endFrameExclusive": 3978,
+            "text": "Recognizable entrance beneath cyan concealment mesh; nearby recognizable survey-craft shape and scanning sweep outside it. Amber override awaits confirmation. Finger pauses."
+          },
+          {
+            "startFrame": 3978,
+            "endFrameExclusive": 4010,
+            "text": "On I gotta sign off, Harper dismisses pending override and withdraws hand; amber pending control goes dark, cyan protective mesh remains."
+          }
+        ],
+        "visualLanguage": "Extend196 simple entrance/mesh/amber-node graphic. No text, countdown, multilevel map or new crisis. One restrained proximity pulse can draw attention to familiar survey craft. Show scanner stopped outside intact concealment. No actual exposure or mechanical failure.",
+        "candidateImage": 232,
+        "status": "Image232 user approved",
+        "threatSymbol": "Hollow diamond beside amber wireframe external craft; distinguish from three dots in triangle used for internal security."
+      },
+      {
+        "startFrame": 4010,
+        "endFrameExclusive": 4151,
+        "frames": 141,
+        "seconds": 5.875,
+        "lyric": "After off / musical space",
+        "coverage": "Significant reverse to close two-shot with both faces; screen peripheral or off-camera.",
+        "action": "Harper gives a small regretful head shake but is visibly torn, doubting herself under the weight of Taffy’s distress. Taffy pleads, nearly tearful with residual frustration, then lets his hand and gaze fall. Do not play him mainly angry or Harper coldly certain.",
+        "candidateImage": 234,
+        "status": "Image234 user approved",
+        "animationDirection": "Taffy becomes exasperated and in tears, vulnerable pleading rather than primarily angry; Harper remains visibly torn and doubtful while holding decision."
+      },
+      {
+        "startFrame": 4151,
+        "endFrameExclusive": 4191,
+        "frames": 40,
+        "seconds": 1.6666666666666667,
+        "lyric": "Next I gotta sign off",
+        "coverage": "Historian close reaction in established private room.",
+        "action": "He has witnessed costly refusal. Sets down story tile or turns decisively from feed; begins transition into helping, with remaining release block4191–4386 available."
+      }
+    ],
+    "readabilityGoal": "The viewer sees a usable opportunity refused, not a failed hack. Pending control responds; Harper voluntarily cancels while protective mesh remains. Her choice costs them escape and costs her agreement with Taffy.",
+    "nextStarter": "Medium oblique Harper/Taffy terminal two-shot: Taffy urgent, Harper hesitant, both close enough to interact with same small screen; no generation yet."
+  },
+  "historianReleaseCoverageProposal20261129": {
+    "status": "235/236/237 approved; next passage starter in progress",
+    "fps": 24,
+    "startFrame": 4151,
+    "endFrameExclusive": 4386,
+    "frames": 235,
+    "seconds": 9.791666666666666,
+    "historianRoomFrames": 128,
+    "historianRoomSeconds": 5.333333333333333,
+    "userDirection": "Historian sees distressed pair after Harper refuses exposure; takes matters into own hands. Switch circular monitor from surveillance to security-route controls, opening path from holding area to launch tube for a spare/leftover transport pod used as their escape vehicle.",
+    "shots": [
+      {
+        "startFrame": 4151,
+        "endFrameExclusive": 4191,
+        "frames": 40,
+        "seconds": 1.6666666666666667,
+        "lyric": "I gotta sign off",
+        "action": "Closer historian reaction in own archive, pair still visible on circular feed. He sets aside story tile and reaches decisively toward control. Clear resolve through action, not human facial emote.",
+        "candidateImage": 235,
+        "status": "user approved"
+      },
+      {
+        "startFrame": 4191,
+        "endFrameExclusive": 4279,
+        "frames": 88,
+        "seconds": 3.6666666666666665,
+        "lyric": "Till you make your ways aways",
+        "action": "Tight circular screen insert: one simple existing route between holding-room endpoint and launch-tube/pod endpoint. Historian selects it; path highlights and a few closed access nodes visibly open. No complicated map navigation or typing sequence.",
+        "candidateImage": 236,
+        "status": "user approved"
+      },
+      {
+        "startFrame": 4279,
+        "endFrameExclusive": 4386,
+        "frames": 107,
+        "seconds": 4.458333333333333,
+        "lyric": "You make the great escape; following space",
+        "action": "Doorway is already open. Historian comes to fetch them and beckons. Pair respond cautiously; this time the boundary permits departure. No iris-opening or closing action.",
+        "candidateImage": 237,
+        "status": "user approved"
+      }
+    ],
+    "visualRules": [
+      "Keep circular display design from228 and historian sash/emblem/four-arm anatomy.",
+      "Reopen only selected route access; outer concealment stays active, preserving the point of Harper’s sacrifice.",
+      "Path is readable as two endpoints and a short linked sequence, not dense technical UI.",
+      "Transport pod is a maintained existing craft, repurposed for escape rather than designed around these two.",
+      "Destination moon programming can remain at pod boarding; do not load it into this5.333-second historian beat.",
+      "No new frame is generated until user proceeds, one at a time."
+    ],
+    "doorContinuityCorrection20261129": "The doorway normally stays open; it closes rapidly only on attempted unauthorized escape. Release is permission to pass, not a visible opening event."
+  },
+  "escapeFollowStarter20261129": {
+    "candidateImage": 238,
+    "status": "revision planned",
+    "startFrame": 4386,
+    "endFrameExclusive": 4493,
+    "lyric": "Come on through, we got no other stuff to do",
+    "action": "Historian hand wave authorizes wall sentry checkpoint; amber node changes to subdued teal as pair pass. No handheld device."
+  },
+  "releaseReactionInsert20261129": {
+    "reason": "User requests shot-size variation and mutual questioning glance within existing107frames",
+    "shots": [
+      {
+        "image": 237,
+        "startFrame": 4279,
+        "endFrameExclusive": 4345,
+        "frames": 66
+      },
+      {
+        "image": 239,
+        "startFrame": 4345,
+        "endFrameExclusive": 4386,
+        "frames": 41,
+        "status": "user approved"
+      }
+    ],
+    "anchors": [
+      "line-045:start",
+      "line-045:end",
+      "line-047:start"
+    ],
+    "totalUnchanged": true
+  },
+  "escapeForwardDirection20261129": {
+    "userDirection": "Survey craft beat is complete; move forward to storyteller explaining pod launch.",
+    "shots": [
+      {
+        "startFrame": 4493,
+        "endFrameExclusive": 4558,
+        "lyric": "How to hide out from the outside",
+        "action": "Wide side view across sheltered subterranean gallery. Trio small in frame, proceeding toward launch access.",
+        "candidateImage": 240,
+        "status": "user approved"
+      },
+      {
+        "startFrame": 4558,
+        "endFrameExclusive": 4683,
+        "lyric": "From things faster than we go",
+        "action": "Start with only underground pod in straight launch tube and surface near top of diagram. Animated explainer sends pod upward, then reveals space and blue destination moon progressively. No simultaneous origin-moon icon or bent route.",
+        "candidateImage": 242,
+        "status": "user approved"
+      }
+    ]
+  },
+  "endingSacrificeRevision20261129": {
+    "status": "user approved story arc and shot layout; unrendered",
+    "source": "production/ending-sacrifice-plan-v001/plan.json",
+    "summary": "Council stalls launch. Historian removes emblem sash, accepting loss of office, then knowingly overrides under Council observation. No sash-as-key mechanism. Ending uses ten distinct camera setups."
+  }
 }

@@ -1,0 +1,20 @@
+{
+  "label": "Image 257",
+  "tool": "built-in image_gen",
+  "source": "/Users/arnegleason/.codex/generated_images/01a213d6-5dc3-7223-bfcc-c98aad91d8a8/exec-01865a91-35f5-415f-bef0-961eb3b779ec.png",
+  "output": "generated/storyboard/launch-bay-sealed-v001/image-257.png",
+  "prompt": "production/launch-bay-sealed-v001/image-257.prompt.txt",
+  "references": [
+    "generated/storyboard/historian-sash-decision-v001/image-254.png",
+    "generated/storyboard/sash-override-insert-v001/image-255.png",
+    "generated/storyboard/launch-bay-reveal-v001/image-243.png"
+  ],
+  "status": "user approved",
+  "role": "closed-hatch end-state continuity reference; not an open-hatch starter",
+  "shotId": "L16-E09",
+  "startFrame": 5317,
+  "endFrameExclusive": 5409,
+  "durationFrames": 92,
+  "fps": 24,
+  "review": "Wide launch bay: full sashless historian left with four arms/two feet, console still attached left of large tube hatch, ivory sash/emblem draped over left rim. Circular opaque radial shutter closed; cyan capsule ready symbol replaces blocked launch. No passengers visible through sealed door. Pending review. Animation must still show prior open state/lights return/pair reaction/closure; this reference defines the endpoint, not a reversal or substitute for full action. No Kling/render."
+}

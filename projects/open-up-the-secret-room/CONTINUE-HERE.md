@@ -1,5 +1,425 @@
 # Open Up the Secret Room
 
+## GitHub checkpoint — 2026-11-30
+
+Checkpoint through Image296 and full animatic v019 (67 shots,5588 frames). Scripts, prompts, notes and timing snapshots in Git; 376 retained media files in public release `secret-room-20261130-ending-v001`. Archive verified locally; publication confirmation is recorded in `production/checkpoint-20261130/publication.json`. Assembled previews, decoded caches and runtime logs/PIDs excluded. Image295 approved;296 awaits review. Whole-moon reference next. No new footage generated.
+
+## Image296 — high-altitude moon reference (2026-11-29)
+
+Image295 corrected pod sheet approved. Image296 presents the Together Anyways opening terrain from the edge of space: colony/mining traces, ochre mesas and craters beneath a curved atmospheric horizon. Pending review. Next requested reference: whole moon from farther out in space. One image per review step. Reference assets only; v019 and shot timings unchanged. No Kling submitted. Next label297.
+
+## Image295 — corrected pod rear (2026-11-29)
+
+User flags294 B rear shield-shaped geometry.295 revises B to continuous spherical hull with cyan seams meeting small flush circular junction, no rear door. A/C/D retained in edit direction. Pending review. Next requested references remain high-altitude view based on Together Anyways opening, then whole moon from space. No shot timing or animatic changes. Next label296.
+
+## Image294 — pod reference sheet (2026-11-29)
+
+User requests pod angles based on292 plus environment references: first similar to Together Anyways opening moon view, then farther out whole moon in space. Generated294 four-view pod sheet (front/rear/high/underside), pending review. Continue one image at a time; inspect Together Anyways opening before next environment image. Reference assets only, not additional ending cuts. v019 remains current. Next label295.
+
+## Image293 approved; animatic v019 (2026-11-29)
+
+Shot57 now uses approved293 instead of244. Corrected sequence280 approach→293 seated powered closed cabin→247 Council stop→290 shutdown. Full v019:67shots,5588frames,3:52.833; timings unchanged. Review player http://127.0.0.1:8795/ ; sequence starts frame4683. Notes copied fromv018. No new footage.
+
+## Shot57 continuity repair; Image293 pending (2026-11-29)
+
+User reviewed v018 and flags244 as obsolete shared historian/interior staging. Proposed56→57→58→59:280 approach,293 powered closed-hatch interior,247 Council stop,290 shutdown.293 generated from290 preserves corrected scales and functional hatch, no historian. Pending review before next movie update; v018 still contains244. Canonical E02 records candidate and retires244; no timing change or Kling. Next label294.
+
+## Full animatic v018 ready (2026-11-29)
+
+Full song through ascent:67 shots,5588frames at24fps,3:52.833. Latest stills populate every slot; original footage, society dissolves and existing transitions retained. Pending stills283/287/291 are included for pacing without granting motion approval. Waiting beat split on bar122 beat1/frame5093: Taffy285 33frames, Harper286 44frames. End uses292 continuous ascent131frames. Player http://127.0.0.1:8794/ with lyrics, action captions and timeline notes; ending begins frame4683. Frozen inputs and verification in production/story-stills-v018. Movie generated/wip/previews/story-stills/v018/Secret-Room-story-stills-v018.mp4. Audio/frame checks passed and ending contact sheet inspected. Await review before retention cleanup. No new Kling generation.
+
+## Ending simplified to one ascent shot (2026-11-29)
+
+User finds5.46s too short for two exterior shots. E10 now uses approved292 for one continuous tracking ascent; pod accelerates while crater and moon landscape fall away. Separate high-altitude flyby/destination shot dropped. Full131-frame exterior duration unchanged. Pod reference remains next useful asset; no Kling submitted.
+
+## Image292 approved (2026-11-29)
+
+User approves surface launch292 and spherical pod design. Next: derive pod reference sheet from292, then high-altitude departure starter, one image at a time. No animation submitted or timing changes. Next label293.
+
+## Image292 — surface launch starter pending (2026-11-29)
+
+User chooses starter first, pod reference afterward.292 shows entire spherical craft just above flat crater-floor covert shaft, clear silhouette, compact cyan propulsion and low dust. Pending review; next derive reference design from selected craft, then high-altitude flyby toward distant moon. Existing exterior131-frame duration unchanged, two-shot internal cut pending. Harper lighting plan revised to one FORWARD on→off/worried→brief hold→on/relieved take, split into shutdown/restart; no reverse preferred now. No Kling or render. Next label293.
+
+## Image290 approved;291 Harper activation starter (2026-11-29)
+
+290 replaces282 for E04 scale correction. User changes E09 reverse activation from Taffy to Harper:291 shows hopeful Harper with panels lit, pending review; generate lights dimming and concern then reverse.289 overhead acceleration remains separate forward shot. No Kling submitted, no render or timing changes. Next label292.
+
+## Overhead289 accepted; side-view290 pending (2026-11-29)
+
+User accepts overhead289 with both seats visible and correct relative scale. Selected E10A forward acceleration. User flags282 Taffy too big;290 reduces only Taffy in side view, pending E04 replacement.288 override approved and selected. E09 plan: lit Taffy single generated fading to dark then reversed, followed by overhead forward acceleration. Lit Taffy starter still needed. No Kling, render or timing changes. Next label291.
+
+## Image288 — matching override insert pending (2026-11-29)
+
+Side-by-side review found255 console ledge too broad and old tube background inconsistent with287. User chooses retaining terminal and draping sash over screen housing. Generated288 from287, sash upper-left housing, controls free, hand poised above override; pending E08 review.255 retained historically, no longer selected. No Kling, timing changes or render. Next label289.
+
+## Image287 — historian decision pending (2026-11-29)
+
+Harper286 approved. Generated287 wider historian at separate console, all four arms visible, one hand at still-worn sash, Council stop feed retained. Pending E07 review. Intended action: hesitate then remove sash; follow with existing255 override insert. No video generation or timing changes. Next label288.
+
+## Image286 — Harper close-up pending (2026-11-29)
+
+Generated Harper reverse single286 from282/64/285: looking screen-left toward Taffy, troubled realization, matching dim safety lighting. Taffy285 approved; Harper286 pending. E06 remains partial coverage approved; internal cut timing not yet finalized. No Kling or render. Next label287.
+
+## Image285 approved (2026-11-29)
+
+Taffy waiting single285 approved. Next: Harper single, realizing something has gone terribly wrong, matched to the dark cabin lighting. E06 coverage is partially approved until Harper is reviewed. No video generation or timing changes. Next label286.
+
+## Image285 — Taffy single;284 rejected (2026-11-29)
+
+User rejects284 oversized Taffy and forced two-shot. Replace waiting coverage with Taffy single looking around after lights fail, then Harper single realizing something terrible has happened. Generated285 using282 and direct Taffy66 reference; pending review. Harper next, one image at a time. Existing E06 duration retained; internal cut pending timing review. No Kling or render. Next label286.
+
+## Image284 — Passengers wait (2026-11-29)
+
+Generated E06 tighter anxious two-shot from approved282: screens dark, dim safety light, same hatch and seats. Pending review. Image283 remains pending explicit approval. No Kling, timing changes or render. Next label285.
+
+## Image283 — Council stop order (2026-11-29)
+
+Pending E05 starter: historian at freestanding console, Council feed with Stability stop gesture and blocked-launch icon; no launch tube or passengers. Sash remains worn. Inspect partly hidden fourth arm before motion. Image282 remains approved for cabin shutdown. No Kling, rendering or timing changes. Next label284.
+
+## Image282 approved; normal cabin lighting (2026-11-29)
+
+User approves282 functional interior and smaller passenger scale. Its subdued light level is the normal starting state; animate lights fading from here for shutdown, not brighter. E04 selected282. Initial244 remains selected; user withdrew the reference confusion and requested no other revision. No Kling or render performed. Next unresolved shot: historian receiving shutdown at separate console.
+
+## Image282 — shutdown reaction pending (2026-11-29)
+
+User requests functional closed hatch and smaller Harper/Taffy relative to ant-sized seats. Image281 is the lit scale intermediate;282 completes darker shutdown, integrated hatch instruments and concerned reactions. Pending review E04. Latest request supersedes avoiding a closed hatch in E04. No Kling or timing changes. Next label283.
+
+## Image280 approved (2026-11-29)
+
+User accepts280 as-is. Selected E01 Toward departure, followed by approved244 open-hatch interior and247 Council stop. Next unresolved beat is the cabin shutdown reaction; first closed-door view remains Passengers wait. No video generation or timing changes.
+
+## Image280 — vertical launch shaft (2026-11-29)
+
+Image279 composition accepted with tube correction. Image280 extends the distant launch cylinder straight into the ceiling, removing domed cap; other staging preserved. Pending review for E01. No timing or video changes. Next label281.
+
+## Image279 — toward departure (2026-11-29)
+
+New wide rear three-quarter hallway shot: historian leads Harper and shorter, stockier Taffy toward distant circular launch entrance and separate console. No interior visible. Pending user review for E01; approved244 remains E02. First closed-door view remains darkened Passengers wait. No timing changes, video generation or render. Next label280.
+
+## Image244 approved open-hatch interior (2026-11-29)
+
+Image244 explicitly approved as-is for initial powered interior, hatch open. Do not use278 for initial interior. First closed-door view occurs at L16-E06 Passengers wait, in the darkened cabin. Shutdown reaction can frame away from hatch. Other staging and timings unchanged. No new image or video generated. Next still for this interior progression is the darkened closed-hatch waiting view, subject to review.
+
+## Image244 interior reset; Image278 pending (2026-11-29)
+
+Use Image244 camera and seating throughout the interior sequence; hatch closed before Council interruption. Omit boarding and exterior tube views; a hallway segue may precede the interior. Historian works at a separate console away from the tube with no direct view of passengers. Exterior is a spherical pod with compact advanced propulsion. Retain existing frame timings. Image278 preserves244 with the hatch closed and cabin powered. User review required before any Kling generation. Earlier pod geometry explorations are historical, not constraints. Current movie remains v017; no render or timing changes. Next label279.
+
+## Image276 approved;277 seated interior (2026-11-29)
+
+User approves276 entrance depth; selected canonical E01. Requests pair seated inside and ultimately chooses adding control panels and lights for shutdown/restart. Generated277 from276/64/66: Taffy left foreground, Harper rear, empty right partly framed; integrated status panels, blue moon motif, warm/cyan lights active. Hatch closed behind camera, no historian/exterior. Pending review E02. No Kling/render/timing changes. Next label278.
+
+## Image276 — two-section boarding throat (2026-11-29)
+
+User accepts275 enough to stop seating-orientation refinements, requests few-foot circular passage/ramp showing separate thickness of launch tube and actual craft. Generated276 from275 only, preserving exterior and seats; adds outer sleeve, inner collar and ramp. Pending review; result may read deeper than requested. No further attempt without review. Next label277. No Kling/render/timing change.
+
+## Image275 — straight reference, camera matching abandoned (2026-11-29)
+
+User rejects attempted274 matching and explicitly requests ImageGen with straight shaded273. Generated275 from269 edit target plus273 spatial guide. Exterior retained, lighter floor; side chairs still seem angled toward entrance, no claim exact inward orientation achieved. Pending user review; no auto-reroll.274 reserved/rejected despite interrupted recordkeeping. Next label276. No video, timing or animatic change.
+
+## Image273 — distinct light floor (2026-11-29)
+
+User requests light contrasting floor to clarify wall junction. v005 changes only floor material from blue-gray to light sand, retaining272 geometry/camera/two shadow-casting lights. Rendered273 plus clean camera-reference.png and visually inspected. No ImageGen/video/timing change. Next label274.
+
+## Image272 — second light inside overhead (2026-11-29)
+
+User requests second shadow-casting light directly overhead INSIDE pod, retaining exterior source. v004 preserves geometry/camera; adds ceiling source at0,0,2.65m below dome2.8m with separate2048px shadow map. Both lights visible in combined shading.272 and clean camera-reference.png saved, visually inspected. No ImageGen/video or timing change. Next label273.
+
+## Image271 — exterior key with cast shadows (2026-11-29)
+
+User likes270 direction and requests shadows from light outside entrance to clarify floor contacts. Built v003 preserving270 geometry and camera. Actual2048px shadow map from point light above-left outside aperture, perspective-correct depth-tested surfaces, small filtered shadow edges and low ambient fill. Rim casts across rear shell/cradle; supports and arm pads cast onto floor/seat surfaces.271 labeled preview and clean camera-reference.png; editable OBJ, geometry, camera/light JSON and reproduction script retained. Visually reviewed; awaiting user. No ImageGen, video, timeline or animatic changes. Next label272.
+
+## Image270 — solid perspective reference (2026-11-29)
+
+User flags269 seats turned outward and too near doorway; requests better3D with circular doorway, actual perspective, surface shading and depth cues. Built v002 from268 model: opaque sphere with circular aperture, thick cylindrical entry throat, three EMPTY cradles120degrees inward, z-buffer occlusion, directional normal-based shading and distance cueing. Exterior perspective camera saved in camera.json; OBJ includes shell and doorway.270 labeled review PNG plus camera-reference.png without labels. Not an ImageGen result, no polished regeneration yet.269 needs revision, not approved. Existing timing/movie unchanged. Next label271.
+
+## Image269 — approach with revised cabin (2026-11-29)
+
+User authorizes retaining262 exterior and grafting updated interior. Generated269 using262 edit target and268 blockout spatial guide: exterior trio/console/bay maintained, empty cabin now three segmented ant cradles with four arm supports and clear landing. Pending user review;262 remains canonical E01 until approval. No animation, timing change or next still. Next label270.
+
+## Boarding approach retained (2026-11-29)
+
+User wants explicit approach before sealed interior, without showing seated passengers from outside. Displayed existing262: historian points pair toward pod. E01 remains91frames3.792s; action now gesture/step aside, pair approach threshold, cut E02 seated with hatch closed.262 visible upright chairs still need cradle-design continuity revision before final video. No new image generated; next label269.
+
+## Sealed cabin; independent historian decision (2026-11-29)
+
+User accepts separating exterior historian from passenger experience. Hatch may already be closed before Council cancellation. No views of seated pair from outside, no direct appeals or emotional looks exchanged with historian. Updated canonical E02/E04/E06/E07/E09/E10A actions and camera directions with SAME frame boundaries/prompt locks. E02 sealed seating; E04 blackout with residual safety glow; E06 pair wait without answers; E07 historian removes sash in response to Council order alone; E08 override unchanged; E09 interior surprise at restart, no door closure; E10A acceleration in reclined cradles. Incompatible historical starters retained as previousStarterReference and no longer approved for changed shots. Cradle268 still a layout study, not finished art. v017 movie unchanged; no render/Kling. Next image269. See production/sealed-cabin-independent-historian-v001/plan.json.
+
+## Layout268 — three radial reclining wall cradles (2026-11-29)
+
+User rejects267 as human-designed, requests real-world analog research and alternatives. Researched Triton3300/3 and Alvin spherical submersibles, Apollo couches and U-BoatWorx revolving seats; recommended three reclining wall cradles and rough3D before more polished images. User accepts trying recommendation. Built actual editable metre-scale geometry with fixed120degree cradle spacing, four arm supports per cradle, two human proxies, empty third, spherical wireframe and entry between near cradles. Radius1.85m; floor0; sphere center.95m; headroom2.8m; standing circle.9m.268 static overview and interactive same-geometry overview/plan/interior with rotation. Not imagegen and NOT animation starter. No new polished render until layout review. OBJ, geometryJSON, builder and viewer preserved in production/pod-cradle-blockout-v001. No Kling, timing changes or animatic render. Next label269.
+
+## Image267 — fresh passenger-cabin concept (2026-11-29)
+
+User rejects266 amorphous surfaces and reconsiders whole pod seating concept. Wants one convincing comfortable spacecraft interior, curved coherent hull with standing/walking space for an extended journey; side-by-side seating may work better than facing each other. Generated267 fresh from character64/66 references only: three forward-facing seats in shallow arc, adjacent Harper/Taffy, empty third, rounded repeated ribs, enclosed systems and clear aisle. Pending review. Old90-degree/cardinal geometry is no longer a required invariant for this exploration. Do not propagate design to other shots until reviewed.265 remains selected fallback;266 rejected;267 pending. No Kling/render/timing changes. Boarding deferred. Next label268.
+
+## Image266 — organic spacecraft interior (2026-11-29)
+
+User accepts265 for blast-off geometry but finds cabin too similar to city architecture; requests machine/organic-machine distinction. Generated266 keeping camera, characters, seats and closed door, replacing architectural surfaces with composite pressure shell, living conduits/protected lamellar modules, seat mountings and integrated controls. Pending user review.265 retained as accepted layout/fallback; no Kling while266 review pending. Boarding deferred. No timing or animatic changes. Next label267.
+
+## Image265 — door alignment revision (2026-11-29)
+
+User corrects264: door must be directly across from Harper, not angled beside Taffy. Generated265 from264, moving door toward near-right wall, more oblique and cropped, preserving camera/seats/characters. Pending user review. Boarding deferred; no Kling, timing changes or animatic render. Next label266.
+
+## Image264 — sealed launch interior; boarding deferred (2026-11-29)
+
+User rejects263: forcing all three into frame fails. Sets boarding aside and requests launch interior first, closed hatch with round viewport/display, Harper and Taffy seated at90degrees facing common center, empty third chair, room to stand, spherical shell at rational distance. Door opposite Harper, mirrored across Taffy centerline. Generated264 fresh from261/64/66 references; pending review. Wide interior shows pair, empty foreground seat, clear floor and sealed door with round exterior-view display. No historian. No automatic approval, Kling or timing changes; E02 remains244 and E10A has no approved starter. Next label265. Current animatic v017 unchanged.
+
+## Image263 — closer boarding interior (2026-11-29)
+
+User requests replacement244: close interior of seated Harper/Taffy, storyteller leaning in at doorway rather than at panel. Generated263 from261 layout and64/66/187 character references; pending review. Pair fills frame with historian secondary at right doorway; no console. E02 remains244 until approved. No timing changes, Kling or animatic render. Next label264. Review one shot at a time.
+
+## Image262 approved; sequential review at244 (2026-11-29)
+
+User accepts262; replaces243 on canonical E01. User requests review each EXISTING shot in sequence before updating if needed. Displayed244 (E02 boarding,4774–4840,66frames/2.75s) for review; no new generation. Its old occupancy is Taffy left/Harper right when viewed outward, camera by empty rear chair. New fixed layout puts Harper rear, Taffy right when viewed inward, empty left. Redo244 will need different camera near empty left seat and storyteller at open doorway, not console, per prior direction. Await review. Next new label263 unused. No Kling/render; v017 unchanged.
+
+## Image262 — exterior establishing aligned with261 (2026-11-29)
+
+User approves261 rational entry-depth concept and requests243 establishing align, potentially widen tube. Generated262 pending review: entire tube wider, new domed three-seat cabin recessed behind clear entry landing/thick wall, all chairs empty for arrival, trio outside/historian sash worn. Console fixed immediately left.243 remains canonical until replacement approved.261 now approved SPATIAL reference (not launch starter). No timing changes/Kling/render. Next label263; next requested continuity work remains redo244 interior/reverse with storyteller just outside opening after262 review. Final exterior-flight frame still outstanding.
+
+## Image261 — chairs recessed behind hatch plane (2026-11-29)
+
+User likes260 headroom but chairs too near port edge. Requires clear floor depth, launch-tube wall thickness and room for pod closure; do not force simultaneous interior/exterior visibility. People can stand/come forward to entrance. Generated261 SPATIAL REFERENCE pending review: entry landing before chairs, solid side return walls/short structural throat, recessed three-seat cabin.260 entry geometry superseded.261 is not automatically E10A launch starter (shows entry geometry); final launch shot must be from inside sealed pod. No timing changes/Kling/render. Next label262; after spatial approval redo244 with storyteller outside opening, preserving seating and allowing occlusion/blocking.
+
+## Image260 — headroom and standing clearance (2026-11-29)
+
+User likes259 layout but cabin too cramped/low for Harper to stand and walk out. Generated260 pending review: taller dome, more central standing floor, same three-seat positions/occupancy, camera backed out/up to show clearance. Ducking through hatch remains acceptable.259 geometry liked but superseded for clearance. E10A5409–5457 unchanged; no Kling or render. Next label261; next requested reverse boarding replacement244 after layout review, storyteller just outside opening, not fixed at console.
+
+## Image259 — fixed three-sided pod layout, launch end first (2026-11-29)
+
+User wants work from both ends: rebuild258 with three chairs at90degree adjacent orientations, fourth side entrance; then redo244 with storyteller standing just outside/peering into opening (not tethered to console). Generated259 pending review: Harper rear chair facing entrance, Taffy right facing inward-left, empty left facing inward-right; wall-backed seats and central floor visible.258 superseded. Intended E10A5409–5457 unchanged, no Kling/render. Next label260; next requested work is replacement244 after259 review. Keep seats fixed and move storyteller/camera for trio view. Earlier affected interiors still need reconciliation after master layout accepted.
+
+## Pod spatial continuity review (2026-11-29)
+
+User flags cumulative seat/camera drift despite approved individual images.243/244 are preferred architectural basis; later248/253/254/256/258 distort inward-facing wall-backed arrangement. Proposed occupancy: looking inward from hatch, Harper rear, Taffy right facing center-left, left chair empty. Console fixed outside LEFT of hatch (right in reverse244). One master occupied-layout frame should be reviewed before revising individual shots; proposal not yet generated/adopted. See production/pod-spatial-continuity-review-v001/review.json. Current selections/timing retained;258 remains pending. Pause new exterior progression until layout decision. Next image label259 remains unused. No video generation.
+
+## Image258 — interior launch reaction; final timing applied (2026-11-29)
+
+Generated258 pending review: close oblique inside pod, braced pair look at each other, lights restored; no hatch/outside view. Slot L16-E10A5409–5457,48frames/2s. Applied accepted finish via shotplan --merge using production/launch-finish-timing-v001/batch.json; snapshot and verification retained. E09closure5317–5409; NEW E10Alaunch reaction5409–5457; exterior E10now5457–5588 (131frames/5.458s). Cut5457 derives grid130.2.0. Earlier shots untouched, total5588 unchanged, no gaps/overlaps, prompt locks preserved.257 remains approved endpoint only. No Kling or preview render; v017 unchanged. Next label259, final distant exterior departure over moon arc.
+
+## Image257 approved (2026-11-29)
+
+User approves257 as CLOSED-HATCH endpoint reference. Recorded on canonical E09 as closureEndReference, not starterImage. No animation authorized/generated; open-state setup still needed when preparing closure motion. Next label258: tight cabin acceleration reaction, planned5409–5457 (48frames/2s). Accepted tail split still pending merge re-plan before next animatic. Current movie v017 unchanged.
+
+## Image257 — closed-hatch launch-ready reference (2026-11-29)
+
+User accepts proposed four-beat finish and requests next image. Generated257 pending review: backed-out launch bay, large opaque radial hatch sealed, sashless four-armed historian remains beside console, removed ivory emblem sash on left lip, cyan capsule ready icon. Same layout as243/254. IMPORTANT: this is E09 closure END-STATE reference, not an open-hatch starter. Must still show lights returning/pair surprise/door closing in motion; no reversal. No Kling/render. Accepted final timing proposal stored in ending plan; canonical E09/E10 split remains to be re-planned with merge before next animatic (5409–5457 interior acceleration,5457–5588 exterior departure, new cut grid130.2.0). Next image258; next planned shot tight inside launch reaction.
+
+## Accepted254/255/256; proposed final launch pacing (2026-11-29)
+
+User accepts256 despite imperfections, explicitly leaves254 unchanged and cancels chair refinement.255 accepted. All three assigned canonical E06/E07/E08.255 duration62frames/2.583s. User wants hand override, cabin lights return/pair surprised, hatch closes, possible wider closed-door reference, then inside launch acceleration and distant pod over moon arc. Proposed four-beat tail recorded in ending plan:5255–5317 override;5317–5409 bay/react/closure;5409–5457 cabin acceleration;5457–5588 exterior flight. New cut5457 derives beatmap130.2.0 (227.362062s), not hand-trim. Proposal NOT yet applied to E09/E10 canonical. Total tail333frames/13.875s. No Kling or image generation. Next label257; suggested next reference closed-hatch launch-ready bay, historian sash off and sash on console. Existing movie v017 unchanged.
+
+## Image256 — replaces253 perspective (2026-11-29)
+
+User rejects253 small hatch framing and bodies appearing forward of chairs. Rebuilt256 using254 layout/248 seat scale plus253 expression only: sliver of near-left rim, no enclosing circle; visible cushions support bodies, backrests close, third empty seat. Pending review;253 superseded. User also suggests254 Taffy chair rotate inward, Taffy leaning forward/partially obscured by doorframe acceptable. That separate revision is pending under one-image-at-a-time workflow.255 sash insert remains pending review, not approved by silence. E06 timing5060–5137 unchanged. No Kling/render. Next label257.
+
+## Image255 — sash set aside, manual override insert (2026-11-29)
+
+User accepts254 for current pass; assigned canonical E07.253 remains provisional for later sequence review. Generated255 for E08 pending review: steep oblique close-up of removed sash on unlit left console lip, emblem up, left hand just releasing cloth. Controls remain uncovered, amber blocked-launch symbol retained. Animation moves same hand to override after laying sash down; sash is symbolic resignation, NOT credential or scanned token. Timing5255–5317,62frames/2.583s unchanged. No Kling or preview render. Next label256; next planned E09 low very wide launch up shaft, historian remains behind.
+
+## Image254 — historian decision, wider relationship view (2026-11-29)
+
+User expected wider253 including storyteller looking at pair, but wants to see next shot before revising.253 remains PROVISIONAL, not approved. Generated254 for E07: historian left foreground facing pair in dark open pod right, console remains attached left of hatch. Four arms readable, upper hands take sash at shoulder/waist before removal. Ivory emblem still worn; animation removes sash as conscious surrender of office, not technical key. Wider camera now bridges relational context. Timing5137–5255,118frames/4.917s unchanged;254 pending review. No Kling or preview render. Next label255; next beat E08 lays sash on console then overrides launch.
+
+## Image253 — pair appeal through open hatch (2026-11-29)
+
+Generated253 pending user review: seated-eye-level outside view, hatch rim framing Harper left and Taffy right, dark cabin/screens and empty third seat behind. Bay light retains faces. Harper concerned/understanding; Taffy discouraged, small palm-up appeal. Canonical E06 direction now resolves old viewport/glass wording to OPEN hatch, no closure. Timing5060–5137,77frames/3.208s on Been stuck behind the picture unchanged; starter remains provisional until approval. No Kling or preview render; current movie v017. Next label254. Next story beat historian removing sash, E07.
+
+## Image252 approved (2026-11-29)
+
+User accepts252. Assigned canonical L16-E05 at4985–5060 (75frames,3.125s). Preserve left-hand console pose, rear sash emblem and close launch-tube shell/entrance rim. Timings and prompt locks unchanged. No Kling or preview render. Next label253; next story beat E06 is the pair reaction from outside pod on Been stuck behind the picture. Before generation reconcile old window/glass wording with currently OPEN hatch: frame pair through open hatch rim, no invented hatch closure.
+
+## Image252 — launch-tube adjacency corrected (2026-11-29)
+
+User clarifies console is directly against tube: shell must block background before historian, only entrance edge visible, no cabin view. Generated252 using251 target and243 architecture reference. Large close shell and rim replace distant hall; left hand, right-frame historian, rear sash emblem and Council feed preserved.251 superseded;252 pending review. E05 timing4985–5060 unchanged. No Kling or preview render. Next label253; E06 pair reaction remains next story beat after approval.
+
+## Image251 — console composition rebuilt (2026-11-29)
+
+Historian now right foreground, over LEFT shoulder, LEFT hand on panel, rear ivory sash/emblem clear. Console/Council feed left; pod and pair omitted from tight crop to avoid shrinking hatch or cramming figures.250 superseded;251 pending review. User additionally requests layout consistency with243: console remains immediately LEFT of pod entrance when viewed from bay; moving camera does not relocate console.243 inspected after generation submission, recorded as layout reference (not passed into generation). Exact adjacency is offscreen in251; background generalized. E05 timing unchanged4985–5060. No Kling or preview render. Next label252.
+
+## Image250 — right hand and sash correction (2026-11-29)
+
+User identified reversed hand and questioned sash shoulder in249. Reference187 confirms anatomical LEFT shoulder to RIGHT hip.250 corrects dorsal right hand and clears near right shoulder; lower ivory sash remains visible across back toward right hip. Pending user review;249 superseded. E05 timing4985–5060 unchanged, canonical remains provisional until approval. No Kling or preview render. Next image251; next story beat E06 pair reaction through open hatch.
+
+## Image249 — Council order on launch console (2026-11-29)
+
+Generated249 pending review: exterior console close over historian shoulder, ivory sash still on, single hand hovering; circular live Council feed with Stability stop palm and small blocked-launch symbol. Pod at right dark with open hatch and seated pair silhouettes. Intended4985–5060,75frames/3.125s L16-E05. Saved `generated/storyboard/launch-order-console-v001/image-249.png`; prompt/receipt in `production/launch-order-console-v001/`. Recorded user shutdown acting for248: screens off then cabin veins fade, Taffy slumps/Harper looks out, bay light through open hatch retains faces. No Kling or preview render. Next image250: outside-view close of pair through pod window/open hatch on Been stuck behind the picture; preserve open-hatch continuity unless explicitly changed.
+
+## Image248 approved; natural pacing review requested (2026-11-29)
+
+User approves248 and wants another whole-sequence pass to refine natural pacing/acting, retaining current timing for now. Suggested restrained acting: brief stall recognition, Taffy shoulders fall, Harper watches outside for explanation, held uncertainty. Later window close-up carries deeper disappointment rather than cramming everything into3.417s.248 assigned canonical E04. No new generation/render/Kling. Next image249: Council order on historian console.
+
+## Image248 — stalled pod reaction (2026-11-29)
+
+Generated248 pending review: low close reverse from hatch looking inward, Harper left near/Taffy right farther, same seats reversed on screen from244; third empty seat behind. Both react toward historian outside camera-left, amber indicators replace ready glow, hatch lip foreground. Intended4903–4985,82frames/3.417s L16-E04 on We are still here. Saved `generated/storyboard/pod-stall-reaction-v001/image-248.png`; prompt/receipt in `production/pod-stall-reaction-v001/`. Actual hatch stopping and illumination change are motion direction. No Kling or preview update; current movie v017. Next image249; planned next Council-order console insert4985–5060.
+
+## Image247 approved (2026-11-29)
+
+User accepts widened raised shared display, front rim cropped below frame, launch-tube axis toward Expression.247 assigned to canonical L16-E03 at4840–4903. Preserve approved four-arm poses/stop gesture and radial seating. Next proposed starter248: low close cabin reaction as Council stalls launch on We are still here,4903–4985. No new image, render or Kling this turn; v017 movie unchanged.
+
+## Image247 — display width, crop and axis correction (2026-11-29)
+
+User wants table wider still, centerline of launch-tube graphic pointing directly toward Expression, near/bottom curve cropped out. Generated247 from246: wide raised surface fills foreground beyond side/bottom edges, tube aligned toward Expression, figures/stop gesture retained. Pending review.246 superseded. Intended4840–4903 unchanged. Saved `generated/storyboard/council-launch-stop-v003/image-247.png`; prompt/receipt in `production/council-launch-stop-v003/`. No Kling or preview update. Next image248; next story shot stalled cabin reaction after this is approved.
+
+## Image246 — larger raised Council display (2026-11-29)
+
+User requests Expression chair face inward/more toward camera and table approximately match original central-display diameter; may rise from floor for better visibility. Generated246 pending review from245/216. Large raised circular display with visible rim/base, Expression front-oriented torso/chair, four clear arms each; Stability stop/control action preserved. User floated holographic alternative but concerned about Kling coherence behind translucency; stayed solid for this pass.245 superseded. Timing4840–4903 unchanged. Saved `generated/storyboard/council-launch-stop-v002/image-246.png`; prompt/receipt in `production/council-launch-stop-v002/`. No Kling or new preview. Next image247; after approval stalled-cabin reaction.
+
+## Image245 — Council launch-stop order (2026-11-29)
+
+244 approved and assigned to canonical boarding slot. Generated245 pending review: tight oblique Council two-shot, robust Stability forward left with clear stop palm and reachable side control, Expression behind right. Four arms each clear. Shared display has launch-tube/capsule alert; outfits match225. Intended4840–4903,63frames/2.625s L16-E03 on You make a great escape. Saved `generated/storyboard/council-launch-stop-v001/image-245.png`; prompt/receipt in `production/council-launch-stop-v001/`. Canonical E03 remains card until approval. No Kling or preview render; v017 current movie unchanged. Next image246; planned next shot low close cabin reaction to stall4903–4985.238 checkpoint-gesture revision remains outstanding.
+
+## Image244 — inside pod boarding (2026-11-29)
+
+Generated244 pending review: reverse from third-seat side, Taffy seated left/Harper right, spare seat edge foreground, historian beyond open hatch beside external console (right in reverse view), sash still worn. Small destination moon panel. Intended4774–4840,66frames/2.750s L16-E02. Saved `generated/storyboard/pod-boarding-v001/image-244.png`; prompt/receipt in `production/pod-boarding-v001/`. No Council alarm/launch yet.243 approved layout reference. No Kling or preview render; canonical E02 remains provisional card until approval. Next image245; next planned shot tight Council two-shot ordering stop4840–4903.238 checkpoint-gesture revision still outstanding.
+
+## Image243 approved — launch-bay layout reference (2026-11-29)
+
+User explicitly approves tube matching schematic, visible three-seat pod, and exterior controls.243 assigned to canonical L16-E01; use this layout for subsequent boarding, stall, Council command and historian override. Preserve console beside hatch, three inward-facing seats, capsule inside vertical tube, sash worn until sacrifice. Next proposed starter244: interior boarding from empty third-seat side. No generation, render or Kling this turn; current movie v017 unchanged.
+
+## Image243 — launch-bay reveal (2026-11-29)
+
+Generated243, pending review: high wide establishing launch bay, vertical tube with nested boarding hatch revealing three empty seats based on27, separate exterior console with round screen and ledge for later sash action. Trio approaches from left; historian still wears sash. Intended4683–4774,91frames/3.792s, L16-E01 on Open up the secret room. Saved `generated/storyboard/launch-bay-reveal-v001/image-243.png`; prompt/receipt in `production/launch-bay-reveal-v001/`. Near-side historian arms partly overlap, review before motion. Actual launch and Council stop not enacted yet. Canonical retains provisional card until image approval; v017 movie unchanged. No Kling. Next image244, next planned setup interior boarding from third-seat side.238 checkpoint gesture revision still outstanding.
+
+## Ending arc and shot layout approved (2026-11-29)
+
+User accepts ten-shot ending as complete, interesting and satisfying within song length. Council stops launch; storyteller visibly removes sash, accepting loss of office, overrides order and remains behind as pair escape toward blue moon. Approval covers story and shot layout, not yet-unmade starter frames or footage. Next work: actual launch-bay reveal starter243, one image at a time;238 checkpoint-gesture revision still outstanding. No render or Kling on this turn. v017 remains current movie; canonical contains approved revised plan through5588.
+
+## Proposed ending — Council stop and sash sacrifice (2026-11-29)
+
+User requests shot layout with clear camera changes. Saved `production/ending-sacrifice-plan-v001/shot-layout.md` and plan/batch/snapshots. Canonical extended via --merge from4683 to5588 with ten explicitly provisional story cards,37.708seconds. Council stop on great escape, stalled pair on still here, Council order insert, window reaction, uninterrupted sash removal5137–5255 (4.917s), sash placed/override5255–5317 (2.583s), shaft opening/launch then exterior departure. Sash is symbolic surrender of office, not technical key; Council witnesses. Distinct camera setup at every cut. Previous shots/timings preserved. No new image, footage or render; v017 remains current review movie. Next image243, one at a time.238 checkpoint gesture revision remains outstanding.
+
+## Image242 approved (2026-11-29)
+
+User accepts simplified launch explainer starter. Assigned242 to canonical4558–4683 slot; frozen v017 movie unchanged. Animation progresses from underground pod/shaft upward into space, introducing destination moon later. No Kling submitted. Next proposed still243: actual launch-chamber/pod access reveal on Open up the secret room at4683. Wait for user request; one image at a time.238 checkpoint-gesture revision remains outstanding.
+
+## Image242 — simplified explainer starting diagram (2026-11-29)
+
+User wants launch explained through animation, not every stage depicted simultaneously. Generated242 editing only241 display: pod low in straight shaft, ground near top; removed origin-moon/ant icon, blue destination, purple planet and bent route. Pending review. Pod icon is still wider than shaft lines (schematic scale), note for pre-animation review. Characters/composition preserved. Timing4558–4683 unchanged. Animation should launch pod upward, then reveal outer space and blue destination progressively; no Kling request yet.241 superseded. Saved `generated/storyboard/launch-explanation-v002/image-242.png`; prompt/receipt in `production/launch-explanation-v002/`. v017 remains older preview.238 checkpoint gesture revision still outstanding. Next image243.
+
+## Image241 — launch explanation (2026-11-29)
+
+240 approved and assigned to existing4493–4558 canonical slot. Generated241, pending review: close over-pair-shoulders angle, historian at circular wall diagram showing three-seat pod rising through shaft toward blue destination moon, recalling Council geography. Four arms clear and sash/emblem retained. Intended4558–4683,125frames/5.208s including musical space. Actual pod reveal remains next at4683 on Open up the secret room. Saved `generated/storyboard/launch-explanation-v001/image-241.png`; prompt/receipt in `production/launch-explanation-v001/`. No Kling or preview rebuild; v017 remains older movie.238 checkpoint gesture revision still outstanding. Next image242.
+
+## Image240 — sheltered gallery wide shot (2026-11-29)
+
+User requested next shot. Generated240, wide lateral gallery with three small travelers, heavy rock cover and living infrastructure, approaching recessed right passage. Pending review. Intended4493–4558,65frames/2.708s on How to hide out from the outside.239 approved. User rejects returning to survey craft; next4558–4683 beat is historian explaining pod launch on a small wall schematic (capsule up shaft toward blue moon), actual pod reveal deferred to Open up the secret room4683. Canonical placeholder action updated; v017 movie unchanged.238 checkpoint hand-wave direction still awaiting visual revision/animation review, no handheld prop.240 saved `generated/storyboard/hidden-gallery-v001/image-240.png`; prompt/receipt in `production/hidden-gallery-v001/`. No Kling. Next image241.
+
+## Image239 — brief close reaction within release scene (2026-11-29)
+
+User requests tight two-shot of pair exchanging What is going on glance, avoiding repeated medium compositions. Generated239 pending review. Canonical timing split using lyric anchors:237 at4279–4345 (66f/2.750s),239 at4345–4386 (41f/1.708s); following passage still starts4386, overall4683 unchanged. Replanned with --merge; snapshots/batch/receipt in `production/release-pair-glance-v001/`. v017 movie remains unchanged until next preview. Also recorded earlier direction:238 needs historian hand gesture at wall checkpoint, amber-to-teal authorization, no handheld device; no revision generated yet.237 door stays open. No Kling. Next image240.
+
+## Image238 — following the historian (2026-11-29)
+
+Generated238, pending review: reverse angle from passage, historian leading right, Harper and shorter stocky Taffy behind left, open holding-room doorway visible. Intended4386–4493,107frames/4.458s on Come on through.237 approved: user explicitly corrects door behavior—normally open, closes only on unauthorized escape. No iris-opening or closing action. Canonical shotlist now uses approved237 and corrected actions; frozen rendered v017 remains unchanged and its old door-action captions will be corrected in next render. Correction receipt in `production/holding-release-v001/continuity-correction.json`.238 saved `generated/storyboard/escape-follow-v001/image-238.png`, prompt/receipt in `production/escape-follow-v001/`. No Kling. Next image239; next beat hidden movement below4493–4558.
+
+## Image237 — historian offers release (2026-11-29)
+
+User accepted v017 pacing preview and requested next shot. Generated237 from192/200/75/187: familiar bench-terminal-door layout, pair standing left with correct relative height, historian beyond opening iris beckoning with four clearly separated arms and emblem sash. Pending review. Intended4279–4386,107frames/4.458s. Iris is mostly open in starter; animation can finish retraction and move into invitation/response. Saved `generated/storyboard/holding-release-v001/image-237.png`; prompt/receipt in `production/holding-release-v001/`. Current v017 still retains provisional door-release card until approval. No Kling. Next image238; next story beat follows historian into concealed passage4386 onward. v017 accepted, retention deferred while review player may be in use.
+
+## v017 — full animatic through escape-route preview (2026-11-29)
+
+User requested full edit through current work and a little beyond. Current `generated/wip/previews/story-stills/v017/Secret-Room-story-stills-v017.mp4`:54shots,4683frames at24fps,3:15.125. First45shots unchanged; approved230/232/234/235/236 appended through4279 (2:58.292). Four explicitly provisional text cards cover door release and concealed travel through4683, before launch-chamber arrival. No new image or Kling generation. Canonical shotlist merged and frozen at `production/story-stills-v017/shotlist.json`; action captions include the3978 cancellation cue. Full notes player http://127.0.0.1:8793/ ; new section starts http://127.0.0.1:8793/?frame=3674 . Section movie `generated/wip/previews/choice-escape/v001/Secret-Room-choice-escape-v001.mp4`. Render/audio/frame checks passed; sample captions inspected. Await review before retention cleanup. Next artwork237 remains door opening/historian beckoning; one image at a time.
+
+## Image236 approved (2026-11-29)
+
+User accepts circular route display as very illustrative. Preserve its simple endpoints and three access nodes for animation. Next proposed starter237: holding-room iris opening, historian recognizable by ivory sash beckoning, Harper and Taffy looking up uncertainly;4279–4386,107frames/4.458s on You make the great escape and following space. Await user instruction to generate next image; no Kling or timeline change. v016 remains current.
+
+## Image236 — circular route-control insert (2026-11-29)
+
+235 user approved. Generated236: tight circular monitor, holding-room occupants linked through three closed amber iris gates to a spherical three-seat pod within its launch tube. Historian hand poised over separate desk control. Pending user review. Intended4191–4279,88frames/3.667s on Till you make your ways aways. Animation selects route and opens access nodes; outer concealment stays active. Saved `generated/storyboard/historian-route-control-v001/image-236.png`; prompt/receipt in `production/historian-route-control-v001/`. Next after approval: holding-room iris opens and historian beckons4279–4386 (4.458s). Current animatic remains v016 through3840; no Kling. Next image237.
+
+## Image235 — historian decides to act (2026-11-29)
+
+User requests I gotta sign off reaction. Generated235 from228/187/234: closer archive view, historian leaning toward controls, tile lowered, four arms visible; circular feed shows standing distressed pair, not route yet. Pending review. Intended4151–4191,40frames/1.667s. Saved `generated/storyboard/historian-decision-v001/image-235.png`; prompt/receipt matching production folder. Next after approval: circular route-control insert4191–4279 (3.667s), then holding-room release4279–4386 (4.458s).230/232/234 approved; v016 still current through3840. No Kling. Next image236.
+
+## Image234 approved; historian route-release proposal (2026-11-29)
+
+User approves234; animation Taffy exasperated/in tears, Harper torn while holding conviction. Next historian sees pair, decides to act, switches circular display to route-security control linking holding room and launch tube, with spare transport pod for escape. Checked timing:4151–4386 has235f/9.792s total. Proposed40f historian reaction on I gotta sign off,88f route control on Till you make your ways aways (combined5.333s),107f door release/beckoning on You make the great escape. No need to show historian walking between rooms. Keep concealment on; unlock selected route only. Destination programming remains later at pod. Proposal in remaining-arc plan, no new images/edit yet.230/232/234 approved; v016 still current through3840. Next image235.
+
+## Image234 — pleading Taffy and conflicted Harper (2026-11-29)
+
+User asks Taffy a tiny bit shorter and more pleading/nearly crying, retaining some frustration; then adds Harper should be torn, struggling to hold conviction, fearing she may be wrong. Combined both in234, preserving stocky Taffy, room/pose, two-arm anatomy and withheld-control decision. Pending review. Timing4010–4151 unchanged (5.875s). Saved `generated/storyboard/choice-pair-refusal-v002/image-234.png`; prompt/receipt matching production folder. Acting direction updated in remaining-arc plan: compassionate doubt and vulnerable plea, not cold certainty versus anger.230/232 approved; v016 still current through3840, no Kling. Next image235.
+
+## Image232 approved; Image233 refusal reaction ready (2026-11-29)
+
+User approves232 wireframe/diamond risk insert. Continued agreed set one image at a time:233 pair reaction, Harper withdrawn hand/firm regretful look toward Taffy, Taffy frustrated open palm/full build, familiar bench/wall, screen mostly outside frame. Pending review. Intended4010–4151,141frames/5.875s after first I gotta sign off; animation head shake, Taffy hands dropping and gaze falling. Saved `generated/storyboard/choice-pair-refusal-v001/image-233.png`; prompt/receipt matching production folder. Next after approval: historian response on next I gotta sign off4151–4191, leading into help. v016 still current through3840. No Kling. Next image234.
+
+## Image232 — wireframe external threat and diamond (2026-11-29)
+
+User requests schematic/wireframe scanner rather than rendered mini craft and a threat glyph distinct from internal three-dot security emblem, suggesting diamond. Generated232 with amber wireframe craft/probe and single hollow orange-amber diamond; retains hand, screen geometry, intact mesh, available override and scanner fan. Pending review. Timing3908–4010 (4.25s) unchanged. Saved `generated/storyboard/choice-screen-risk-v002/image-232.png`; prompt/receipt matching production folder.230 approved; current v016 still ends3840. No Kling. Next after approval: pair reaction, then historian response. Next image233.
+
+## Image230 approved; Image231 screen risk insert ready (2026-11-29)
+
+User approves230 and requests tight insert. Generated231 from230/196/124: same terminal hardware and cave/gateway, cyan concealment mesh intact, recognizable survey craft/scanner outside, amber pending override node and proximity arcs, Harper fingertip hovering. Pending user review. Intended3908–4010,102frames/4.25s; threat/hesitation3908–3978, deliberate dismissal3978–4010 on I gotta sign off. No actual exposure or cancellation already shown. Saved `generated/storyboard/choice-screen-risk-v001/image-231.png`; prompt/receipt matching production folder. v016 current through3840, no timeline additions or Kling. Next after approval is reverse pair reaction with head shake and Taffy frustration4010–4151. Next image232.
+
+## Image230 — Taffy weight and screen information (2026-11-29)
+
+User finds229 Taffy thin and terminal sparse. Generated230 preserves composition/Harper/acting, restores fuller Taffy torso and arms at same height, replaces sparse nodes with entrance/gateway, cyan concealment veil, amber control link and simple status row based196. Pending review. Timing3840–3908 unchanged (2.833s). Starter now already shows entrance overview; animation opens deeper override details instead of first revealing cave. No proximity alarm or cancellation yet. Saved `generated/storyboard/choice-terminal-appeal-v002/image-230.png`; prompt/receipt matching production folder. v016 still current through3840; no Kling. Next image231.
+
+## Image229 — appeal at terminal (2026-11-29)
+
+User accepts deliberate-choice sequence and requests first two-shot. Generated229: Taffy beside Harper with open urgent gestures, Harper looking back hesitant, hand lifted near simple branch-node screen; no override already selected. References195/192/64/66/75. Pending user review. Intended3840–3908,68frames/2.833s, beginning Let the dark hold down the…. Saved `generated/storyboard/choice-terminal-appeal-v001/image-229.png`; prompt/receipt matching production folder. Next after approval: tight readable screen consequence/confirmation/cancel sequence3908–4010. v016 current edit still ends3840; no Kling or new timeline placement. Next image230.
+
+## Deliberate choice — clearer dramatic shot proposal (2026-11-29)
+
+User requests Taffy’s urgent appeal, Harper hesitating at screen, readable exposure/proximity consequence, conscious cancellation and head shake, Taffy frustrated/hurt. Proposed three shots within existing3840–4151:68f medium pair appeal/opening;102f tight screen (threat first70f, cancel32f on I gotta sign off);141f reverse pair with head shake and frustration settling into hurt. Historian reaction next4151–4191 can begin release. Optional Taffy approach occurs inside228 live feed during its existing tail, preserving7s observer shot. Screen must show usable pending override and intact concealment after voluntary cancellation, not failed hack. Detailed proposal saved in remaining-arc plan. No edit or generation changes; next image229 pending direction.
+
+## Image228 approved; v016 timed set ready (2026-11-29)
+
+User approves circular viewing screen228 and asks next. Completed previously requested timed starter set:225/226/228 replace89/91/96 via shotplan --merge; all45 shot timings unchanged,3840frames/2:40. Earlier42 shots preserved, action-time captions retained. Review http://127.0.0.1:8792/?frame=3020 ; full `generated/wip/previews/story-stills/v016/Secret-Room-story-stills-v016.mp4`; section34.208s `generated/wip/previews/council-exchange/v002/Secret-Room-council-action-time-v002.mp4`. Frozen recipes and verification in `production/story-stills-v016/`. No Kling.
+
+Next starter proposed229: closer Harper at familiar terminal, hand poised, prior escape/entrance interface recalled. Begins3840 (2:40), Let the dark hold down the light. Choice block3840–4151 (12.958s) can cover hesitation and deliberate cancellation plus observer reaction in later shots.228 establishes historian watching remotely; no need to introduce surveillance again. Do not show actual concealment collapse. User has not requested generation of229 yet. Next image229.
+
+## Image227 — historian private archive and live view (2026-11-29)
+
+User accepts226 and requests historian shot. Generated227 from187/200/192/75: historian seated left, four distinct arms, pale emblem sash, watching single large screen of pair back in holding room; story panels, architecture model and archive materials establish personal space. Harper has not yet acted on override; observer has not decided to help. Pending review. Timing3673–3840 (167frames/6.958s), Easy staying out of sight. Saved `generated/storyboard/historian-private-watch-v001/image-227.png`; prompt/receipt matching production folder. Set225 approved,226 accepted,227 awaiting review; then replace89/91/96 in v015 successor without timing changes. No Kling. Next image228.
+
+## Image225 approved; Image226 pair reaction ready (2026-11-29)
+
+User approves225. Generated226 for97frames/4.042s3576–3673, replacing older91: tighter pair reaction with223 room/lighting references and64/66 identities; Taffy left, Harper right, subdued listening, display rim below, visitor passage behind. Pending user background/likeness review. Saved `generated/storyboard/pair-council-reaction-v002/image-226.png`, prompt/receipt matching production folder. Next after approval is historian private working room watching holding-room feed,6.958s, replacing96. Set tracked in `production/council-starter-review-v001/set.json`. v015 remains unchanged until starter set approved; no Kling. Next image227.
+
+## Image225 — current Council reaction starter (2026-11-29)
+
+User requests starter set and timing; maintain standing one-image-at-a-time review. Generated225 from89/209/210/216 with teal Stability and garnet/ivory Expression, each four clear arms and two rooted antennae. Pending review. Timing3533–3576,43frames/1.792s. Then corrected pair reaction91 replacement3576–3673,97frames/4.042s; then historian private surveillance room replacing963673–3840,167frames/6.958s. Set tracked in `production/council-starter-review-v001/set.json`.225 saved in `generated/storyboard/council-deliberation-v004/`; prompt/receipt in matching production folder. v015 remains current with earlier placeholders until review. No Kling. Next image226.
+
+## Historian watches from his own room (2026-11-29)
+
+User improves Easy staying out of sight cutaway: historian watches pair on camera from his own private room, with storytelling artifacts to establish his life/work. This supersedes hiding behind a pier. Proposed single clear live feed shows familiar holding room and pair, making return legible without escort scene; restrained archive/story materials recall paper/ink society illustrations. Maintain ant-built geometry and organic lighting, broad pale sash/emblem, four clear arms. First cut establishes observation, not Harper’s later moral decision or escape preparations. Reuse room for historian response after witnessing her cancellation. Timing3673–3840 remains6.958s. Current animatic still uses96 placeholder; no image/video generated. Next image225.
+
+## v015 reviewed — storyteller out-of-sight proposal (2026-11-29)
+
+User finds revised preview good and223 good. Required next passes:89 current Council outfits;91 background consistent with223 reverse room geography. User wants a more direct lyric image for Easy staying out of sight, possibly storyteller doing something instead of escorted return96. Proposed: historian withdraws into shadow near holding room, staying unnoticed while watching; curiosity/concern precede the later witnessed choice, and escape preparation follows that choice. Broad pale sash identifies him before concealment.167frames/6.958s available3673–3840. Detailed proposal in remaining-arc plan, not yet applied or generated. Continue one still at a time. Next image225.
+
+## v015 Action time animatic ready (2026-11-29)
+
+User requests existing stills realigned and action-time text visible during playback. Completed canonical merge and v015:45 shots,3840frames/2:40. First39 shots retained.40 combines absorption/interruption with200;41 Council216 starts earlier on Open up and lasts4.917s;42 uses223 continuously through Harper and Taffy,4.667s.43–45 use earlier89/91/96 as explicitly marked pacing placeholders.224 is an acting reference only. Captions change within continuous shots at3235 and3495 without cutting images. No Kling submitted.
+
+Review player http://127.0.0.1:8791/?frame=3020 opens at the section context. Full movie `generated/wip/previews/story-stills/v015/Secret-Room-story-stills-v015.mp4`. Section-only34.208s movie `generated/wip/previews/council-exchange/v001/Secret-Room-council-action-time-v001.mp4`. Action-time sheet, frozen inputs, preparation/export recipes and verification are in `production/story-stills-v015/`. Notes saved there; previous versions retained. Both exports verified24fps/exact frames/audio. Playback review pending, so no retention sweep yet. Next image225.
+
+## Earlier Council establishment proposal (2026-11-29)
+
+User wants more Council establishment and proposes200 as reverse-generation starter to fold interruption into shot40. Revised timing v002: one126f/5.25s200-based take3177–3303, absorbed first58f through sung go, pull-back/reveal/startle in68f tail. Council216 begins on Open up3303 and holds through3421, now118f/4.917s instead of1.5s.223 handoff3421–3533 unchanged. See `production/council-exchange-timing-v002/timing-sheet.md` and timing.json for reverse choreography. This is a proposal, not rendered or applied; no Kling. Next image225.
+
+## Council timing sheet; continuous explanation proposed (2026-11-29)
+
+User flags223→224 as an insufficient camera change for a cut. General direction: each cut should significantly change camera/framing unless deliberately matching. Timing sheet `production/council-exchange-timing-v001/timing-sheet.md` and exact frame data in timing.json compare74f+38f cut coverage with one112f (4.667s) shot from3421 to3533. Recommend223 starter, Harper yields to Taffy in-shot;224 retained acting reference. Council reverse at3533; full Council passage remains12s. Proposal pending; canonical edit unchanged, no Kling. Next image225.
+
+## Image224 — Taffy wishes for the blue moon (2026-11-29)
+
+User accepts lyric-first next beat and requests Taffy eagerly indicating the destination. Generated224 as tighter Taffy-led two-shot from223: pointing blue moon, hopeful mid-speech, Harper listening on right. Reference identities66/64. Pending user review; intended lyric3495–3533 (38frames at24fps). Saved `generated/storyboard/council-taffy-wishes-v001/image-224.png`; prompt/receipt in matching production folder. Current v014 remains unchanged;223 approved,224 pending, no Kling. Next image225.
+
+## Lyric-first Council coverage proposal (2026-11-29)
+
+User reiterates every exchange must fit sung words. Checked compiled timing: current moon/Harper223 at3421–3495; Taffy hopeful destination on wishes3495–3533 (only1.583s); Council assessment on stuck3533–3576; decision/reaction across echo tail3576–3673; holding return on out-of-sight3673–3840. This revises the earlier suggestion to put a standalone Council question immediately after223: the wishes line is better used for Taffy. Keep full conversation as acting subtext; do not add corporation/crash exposition shots. Proposal saved as councilLyricCoverageProposal20261129 in remaining-arc plan; no timeline changes yet.
+
+## Council exchange direction; Image223 approved (2026-11-29)
+
+User approves223 as simpler, clearer reverse request shot. Record back-and-forth: why here → Harper explains attempted departure and crash → why leave → Taffy explains sister on nearby moon, corporate project and hope for better life → Three assess and impose indefinite stay to protect concealment. This is silent acting subtext; exact employment/family details need not all read literally. Next proposed still is a tight questioning reaction of Understanding with Expression listening, before refusal. Then return to pair with Taffy taking over. Full Council block currently3385–3673 (12 seconds); do not expand without lyric/timing review. Detailed direction saved in `production/remaining-arc-lyric-plan-v001/plan.json`. Current v014 still contains222; approved223 awaits next edit update. No new image or Kling generation. Next image224.
+
+## Image223 — Council request reverse angle (2026-11-29)
+
+Morning playback review: user finds shots42/43 (216 arrival and222 request) too similar in camera angle. Generated223 from opposite/Council side, medium view facing Harper right and Taffy left. Rotated model places two moons between faces and parent planet at far left, keeping gestures clear. Pending user review. Image216 stays arrival; v014 and canonical shotlist remain unchanged until approval. Saved `generated/storyboard/council-explanation-reverse-v001/image-223.png`; prompt/receipt in `production/council-explanation-reverse-v001/`. No Kling. Next image224.
+
 ## End-of-night checkpoint — animatic through Council request (2026-11-28)
 
 User selects Image222 for animatic trial, retaining concern about the arm perspective. Full v014 now runs from the beginning through the Council request: **43 shots,3495frames at24fps,2:25.625**. Review: http://127.0.0.1:8790/?frame=1 ; movie `generated/wip/previews/story-stills/v014/Secret-Room-story-stills-v014.mp4`. Notes `production/story-stills-v014/timeline-review-notes.json`; prior notes preserved. Earlier opening and seven society videos/centered6-frame dissolves retained;24-frame historian time-passage wipe retained. Added194/31 recall/195/196/197/200/216/222. Arrival216 has36frames; request222 has74frames. Full playback review pending.

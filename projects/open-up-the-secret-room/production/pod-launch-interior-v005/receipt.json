@@ -1,0 +1,15 @@
+{
+  "image": 265,
+  "date": "2026-11-29",
+  "source": "/Users/arnegleason/.codex/generated_images/01a213d6-5dc3-7223-bfcc-c98aad91d8a8/exec-d382cba4-2b81-4570-991c-bbfc65485b64.png",
+  "path": "generated/storyboard/pod-launch-interior-v005/image-265.png",
+  "status": "pending user review",
+  "intendedShot": "L16-E10A",
+  "prompt": "image-265.prompt.txt",
+  "generator": "built-in imagegen",
+  "references": [
+    "generated/storyboard/pod-launch-interior-v004/image-264.png"
+  ],
+  "direction": "Move sealed door from diagonal back-right wall to near-right wall directly across cabin center from Harper; preserve camera and seating.",
+  "review": "Door shifted toward foreground and more oblique; seating preserved. Await user assessment of alignment."
+}

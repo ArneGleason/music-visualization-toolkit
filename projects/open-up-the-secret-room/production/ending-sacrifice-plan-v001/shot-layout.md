@@ -1,0 +1,20 @@
+# Proposed ending — Council stop and historian sacrifice
+
+Ten setups over37.708seconds. Cuts use existing lyric edges; final end uses cached musical grid position133.1.935. Current v017 preview is unchanged.
+
+| Shot | Song time | Length | Lyric | Camera and action |
+| --- | --- | --- | --- | --- |
+| E01 | 3:15.12–3:18.92 | 3.79s | Open up the secret room | Wide from high inside the launch bay, looking diagonally toward the arriving trio. Access aperture reveals the transport boarding hatch within its launch tube. Historian guides pair toward it; actual craft remains mostly enclosed. |
+| E02 | 3:18.92–3:21.67 | 2.75s | Till you make your ways aways | Interior medium-wide from the empty third seat, facing the two boarding stations and hatch. Harper and Taffy settle awkwardly into ant-adapted seats. Historian remains outside. Blue destination motif briefly visible on cabin display. |
+| E03 | 3:21.67–3:24.29 | 2.62s | You make a great escape | Tight Council two-shot: Stability foreground, Expression behind at a different depth; controls low in frame. A launch alert draws attention. Stability gives a clear stop gesture and presses the control; Expression witnesses. The order is unmistakably from the Council. |
+| E04 | 3:24.29–3:27.71 | 3.42s | We’re still here, here on the moon | Low tight cabin two-shot from beside the hatch, faces and upper bodies; different axis from boarding. The hatch halts before sealing; launch illumination drops to amber. Both react to the sudden stall and look toward the historian outside. |
+| E05 | 3:27.71–3:30.83 | 3.12s | Musical space after here on the moon | Screen insert over the historian’s shoulder: Council live image and simple halted-launch icon; one poised segmented hand. Council stop order appears on launch console. Historian pauses; he understands this is an explicit command. |
+| E06 | 3:30.83–3:34.04 | 3.21s | Been stuck behind the picture | Close view from OUTSIDE through pod window, framing Harper and Taffy together with glass reflections. Harper watches the historian, realizing the problem. Taffy silently appeals toward the empty third place. They remain confined behind the viewport. |
+| E07 | 3:34.04–3:38.96 | 4.92s | Time still staring at the room; following space | Held three-quarter medium close-up of historian from pod side, head through waist; sash fully readable, Council screen small behind him. He looks at the pair, then at the watching Council. Deliberately removes the ivory emblem sash. No cutting within this action. His authority still functions; this is a conscious surrender of office and acceptance of consequences. |
+| E08 | 3:38.96–3:41.54 | 2.58s | I gotta sign off; following space | Steep overhead close insert of console, hands and ivory sash. He lays the sash down with emblem visible, then the same hand presses the local override. A previously blocked launch indicator activates. Sash is not inserted or scanned; it is not a technical key. |
+| E09 | 3:41.54–3:45.38 | 3.83s | Open up the secret room | Low very wide view up the launch tube, pod below and small sashless historian at side console. The pod hatch seals, launch aperture above opens, and the capsule accelerates upward. Historian remains behind beside the laid-down sash. |
+| E10 | 3:45.38–3:52.83 | 7.46s | Musical ending | Extreme exterior wide in orbit: moon below, purple parent planet and blue destination beyond. Pod clears the concealed outlet and recedes toward the blue moon. Surface settles back to ordinary rock; civilization stays hidden. Let the final course and emotional release settle. |
+
+Continuity: sash is clothing, not a key. Council order is explicit; removing the sash declares acceptance of losing office. Hold the removal in one shot, then cut to its placement and override. The third pod seat stays empty; no punishment is specified. No outside-surveyor cutaway.
+
+Camera progression: high wide bay → interior boarding → tight Council → low cabin reaction → screen insert → reverse through glass → historian medium close → overhead hand detail → low vertical shaft wide → extreme orbital wide.

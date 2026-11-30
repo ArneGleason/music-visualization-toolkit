@@ -1,0 +1,189 @@
+{
+  "format": "musical-anchors-v1",
+  "id": "story-stills-v017",
+  "promptLock": "TA REMAINDER LOCK v036: Realistic illustrated cinematic desert-colony caper; dimensional natural faces and material detail, not Disney or photoreal live action. Approved direct character references govern identity; Harper retains her established short hair and outfit; Taffy is portly with full cheeks and large rounded ears. Humanoid hands have four fingers plus one thumb and natural wrists. Scrapper is kind beaked ant alien with four arms, two bare clawed legs, metallic-knit sleeveless top, separate teal wrap and canvas powered-tool belt. Private guards wear cream uniforms and cobalt armor. Ship is the approved broad ivory/teal Harrier motorhome, stubby wings, one fin, four side vector nozzles, fixed recessed forward nose radar and missing machinery covers. No external radar dish or pre-Harrier twin engine pods. Clean landscape16:9 single starter frame, no titles, borders, rulers, readable Earth text or montage. Depict the setup just before action; all necessary visible participants and props already present, no duplicated characters or future outcomes prematurely enacted. END LOCK.",
+  "endAnchor": "line-050:start",
+  "shots": [
+    {
+      "id": "L14-I230",
+      "sceneId": "L14",
+      "startAnchor": "line-041:start",
+      "title": "Taffy pleads for a way out",
+      "description": "Taffy appeals to Harper; she hesitates, then recalls the available entrance override.",
+      "reviewDirection": "Taffy appeals to Harper; she hesitates, then recalls the available entrance override.",
+      "animaticTreatment": "static_hold",
+      "starterApproval": true,
+      "status": "approved_starter_animatic_review",
+      "actionTimes": [
+        {
+          "startFrame": 3840,
+          "endFrameExclusive": 3908,
+          "text": "Taffy appeals to Harper; she hesitates, then recalls the available entrance override."
+        }
+      ],
+      "starterImage": "generated/storyboard/choice-terminal-appeal-v002/image-230.png",
+      "imageLabel": "Image 230"
+    },
+    {
+      "id": "L14-I232",
+      "sceneId": "L14",
+      "startAnchor": "94.3.146",
+      "title": "The cost of opening the entrance",
+      "description": "Harper sees the outside scanner and intact concealment. She deliberately cancels the usable override.",
+      "reviewDirection": "Harper sees the outside scanner and intact concealment. She deliberately cancels the usable override.",
+      "animaticTreatment": "static_hold",
+      "starterApproval": true,
+      "status": "approved_starter_animatic_review",
+      "actionTimes": [
+        {
+          "startFrame": 3908,
+          "endFrameExclusive": 3978,
+          "text": "Scanner threatens the entrance. Harper pauses over the usable override; concealment is intact."
+        },
+        {
+          "startFrame": 3978,
+          "endFrameExclusive": 4010,
+          "text": "On \"I gotta sign off\", she cancels. The pending control dims; the protective mesh remains."
+        }
+      ],
+      "starterImage": "generated/storyboard/choice-screen-risk-v002/image-232.png",
+      "imageLabel": "Image 232"
+    },
+    {
+      "id": "L14-I234",
+      "sceneId": "L14",
+      "startAnchor": "line-042:end",
+      "title": "A painful refusal",
+      "description": "Harper withdraws and shakes her head. Taffy pleads, exasperated and near tears; she is torn but holds her conviction.",
+      "reviewDirection": "Harper withdraws and shakes her head. Taffy pleads, exasperated and near tears; she is torn but holds her conviction.",
+      "animaticTreatment": "static_hold",
+      "starterApproval": true,
+      "status": "approved_starter_animatic_review",
+      "actionTimes": [
+        {
+          "startFrame": 4010,
+          "endFrameExclusive": 4151,
+          "text": "Harper withdraws and shakes her head. Taffy pleads, exasperated and near tears; she is torn but holds her conviction."
+        }
+      ],
+      "starterImage": "generated/storyboard/choice-pair-refusal-v002/image-234.png",
+      "imageLabel": "Image 234"
+    },
+    {
+      "id": "L14-I235",
+      "sceneId": "L14",
+      "startAnchor": "line-043:start",
+      "title": "The historian decides to help",
+      "description": "Seeing their distress, he lowers the story tile and reaches decisively toward his control pad.",
+      "reviewDirection": "Seeing their distress, he lowers the story tile and reaches decisively toward his control pad.",
+      "animaticTreatment": "static_hold",
+      "starterApproval": true,
+      "status": "approved_starter_animatic_review",
+      "actionTimes": [
+        {
+          "startFrame": 4151,
+          "endFrameExclusive": 4191,
+          "text": "Seeing their distress, he lowers the story tile and reaches decisively toward his control pad."
+        }
+      ],
+      "starterImage": "generated/storyboard/historian-decision-v001/image-235.png",
+      "imageLabel": "Image 235"
+    },
+    {
+      "id": "L14-I236",
+      "sceneId": "L14",
+      "startAnchor": "line-044:start",
+      "title": "He opens an internal route",
+      "description": "He selects the route. A pulse travels to the pod; three amber access gates open. Outside concealment stays active.",
+      "reviewDirection": "He selects the route. A pulse travels to the pod; three amber access gates open. Outside concealment stays active.",
+      "animaticTreatment": "static_hold",
+      "starterApproval": true,
+      "status": "approved_starter_animatic_review",
+      "actionTimes": [
+        {
+          "startFrame": 4191,
+          "endFrameExclusive": 4279,
+          "text": "He selects the route. A pulse travels to the pod; three amber access gates open. Outside concealment stays active."
+        }
+      ],
+      "starterImage": "generated/storyboard/historian-route-control-v001/image-236.png",
+      "imageLabel": "Image 236"
+    },
+    {
+      "id": "L15-CARD4279",
+      "sceneId": "L15",
+      "startAnchor": "line-045:start",
+      "title": "Their door opens",
+      "description": "The holding-room iris opens. Harper and Taffy look up uncertainly. The historian appears and beckons them out.",
+      "reviewDirection": "The holding-room iris opens. Harper and Taffy look up uncertainly. The historian appears and beckons them out.",
+      "animaticTreatment": "static_hold",
+      "starterApproval": false,
+      "status": "provisional_story_card",
+      "actionTimes": [
+        {
+          "startFrame": 4279,
+          "endFrameExclusive": 4386,
+          "text": "The holding-room iris opens. Harper and Taffy look up uncertainly. The historian appears and beckons them out."
+        }
+      ],
+      "storyCard": true
+    },
+    {
+      "id": "L15-CARD4386",
+      "sceneId": "L15",
+      "startAnchor": "line-047:start",
+      "title": "Follow the historian",
+      "description": "They follow him into a dim service passage. A substantial wider angle reveals the route ahead; the door closes behind them.",
+      "reviewDirection": "They follow him into a dim service passage. A substantial wider angle reveals the route ahead; the door closes behind them.",
+      "animaticTreatment": "static_hold",
+      "starterApproval": false,
+      "status": "provisional_story_card",
+      "actionTimes": [
+        {
+          "startFrame": 4386,
+          "endFrameExclusive": 4493,
+          "text": "They follow him into a dim service passage. A substantial wider angle reveals the route ahead; the door closes behind them."
+        }
+      ],
+      "storyCard": true
+    },
+    {
+      "id": "L15-CARD4493",
+      "sceneId": "L15",
+      "startAnchor": "line-048:start",
+      "title": "Hidden movement below",
+      "description": "The three move through a sheltered passage deep beneath the rock. Local organic lights guide them; the outside remains concealed.",
+      "reviewDirection": "The three move through a sheltered passage deep beneath the rock. Local organic lights guide them; the outside remains concealed.",
+      "animaticTreatment": "static_hold",
+      "starterApproval": false,
+      "status": "provisional_story_card",
+      "actionTimes": [
+        {
+          "startFrame": 4493,
+          "endFrameExclusive": 4558,
+          "text": "The three move through a sheltered passage deep beneath the rock. Local organic lights guide them; the outside remains concealed."
+        }
+      ],
+      "storyCard": true
+    },
+    {
+      "id": "L15-CARD4558",
+      "sceneId": "L15",
+      "startAnchor": "line-049:start",
+      "title": "The survey passes overhead",
+      "description": "A brief exterior view: the survey craft moves past an ordinary rock face, finding nothing. Below, their route continues toward the launch chamber.",
+      "reviewDirection": "A brief exterior view: the survey craft moves past an ordinary rock face, finding nothing. Below, their route continues toward the launch chamber.",
+      "animaticTreatment": "static_hold",
+      "starterApproval": false,
+      "status": "provisional_story_card",
+      "actionTimes": [
+        {
+          "startFrame": 4558,
+          "endFrameExclusive": 4683,
+          "text": "A brief exterior view: the survey craft moves past an ordinary rock face, finding nothing. Below, their route continues toward the launch chamber."
+        }
+      ],
+      "storyCard": true
+    }
+  ]
+}

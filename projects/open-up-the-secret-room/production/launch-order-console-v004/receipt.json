@@ -1,0 +1,20 @@
+{
+  "label": "Image 252",
+  "tool": "built-in image_gen",
+  "source": "/Users/arnegleason/.codex/generated_images/01a213d6-5dc3-7223-bfcc-c98aad91d8a8/exec-7c495184-33ce-4f12-9160-16d628b0cb67.png",
+  "output": "generated/storyboard/launch-order-console-v004/image-252.png",
+  "prompt": "production/launch-order-console-v004/image-252.prompt.txt",
+  "references": [
+    "generated/storyboard/launch-order-console-v003/image-251.png",
+    "generated/storyboard/launch-bay-reveal-v001/image-243.png"
+  ],
+  "status": "user approved",
+  "shotId": "L16-E05",
+  "startFrame": 4985,
+  "endFrameExclusive": 5060,
+  "durationFrames": 75,
+  "fps": 24,
+  "lyric": "Musical space after here on the moon",
+  "review": "Architecture corrected using243 as generation reference. Massive close launch-tube shell directly behind/beside console replaces distant hall; thick near entrance rim visible at grazing angle, cabin contents unseen. Historian right, left hand, sash emblem and Council feed retained. Pending user review; no Kling or preview render.",
+  "layoutReference": "generated/storyboard/launch-bay-reveal-v001/image-243.png"
+}

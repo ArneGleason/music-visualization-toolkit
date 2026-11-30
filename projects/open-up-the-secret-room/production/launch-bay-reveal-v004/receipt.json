@@ -1,0 +1,14 @@
+{
+  "image": 275,
+  "status": "pending user review",
+  "source": "/Users/arnegleason/.codex/generated_images/01a213d6-5dc3-7223-bfcc-c98aad91d8a8/exec-c9efe02c-a682-4cff-abe4-83ddd3e70338.png",
+  "path": "generated/storyboard/launch-bay-reveal-v004/image-275.png",
+  "prompt": "image-275.prompt.txt",
+  "generator": "built-in imagegen",
+  "references": [
+    "generated/storyboard/launch-bay-reveal-v003/image-269.png",
+    "generated/storyboard/pod-cradle-blockout-v005/image-273.png"
+  ],
+  "direction": "Use straight shaded273 instead of rejected camera matching274; retain exterior269, correct inward seating and landing.",
+  "review": "Floor separation improved, exterior retained; side seats still appear angled toward entrance rather than fully inward. Do not claim exact layout solved."
+}

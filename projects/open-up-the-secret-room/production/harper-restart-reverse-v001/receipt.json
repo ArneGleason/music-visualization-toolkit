@@ -1,0 +1,18 @@
+{
+  "label": "Image 291",
+  "source": "/Users/arnegleason/.codex/generated_images/01a213d6-5dc3-7223-bfcc-c98aad91d8a8/exec-7e494420-049c-4d3f-b13e-f8ee85b02098.png",
+  "path": "generated/storyboard/harper-restart-reverse-v001/image-291.png",
+  "references": [
+    "Image286",
+    "Image64"
+  ],
+  "prompt": "image-291.prompt.txt",
+  "method": "built-in image generation",
+  "status": "pending user review",
+  "animationPlan": {
+    "subject": "Harper, not Taffy",
+    "generationDirection": "Start hopeful with lights on, lights dim and Harper becomes concerned; subtle reversible acting, no dialogue.",
+    "editDirection": "Reverse generated clip for concerned/dark to hopeful/lit pod activation.",
+    "status": "Image291 pending user review; do not submit Kling until approved."
+  }
+}

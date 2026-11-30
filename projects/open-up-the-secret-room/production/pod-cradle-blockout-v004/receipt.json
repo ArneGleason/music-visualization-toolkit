@@ -1,0 +1,14 @@
+{
+  "image": 272,
+  "status": "pending review",
+  "source": "build.py",
+  "reproduce": "./.venv/bin/python3 projects/open-up-the-secret-room/production/pod-cradle-blockout-v004/build.py",
+  "cameraAndLights": "camera.json",
+  "verification": "Both exterior and interior ceiling shadow maps rendered; visually inspected two shadow sets with unchanged geometry/camera.",
+  "ceilingLight": [
+    0,
+    0,
+    2.65
+  ],
+  "ceilingHeight": 2.8
+}

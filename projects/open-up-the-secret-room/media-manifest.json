@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "repository": "ArneGleason/music-visualization-toolkit",
   "access": "public",
-  "tag": "secret-room-20261128-council-v001",
-  "archive": "secret-room-20261128-council-v001.zip",
-  "sha256": "d11b26340ce5ca95b449a087a913ae803e71ca922831cf1c009dd74c69c0564e",
-  "bytes": 1015302572,
-  "scope": "All Secret Room stills through Image222, character references and concept alternatives; source audio/cached timing; retained original Kling takes including alternatives and two reused opening clips. Excludes assembled MP4 previews, WIP and caches.",
+  "tag": "secret-room-20261130-ending-v001",
+  "archive": "secret-room-20261130-ending-v001.zip",
+  "sha256": "b02cec5119b2e435b40615a0860199a03cdeb3e1529f8079bdbb796145b73daf",
+  "bytes": 1183426538,
+  "scope": "All Secret Room stills through Image296, character references and concept alternatives; source audio/cached timing; retained original Kling takes including alternatives and two reused opening clips. Excludes assembled MP4 previews, WIP and caches.",
   "files": [
     {
       "path": "projects/open-up-the-secret-room/generated/animatic/Open-Up-the-Secret-Room-lyric-timing-v001.ass",
@@ -164,6 +164,11 @@
       "sha256": "87b16e46b961a43acf0e3aa523a2fdfed970a83beaf2a761e74f7f1d24bab9b2"
     },
     {
+      "path": "projects/open-up-the-secret-room/generated/environment-development/moon-high-altitude-v001/image-296.png",
+      "bytes": 2642484,
+      "sha256": "45e614ca9b7a4a9a1f7c377f857a3e9666d5b1224097ffd58699d9ed3b6c1b2b"
+    },
+    {
       "path": "projects/open-up-the-secret-room/generated/kling-tests/colony-push-v001/colony-push-original-1080p.mp4",
       "bytes": 20953212,
       "sha256": "c805f69ae42272e5c543dc39d23f5ab1fe1c433e80e657660165e465f27a3a9f"
@@ -309,6 +314,46 @@
       "sha256": "68b413ff4fc53751e20bd8a0879f53be5b82fa2f17d414c88bcb1c9e9ad52727"
     },
     {
+      "path": "projects/open-up-the-secret-room/generated/storyboard/cabin-shutdown-v002/image-281.png",
+      "bytes": 2606667,
+      "sha256": "f56767375deebf4baba49e1a5907a0de4c7485cd61a02f8fc1bba80f63bdccf8"
+    },
+    {
+      "path": "projects/open-up-the-secret-room/generated/storyboard/cabin-shutdown-v002/image-282.png",
+      "bytes": 2261253,
+      "sha256": "739689548a0f476cab1d497dfd9cd5a33e7169dec716eca4b0b76bd35bbb75cf"
+    },
+    {
+      "path": "projects/open-up-the-secret-room/generated/storyboard/choice-pair-refusal-v001/image-233.png",
+      "bytes": 2341767,
+      "sha256": "4a8662089e4cb6a97f53f03add0dbc38d3f9c4d8c62e74f23775229835872685"
+    },
+    {
+      "path": "projects/open-up-the-secret-room/generated/storyboard/choice-pair-refusal-v002/image-234.png",
+      "bytes": 2293949,
+      "sha256": "0084e9b9a2b1ec9bff802c6323f0ad50ec757dd0a6c954aca648678e64ac6e67"
+    },
+    {
+      "path": "projects/open-up-the-secret-room/generated/storyboard/choice-screen-risk-v001/image-231.png",
+      "bytes": 2129155,
+      "sha256": "4a5766d173284c7a933c34217f90074b6ed0bcfb704aa7260ce07eb9d94bbb8b"
+    },
+    {
+      "path": "projects/open-up-the-secret-room/generated/storyboard/choice-screen-risk-v002/image-232.png",
+      "bytes": 1981579,
+      "sha256": "777a5e6faa784481742964439abf646623298974ae2b2691c5f47261f10649de"
+    },
+    {
+      "path": "projects/open-up-the-secret-room/generated/storyboard/choice-terminal-appeal-v001/image-229.png",
+      "bytes": 2455044,
+      "sha256": "b2360eb8f73a263c346ded1a7ee4bb2ade441c053420205d8499232281f0fcc1"
+    },
+    {
+      "path": "projects/open-up-the-secret-room/generated/storyboard/choice-terminal-appeal-v002/image-230.png",
+      "bytes": 2394589,
+      "sha256": "29e0e3fdef2e411b1db2457c5db43681c31549ca6dcd586125c293a67f30895f"
+    },
+    {
       "path": "projects/open-up-the-secret-room/generated/storyboard/come-on-through-v001/image-121.png",
       "bytes": 2323082,
       "sha256": "ec5b03310fa6918c8f35763ad442cde5e323ff181275681babcdc621ce493175"
@@ -419,6 +464,16 @@
       "sha256": "5d271488959fd2d1da0ff481efa9d7d20a10498e71efdf4207cf233755c67be8"
     },
     {
+      "path": "projects/open-up-the-secret-room/generated/storyboard/council-deliberation-v004/image-225.png",
+      "bytes": 2198149,
+      "sha256": "91a324db222860ae5c07e781c571a984490dcfc5eea49e068af64707e5fd30c4"
+    },
+    {
+      "path": "projects/open-up-the-secret-room/generated/storyboard/council-explanation-reverse-v001/image-223.png",
+      "bytes": 2344658,
+      "sha256": "c779b7b7d8b2a050e1069d5c9ff908f937782d847ad2fbfea0093b38f1aba9aa"
+    },
+    {
       "path": "projects/open-up-the-secret-room/generated/storyboard/council-explanation-v001/image-84.png",
       "bytes": 2677799,
       "sha256": "4cb79afeab141960b1034af50eb40fddb53824dedb8c72aaa6a9c960f07ba946"
@@ -462,6 +517,26 @@
       "path": "projects/open-up-the-secret-room/generated/storyboard/council-explanation-v009/image-222.png",
       "bytes": 2367390,
       "sha256": "3a90e807ac85d1d80435fd94b672a843596e78783562ac25d808bce735349373"
+    },
+    {
+      "path": "projects/open-up-the-secret-room/generated/storyboard/council-launch-stop-v001/image-245.png",
+      "bytes": 2246540,
+      "sha256": "9786eb6263ddc60ac59ddb1acc12339003e9c025b6a0a90d8b7d941bd25bc9ff"
+    },
+    {
+      "path": "projects/open-up-the-secret-room/generated/storyboard/council-launch-stop-v002/image-246.png",
+      "bytes": 2253367,
+      "sha256": "92b7131061014cc4bb19070dbffe175e0a6926b09f6b84929e158cb6e7daa2d6"
+    },
+    {
+      "path": "projects/open-up-the-secret-room/generated/storyboard/council-launch-stop-v003/image-247.png",
+      "bytes": 2133164,
+      "sha256": "184d9eceab241abb7d3ee2c2104d545d87bc0fc1aaa20d88f490ee63db140f05"
+    },
+    {
+      "path": "projects/open-up-the-secret-room/generated/storyboard/council-taffy-wishes-v001/image-224.png",
+      "bytes": 2461458,
+      "sha256": "f990883752e578a4a587969b2cc33e03d76176f4d9586ef7502c90a08543b36f"
     },
     {
       "path": "projects/open-up-the-secret-room/generated/storyboard/crater-exterior-v001/image-28.png",
@@ -542,6 +617,11 @@
       "path": "projects/open-up-the-secret-room/generated/storyboard/entrance-continuity-v001/entrance-02.png",
       "bytes": 2847075,
       "sha256": "93a53b7fdf6a1d73b42296a0632bb302939ea7965e95d637731daf9d078b4aa9"
+    },
+    {
+      "path": "projects/open-up-the-secret-room/generated/storyboard/escape-follow-v001/image-238.png",
+      "bytes": 2348497,
+      "sha256": "90df668234fe270c85352c5a6562eedc79007a80bba9df398bf038b8becafebe"
     },
     {
       "path": "projects/open-up-the-secret-room/generated/storyboard/escort-block-v001/image-94.png",
@@ -669,6 +749,11 @@
       "sha256": "ccdcae770c154487382aad55b7bbad33a83ca6e0ae9c4a25c690a0973b4957d5"
     },
     {
+      "path": "projects/open-up-the-secret-room/generated/storyboard/harper-restart-reverse-v001/image-291.png",
+      "bytes": 2301227,
+      "sha256": "a81960ae9980716211a2840b362b84bc51e5422fef1106c17316786b0433a3a4"
+    },
+    {
       "path": "projects/open-up-the-secret-room/generated/storyboard/harper-smile-v001/image-110.png",
       "bytes": 2452048,
       "sha256": "960bb1844f79e2eac6e63f84b5d171dc56a94887b1e527b0e7a589179d721515"
@@ -682,6 +767,46 @@
       "path": "projects/open-up-the-secret-room/generated/storyboard/harper-smile-v003/image-112.png",
       "bytes": 1961206,
       "sha256": "61b65e08afbf2a6c8d570f852240b02a0003bab2e004ed82fb6ccc27bf71e78a"
+    },
+    {
+      "path": "projects/open-up-the-secret-room/generated/storyboard/hidden-gallery-v001/image-240.png",
+      "bytes": 2477870,
+      "sha256": "1291e04089d83688786d7173e844bd07a315acaeeb8ef965fa4f03af05d12e72"
+    },
+    {
+      "path": "projects/open-up-the-secret-room/generated/storyboard/historian-decision-v001/image-235.png",
+      "bytes": 2386012,
+      "sha256": "9ce4bba15c03e682f2a10d91872e7d641eb0f1afeef671036ba37c8dd3c0ee8a"
+    },
+    {
+      "path": "projects/open-up-the-secret-room/generated/storyboard/historian-decision-v002/image-287.png",
+      "bytes": 2276800,
+      "sha256": "2d6b5891d0289f0c96227ed6e36f5ea0051b7c4b64c8fb71d6f273bd071368dd"
+    },
+    {
+      "path": "projects/open-up-the-secret-room/generated/storyboard/historian-private-watch-v001/image-227.png",
+      "bytes": 2496979,
+      "sha256": "149468f55cd5813bc6684953e96c4d213610ea8fd8fd1246f257e66f7795ce67"
+    },
+    {
+      "path": "projects/open-up-the-secret-room/generated/storyboard/historian-private-watch-v002/image-228.png",
+      "bytes": 2338338,
+      "sha256": "595b15cfa1ff2a457fe705ae7522dc2c7d13f6e279da142778d2c2ac0729de36"
+    },
+    {
+      "path": "projects/open-up-the-secret-room/generated/storyboard/historian-route-control-v001/image-236.png",
+      "bytes": 2227910,
+      "sha256": "e4761fa427bc08ce81f519b920751c7268a2247aaf0ee4514c27f4b56a471a8c"
+    },
+    {
+      "path": "projects/open-up-the-secret-room/generated/storyboard/historian-sash-decision-v001/image-254.png",
+      "bytes": 2774166,
+      "sha256": "b39cee79d3227c3d955000eee9e689f6beaf64606fc6952b87a2a1ea2cbb5625"
+    },
+    {
+      "path": "projects/open-up-the-secret-room/generated/storyboard/historian-stop-order-v001/image-283.png",
+      "bytes": 2359446,
+      "sha256": "8afc96403b625df8e6d80535adc7f798f1dc5486424fe7438312efb80e103501"
     },
     {
       "path": "projects/open-up-the-secret-room/generated/storyboard/historian-summons-v001/image-198.png",
@@ -759,6 +884,11 @@
       "sha256": "4e1999414d5f2ff644a3521d1ab32f728f474b3d9472ccdaf958757db3075e0e"
     },
     {
+      "path": "projects/open-up-the-secret-room/generated/storyboard/holding-release-v001/image-237.png",
+      "bytes": 2421352,
+      "sha256": "c82836a88f34f9ed832ba18a433c29f77de350a5ee237d78149138e890c2ad0c"
+    },
+    {
       "path": "projects/open-up-the-secret-room/generated/storyboard/holding-return-v001/image-96.png",
       "bytes": 2326693,
       "sha256": "59f31118713e70e5834d2affb0edeb3737ce9dfe4b646c3d29a5283e870b0620"
@@ -772,6 +902,66 @@
       "path": "projects/open-up-the-secret-room/generated/storyboard/interior-light-loss-v001/image-34.png",
       "bytes": 2136601,
       "sha256": "517b156fa832a63c0de75804c96ab83faf8b504abb710ac4e592daa05cbe6ca6"
+    },
+    {
+      "path": "projects/open-up-the-secret-room/generated/storyboard/launch-bay-reveal-v001/image-243.png",
+      "bytes": 2765667,
+      "sha256": "8bbbf9afcd1b32fcb46a0f2f2c2a54dded8cf298e3dead167c52eb1d191cfa43"
+    },
+    {
+      "path": "projects/open-up-the-secret-room/generated/storyboard/launch-bay-reveal-v002/image-262.png",
+      "bytes": 2620710,
+      "sha256": "076df6be2af0e6e1a09f9a941277b7b9430f7ba6cfdcd477f64fdeb34c097512"
+    },
+    {
+      "path": "projects/open-up-the-secret-room/generated/storyboard/launch-bay-reveal-v003/image-269.png",
+      "bytes": 2455341,
+      "sha256": "142acb2bb5f11a40aede67f69957ff1d68e1e8f904b239ac939fe52a12012465"
+    },
+    {
+      "path": "projects/open-up-the-secret-room/generated/storyboard/launch-bay-reveal-v004/image-275.png",
+      "bytes": 2395795,
+      "sha256": "b4791421809b41e0e4995e5a4bd21269a5225cc49987fcbc8404ba4af0a36717"
+    },
+    {
+      "path": "projects/open-up-the-secret-room/generated/storyboard/launch-bay-reveal-v005/image-276.png",
+      "bytes": 2336952,
+      "sha256": "b12bf6fe027388aaf4ab59377b23f130fe95831344bb9986e028ffb5e9510cb2"
+    },
+    {
+      "path": "projects/open-up-the-secret-room/generated/storyboard/launch-bay-sealed-v001/image-257.png",
+      "bytes": 2702186,
+      "sha256": "e3fa6af2ef22fcd6c62690c168212ff567d018d0c808e035dd85108f4e8f9b84"
+    },
+    {
+      "path": "projects/open-up-the-secret-room/generated/storyboard/launch-explanation-v001/image-241.png",
+      "bytes": 2622795,
+      "sha256": "423721b39b309c0a668d75083fef5008f7e611f087292eb260419316c8650b71"
+    },
+    {
+      "path": "projects/open-up-the-secret-room/generated/storyboard/launch-explanation-v002/image-242.png",
+      "bytes": 2396948,
+      "sha256": "df5aecb5e342bec98fa01640f69c40568555ed271617bc51015c0d4bcce0f537"
+    },
+    {
+      "path": "projects/open-up-the-secret-room/generated/storyboard/launch-order-console-v001/image-249.png",
+      "bytes": 2374042,
+      "sha256": "3a53e1811b241bccc55dd9352dc24dc859ba445ff95d61e9637673b919da9744"
+    },
+    {
+      "path": "projects/open-up-the-secret-room/generated/storyboard/launch-order-console-v002/image-250.png",
+      "bytes": 2272943,
+      "sha256": "8f8b8e3d51f64a895bf55af78f34035249df0f59852d64762164133a01bc16b4"
+    },
+    {
+      "path": "projects/open-up-the-secret-room/generated/storyboard/launch-order-console-v003/image-251.png",
+      "bytes": 2571398,
+      "sha256": "602186eb91caf93c29f144d6721f4f681f8b7c4df03c5f56d6b4cdd32ab024d1"
+    },
+    {
+      "path": "projects/open-up-the-secret-room/generated/storyboard/launch-order-console-v004/image-252.png",
+      "bytes": 2630708,
+      "sha256": "4212700a0ec232c15c9a21a434b3d7bfe55f0c9031aee4ee8c7bac831694f36c"
     },
     {
       "path": "projects/open-up-the-secret-room/generated/storyboard/living-bridge-v001/image-43.png",
@@ -864,6 +1054,26 @@
       "sha256": "76d5cdf474d5cb8d2aeb56d091dc2009e41ee76172d87dd8dd8e313e8eee96c7"
     },
     {
+      "path": "projects/open-up-the-secret-room/generated/storyboard/pair-council-reaction-v002/image-226.png",
+      "bytes": 2435659,
+      "sha256": "bc673eb2f524d579329fcc47b2977f8eba897acd0b193e7756b0099dd4ac14bb"
+    },
+    {
+      "path": "projects/open-up-the-secret-room/generated/storyboard/passengers-wait-singles-v001/image-285.png",
+      "bytes": 2083333,
+      "sha256": "3fe8fb21f712e9c4452b5cbf73d029c047995fd6fa876c0fc7fc425e1f9483f5"
+    },
+    {
+      "path": "projects/open-up-the-secret-room/generated/storyboard/passengers-wait-singles-v001/image-286.png",
+      "bytes": 2173186,
+      "sha256": "3bd6280b8da69a691e1cfeb489379a3f533b430ec4f4102df67d1d8b0ee5147d"
+    },
+    {
+      "path": "projects/open-up-the-secret-room/generated/storyboard/passengers-wait-v001/image-284.png",
+      "bytes": 2120109,
+      "sha256": "96d556ccacfbce4c0fba906dec2870b4b9b953de9b3c03af8aaa8c4e27bfe8c1"
+    },
+    {
       "path": "projects/open-up-the-secret-room/generated/storyboard/performance-reveal-v001/image-113.png",
       "bytes": 2758610,
       "sha256": "5db8f8881fac046ae23c817f933cc81c945adadc3ca8b37f386379b96570979b"
@@ -909,6 +1119,156 @@
       "sha256": "5b91ed871d72b50cd6ac51cae6ccc27663d3d06b7cb185f94772f83e28b22fa8"
     },
     {
+      "path": "projects/open-up-the-secret-room/generated/storyboard/pod-appeal-exterior-v001/image-253.png",
+      "bytes": 2532314,
+      "sha256": "2b23c9e8c136292202833651f7c18927b559c23e1db74f371f03f5546322d54b"
+    },
+    {
+      "path": "projects/open-up-the-secret-room/generated/storyboard/pod-appeal-exterior-v002/image-256.png",
+      "bytes": 2523516,
+      "sha256": "21c36c3ef523a292ab61a9975899a98e580a5f7881129d148ae1ddcb6d9cb91c"
+    },
+    {
+      "path": "projects/open-up-the-secret-room/generated/storyboard/pod-boarding-v001/image-244.png",
+      "bytes": 2886087,
+      "sha256": "895c2085fa5b8243a7aa58d0eee6a25c37bc47177e1125259b2f4bdd2aa7edf1"
+    },
+    {
+      "path": "projects/open-up-the-secret-room/generated/storyboard/pod-boarding-v002/image-263.png",
+      "bytes": 2829998,
+      "sha256": "2a1b13961554bdc15de25dbf67f80239d251f5a192e3d9fa891ab12d80d2db11"
+    },
+    {
+      "path": "projects/open-up-the-secret-room/generated/storyboard/pod-boarding-v003/image-277.png",
+      "bytes": 2505824,
+      "sha256": "c85dac53fcd9bb726ed165907c98b572e17b86ad1582d35469108024dd8a9e5b"
+    },
+    {
+      "path": "projects/open-up-the-secret-room/generated/storyboard/pod-cabin-reset-v001/image-267.png",
+      "bytes": 2878353,
+      "sha256": "878bf393b2bebc2f27aeddd2d096f3fa90f4498e5da3f6e0c717532ebb3241fb"
+    },
+    {
+      "path": "projects/open-up-the-secret-room/generated/storyboard/pod-cradle-blockout-v001/image-268.png",
+      "bytes": 80575,
+      "sha256": "c2eec4c58358f5a2c07d17dae7a5989c652fdfe6aec4130c905a61e9ec353f84"
+    },
+    {
+      "path": "projects/open-up-the-secret-room/generated/storyboard/pod-cradle-blockout-v002/camera-reference.png",
+      "bytes": 82854,
+      "sha256": "0b4c939712aac299cfe42995baf05ff6b38378f30b81e966e368d00a0f8f280c"
+    },
+    {
+      "path": "projects/open-up-the-secret-room/generated/storyboard/pod-cradle-blockout-v002/image-270.png",
+      "bytes": 102577,
+      "sha256": "0bd402e3061812970992043c861f62b60aa4dfebea55b8582de49193470f8645"
+    },
+    {
+      "path": "projects/open-up-the-secret-room/generated/storyboard/pod-cradle-blockout-v003/camera-reference.png",
+      "bytes": 152507,
+      "sha256": "141568a9d6e5116194794d0ae52f9e1d5402b2911b7498ff7c3787ede0378705"
+    },
+    {
+      "path": "projects/open-up-the-secret-room/generated/storyboard/pod-cradle-blockout-v003/image-271.png",
+      "bytes": 174138,
+      "sha256": "4d327290da5885f8ef1fd0072c414022fec606f81a64bd7a790203168d8534cd"
+    },
+    {
+      "path": "projects/open-up-the-secret-room/generated/storyboard/pod-cradle-blockout-v004/camera-reference.png",
+      "bytes": 165996,
+      "sha256": "31b399717c132092e4685fc1d3885556e24c205fd286025555dbed63701155fa"
+    },
+    {
+      "path": "projects/open-up-the-secret-room/generated/storyboard/pod-cradle-blockout-v004/image-272.png",
+      "bytes": 187875,
+      "sha256": "e05773f00c8b0adbe115e55594559f7989db277f218f0311011f421cae675b21"
+    },
+    {
+      "path": "projects/open-up-the-secret-room/generated/storyboard/pod-cradle-blockout-v005/camera-reference.png",
+      "bytes": 168293,
+      "sha256": "e7e92a3784b8a3f2ddd607372698d08c1eb1f8203b695d689e2b04b0604584ed"
+    },
+    {
+      "path": "projects/open-up-the-secret-room/generated/storyboard/pod-cradle-blockout-v005/image-273.png",
+      "bytes": 188541,
+      "sha256": "8b6842faeeac888f26dea6ab1394ccc1b62392c3bf85cdfebefcff2cddf4e0ce"
+    },
+    {
+      "path": "projects/open-up-the-secret-room/generated/storyboard/pod-cradle-blockout-v006/camera-reference.png",
+      "bytes": 165111,
+      "sha256": "6a9ed7f7128e8a17e2a3a348ae7d56710d073b41ee898713e3a7097dc7f997cf"
+    },
+    {
+      "path": "projects/open-up-the-secret-room/generated/storyboard/pod-cradle-blockout-v006/image-274.png",
+      "bytes": 185537,
+      "sha256": "96a73c8e5e8038b0c018da892d0c6f3baf26ba0c006df618bca22f39ae8faab6"
+    },
+    {
+      "path": "projects/open-up-the-secret-room/generated/storyboard/pod-entry-depth-v001/image-261.png",
+      "bytes": 2689314,
+      "sha256": "022ada5d22da581bd1c6908b0f83cb5d5362f1a0471410b8cd7cef5f732b9752"
+    },
+    {
+      "path": "projects/open-up-the-secret-room/generated/storyboard/pod-initial-interior-v001/image-293.png",
+      "bytes": 2281259,
+      "sha256": "21744fbc63d23a3001b815424d897acbfe3152edeb6d8e7ecda0f395f967f9f5"
+    },
+    {
+      "path": "projects/open-up-the-secret-room/generated/storyboard/pod-interior-anchor-v001/image-278.png",
+      "bytes": 2825350,
+      "sha256": "aeea520de8d6ac97dcfcff010109db3ae84aa7ed3159e9cbaf8b50b13154a281"
+    },
+    {
+      "path": "projects/open-up-the-secret-room/generated/storyboard/pod-launch-interior-v004/image-264.png",
+      "bytes": 2686993,
+      "sha256": "952891b500cf90179adad1e1f1bc8ea744dbcb0c8675cb4cdbed64ccefeb1544"
+    },
+    {
+      "path": "projects/open-up-the-secret-room/generated/storyboard/pod-launch-interior-v005/image-265.png",
+      "bytes": 2465099,
+      "sha256": "817f05b189611b17f80bb8c25c1f44e3c5fcdb65447cc24f6de81254a80f3ac7"
+    },
+    {
+      "path": "projects/open-up-the-secret-room/generated/storyboard/pod-launch-interior-v006/image-266.png",
+      "bytes": 2703027,
+      "sha256": "3784faa43e7c0711746d91fc239c7dbc080fe468c8369e55158f8603f87e959f"
+    },
+    {
+      "path": "projects/open-up-the-secret-room/generated/storyboard/pod-launch-reaction-v001/image-258.png",
+      "bytes": 2594467,
+      "sha256": "720018d86ce6d09570dfa8e48d0c8a65de5acd0dc75a2a2bf6595897ed873698"
+    },
+    {
+      "path": "projects/open-up-the-secret-room/generated/storyboard/pod-launch-reaction-v002/image-259.png",
+      "bytes": 2683026,
+      "sha256": "2e6344a9d775e750b92b9e224c539aabe1c880a1132b7e7116ee18229a322e70"
+    },
+    {
+      "path": "projects/open-up-the-secret-room/generated/storyboard/pod-launch-reaction-v003/image-260.png",
+      "bytes": 2681694,
+      "sha256": "71301fbb8c232a5c7e53381d69986e2a6add3a635e484892ca75dd94c0f46654"
+    },
+    {
+      "path": "projects/open-up-the-secret-room/generated/storyboard/pod-scale-and-overhead-v001/image-289.png",
+      "bytes": 2334712,
+      "sha256": "9f5ba08cd2e8b35b40c4ae094a6d9488ac7489409f04490b9e293211c6a102db"
+    },
+    {
+      "path": "projects/open-up-the-secret-room/generated/storyboard/pod-scale-and-overhead-v001/image-290.png",
+      "bytes": 2121655,
+      "sha256": "be554df105a04baaf5e2d215fc548220721b0b94002fa7be7d55dc5da6ceedeb"
+    },
+    {
+      "path": "projects/open-up-the-secret-room/generated/storyboard/pod-stall-reaction-v001/image-248.png",
+      "bytes": 2479215,
+      "sha256": "27131ba2db392afa0306f58c3162a4d52f56593621ae38e10cd80eae97bba3bc"
+    },
+    {
+      "path": "projects/open-up-the-secret-room/generated/storyboard/pod-surface-launch-v001/image-292.png",
+      "bytes": 2495317,
+      "sha256": "30cadec93f1350374d1d7ba01cbe35037dd3913a9d3e37650cba8a4ea218e21d"
+    },
+    {
       "path": "projects/open-up-the-secret-room/generated/storyboard/quiet-escort-v001/image-53.png",
       "bytes": 2431013,
       "sha256": "94fa3f0cebd54370e28297eb0b088596f038a6785404cb1aa2ef979324a98b57"
@@ -917,6 +1277,21 @@
       "path": "projects/open-up-the-secret-room/generated/storyboard/quiet-laughter-v001/image-127.png",
       "bytes": 2492790,
       "sha256": "5c91af8b7a988c62c61739de3f5ecc0f6fe69d3ff24664540fef65ca2581ba34"
+    },
+    {
+      "path": "projects/open-up-the-secret-room/generated/storyboard/release-pair-glance-v001/image-239.png",
+      "bytes": 2817702,
+      "sha256": "9eb9d4a2160c1b719499c933f535856392d2fceace5cac73f5902447612fd984"
+    },
+    {
+      "path": "projects/open-up-the-secret-room/generated/storyboard/sash-override-insert-v001/image-255.png",
+      "bytes": 2506542,
+      "sha256": "b7ba96d628f84967ce60efefa0b8e48f340526f1e79848fd5efd1b56f2ffde4e"
+    },
+    {
+      "path": "projects/open-up-the-secret-room/generated/storyboard/sash-override-insert-v002/image-288.png",
+      "bytes": 2288895,
+      "sha256": "e27c6bb7bc1436d3cdb21babe88ca2597862282ea4718ad0df8966941c4bd72f"
     },
     {
       "path": "projects/open-up-the-secret-room/generated/storyboard/screened-approach-v001/image-107.png",
@@ -1174,6 +1549,16 @@
       "sha256": "27a86de622e5a2f04437ff5dd7ad40f7d01399b054ebe5ab3b15b0d558b27dcf"
     },
     {
+      "path": "projects/open-up-the-secret-room/generated/storyboard/toward-departure-v001/image-279.png",
+      "bytes": 2828823,
+      "sha256": "7351de3d02caac49a24424bcc2c01efc6095dc933adfb6ef7a1f8f8984481743"
+    },
+    {
+      "path": "projects/open-up-the-secret-room/generated/storyboard/toward-departure-v002/image-280.png",
+      "bytes": 2487887,
+      "sha256": "19c76c14de2485de63f7f1e15d9d8edcd57a161a8a1b998bec322ac6f59fc592"
+    },
+    {
       "path": "projects/open-up-the-secret-room/generated/storyboard/wall-clue-v001/image-36.png",
       "bytes": 2936018,
       "sha256": "f316569adc7ebf7a448644985188eed77bcd9fe73102431c07992745980c0976"
@@ -1222,6 +1607,16 @@
       "path": "projects/open-up-the-secret-room/generated/transcription/master.ctc.npz",
       "bytes": 1351518,
       "sha256": "3b2e70e2a663ccae42284af592757f0d052f69c055287dc4ada84e1cf2f609b3"
+    },
+    {
+      "path": "projects/open-up-the-secret-room/generated/vehicle-development/pod-exterior-reference-v001/image-294.png",
+      "bytes": 2066532,
+      "sha256": "d9e069e3071ad236002c7ef744fc661574433616c8f5b0721dd1fb18b939781f"
+    },
+    {
+      "path": "projects/open-up-the-secret-room/generated/vehicle-development/pod-exterior-reference-v002/image-295.png",
+      "bytes": 1960882,
+      "sha256": "c9686db4e5b0d69c84d67f3e978cd9009f87838d0cafdf2e47347928a6822e12"
     },
     {
       "path": "projects/open-up-the-secret-room/generated/world-concepts-v001/image-18.png",
@@ -1369,6 +1764,11 @@
       "sha256": "81faf420c7b1bb1eb38789d3ff417cd5add65f5cd6a6c5a925a89d1579d9c0a6"
     },
     {
+      "path": "projects/together-anyways/generated/storyboard/opening-continuity-v006/ta-000.png",
+      "bytes": 3110161,
+      "sha256": "41279844c293218c073252fe31658b585b8132d33439c652248515cd0cdd28b5"
+    },
+    {
       "path": "projects/together-anyways/generated/storyboard/rest-of-song-starters-v036/S09-SH01.png",
       "bytes": 2468729,
       "sha256": "7323a54bd371bddd26fcd408b8f2f69d5af92ed1bc2e86d3b7e8228e39ded6e1"
@@ -1489,5 +1889,5 @@
       "sha256": "5643b8e0f2964a8389e0032718cbb0dc4134fee405052d9e356c08133f1f958b"
     }
   ],
-  "url": "https://github.com/ArneGleason/music-visualization-toolkit/releases/download/secret-room-20261128-council-v001/secret-room-20261128-council-v001.zip"
+  "url": "https://github.com/ArneGleason/music-visualization-toolkit/releases/download/secret-room-20261130-ending-v001/secret-room-20261130-ending-v001.zip"
 }

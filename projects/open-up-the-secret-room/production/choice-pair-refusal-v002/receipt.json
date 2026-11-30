@@ -1,0 +1,21 @@
+{
+  "label": "Image 234",
+  "tool": "built-in image_gen",
+  "source": "/Users/arnegleason/.codex/generated_images/01a213d6-5dc3-7223-bfcc-c98aad91d8a8/exec-8c8dedfc-b8ed-43aa-b6b5-5b9169d034d3.png",
+  "output": "generated/storyboard/choice-pair-refusal-v002/image-234.png",
+  "prompt": "production/choice-pair-refusal-v002/image-234.prompt.txt",
+  "references": [
+    "generated/storyboard/choice-pair-refusal-v001/image-233.png",
+    "generated/character-development/pair-height-reference-v001/image-75.png",
+    "generated/character-development/taffy-angle-reference-v002/image-66.png",
+    "generated/character-development/harper-angle-reference-v001/image-64.png"
+  ],
+  "status": "user approved",
+  "supersedesCandidate": 233,
+  "startFrame": 4010,
+  "endFrameExclusive": 4151,
+  "durationFrames": 141,
+  "fps": 24,
+  "review": "Taffy head/shoulders slightly lower, stocky build maintained; pleading inner brows and vulnerable open mouth, open palm no longer accusatory. Harper softer raised inner brow, parted lips and concerned/doubtful gaze, withdrawn hand retained. Clear two arms each; same room, camera and lighting. No decision reversal. Pending user emotional/identity review.",
+  "animationDirection": "Taffy becomes exasperated and tearful, pleading with residual frustration. Harper struggles to hold conviction, hurt and doubtful, but does not reverse her decision."
+}

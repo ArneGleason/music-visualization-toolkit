@@ -75,7 +75,10 @@ def main():
             previous=None; pixels=None
             for frame in range(s['startFrame'],s['endFrameExclusive']):
                 lyric=next((t for a,b,t in lyrics if a<=frame<b),'')
-                key=(frame//fps,lyric,frame if frame in dissolves else None)
+                phase=next((a for a in s.get('actionTimes', [])
+                            if a['startFrame'] <= frame < a['endFrameExclusive']), None)
+                key=(frame//fps,lyric,frame if frame in dissolves else None,
+                     phase['startFrame'] if phase else None)
                 if decoder:
                     raw=decoder.stdout.read(1280*720*3)
                     if len(raw)!=1280*720*3: raise RuntimeError('Short source video: '+str(source))
@@ -90,6 +93,10 @@ def main():
                     draw.text((18,10),f'{i+1:02}/{len(shots)}  |  {label}  |  {s["title"]}',font=font[18],fill='#f0e7d6')
                     draw.text((1260,10),f'{clock(frame,fps)} / {clock(total,fps)}',font=font[18],fill='#e7b974',anchor='ra')
                     direction=s['reviewDirection'] if not s.get('storyCard') else 'PROVISIONAL STORY SPACE — mechanism and shot design still open'
+                    if phase:
+                        a=(phase['startFrame']-s['startFrame'])/fps
+                        b=(phase['endFrameExclusive']-s['startFrame'])/fps
+                        direction=f'Action time {a:.2f}–{b:.2f}s: {phase["text"]}'
                     lines=textwrap.wrap(direction,106)
                     for j,line in enumerate(lines[:2]): draw.text((20,610+j*25),line,font=font[22],fill='#eeeeea')
                     draw.text((640,680),lyric,font=font[22],fill='#c6c3b8',anchor='ma')

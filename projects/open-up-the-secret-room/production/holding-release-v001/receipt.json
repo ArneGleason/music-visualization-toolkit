@@ -1,0 +1,21 @@
+{
+  "label": "Image 237",
+  "tool": "built-in image_gen",
+  "source": "/Users/arnegleason/.codex/generated_images/01a213d6-5dc3-7223-bfcc-c98aad91d8a8/exec-8c53efca-ca90-42d4-ac9f-eb6d25a7442f.png",
+  "output": "generated/storyboard/holding-release-v001/image-237.png",
+  "prompt": "production/holding-release-v001/image-237.prompt.txt",
+  "references": [
+    "generated/storyboard/terminal-later-v001/image-192.png",
+    "generated/storyboard/historian-summons-v003/image-200.png",
+    "generated/character-development/pair-height-reference-v001/image-75.png",
+    "generated/character-development/storyteller-reference-v002/image-187.png"
+  ],
+  "status": "user approved",
+  "startFrame": 4279,
+  "endFrameExclusive": 4386,
+  "durationFrames": 107,
+  "fps": 24,
+  "lyric": "You make the great escape; following space",
+  "review": "Room geography preserved: bench left, terminal pier middle, doorway right. Pair full figures with Taffy shorter and stocky; historian farther back with emblem sash, two rooted antennae, four separate arms and two legs. Clear floor space and readable invitation. Iris already mostly open, so opening action is a final retraction rather than a full closed-to-open reveal. No Kling; not yet substituted into v017.",
+  "userCorrection": "Door normally remains open and only closes to prevent unauthorized departure. No iris-opening action. Historian has come to fetch them."
+}

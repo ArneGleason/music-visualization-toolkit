@@ -1,0 +1,21 @@
+{
+  "sourceImage": 269,
+  "method": "Approximate pinhole camera fit to doorway silhouette; no mesh warping",
+  "targetApertureLeftRight": [
+    950,
+    1540
+  ],
+  "targetApertureTop": 170,
+  "predictedBounds": [
+    950.0,
+    170.0,
+    1540.0,
+    763.8336326058733
+  ],
+  "note": "Illustrated opening has a flattened threshold and cannot determine a unique real camera. Lower circular arc is inferred.",
+  "focalPixels": 2076.802101841829,
+  "principalPoint": [
+    1253.9880317514344,
+    474.54993151891546
+  ]
+}

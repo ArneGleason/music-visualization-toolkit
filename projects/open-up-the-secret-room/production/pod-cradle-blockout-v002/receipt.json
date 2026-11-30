@@ -1,0 +1,12 @@
+{
+  "label": 270,
+  "type": "deterministic3D perspective render",
+  "status": "pending reference review",
+  "model": "pod-cradles.obj",
+  "geometry": "geometry.json",
+  "camera": "camera.json",
+  "source": "build.py",
+  "reproduce": "./.venv/bin/python3 projects/open-up-the-secret-room/production/pod-cradle-blockout-v002/build.py",
+  "verification": "Rendered and visually inspected circular aperture, solid shell occlusion, three inward cradles and floor clearance.",
+  "limits": "Simple hard-surface placeholders; not finished ant design or exact registered overlay on262."
+}

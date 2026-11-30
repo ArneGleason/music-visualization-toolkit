@@ -1,0 +1,17 @@
+{
+  "label": "Image 242",
+  "tool": "built-in image_gen",
+  "source": "/Users/arnegleason/.codex/generated_images/01a213d6-5dc3-7223-bfcc-c98aad91d8a8/exec-670b3bee-626c-4910-be31-72ff3115c73a.png",
+  "output": "generated/storyboard/launch-explanation-v002/image-242.png",
+  "prompt": "production/launch-explanation-v002/image-242.prompt.txt",
+  "references": [
+    "generated/storyboard/launch-explanation-v001/image-241.png"
+  ],
+  "status": "user approved",
+  "startFrame": 4558,
+  "endFrameExclusive": 4683,
+  "durationFrames": 125,
+  "fps": 24,
+  "userDirection": "Simplify initial diagram to underground pod and vertical launch tube, ground near top. Remove ant-head origin moon, space, destination and bent trajectory. Animate launch into space and toward blue moon later.",
+  "review": "Screen simplified as requested; staging and four-arm silhouette preserved. Pod schematic remains wider than shaft lines, so literal shaft clearance is not established; review as schematic before animation. No Kling."
+}

@@ -1,0 +1,247 @@
+{
+  "status": "user approved story arc and shot layout; new starters and rendered pacing review still pending",
+  "fps": 24,
+  "startFrame": 4683,
+  "endFrameExclusive": 5588,
+  "durationSeconds": 37.708333333333336,
+  "shots": [
+    {
+      "id": "E01",
+      "startFrame": 4683,
+      "endFrameExclusive": 4774,
+      "seconds": 3.7916666666666665,
+      "title": "The real launch chamber",
+      "lyric": "Open up the secret room",
+      "camera": "Wide from high inside the launch bay, looking diagonally toward the arriving trio.",
+      "action": "Access aperture reveals the transport boarding hatch within its launch tube. Historian guides pair toward it; actual craft remains mostly enclosed.",
+      "cutRationale": "New scene and large spatial reveal after the close diagram.",
+      "candidateImage": 262,
+      "starterStatus": "user approved"
+    },
+    {
+      "id": "E02",
+      "startFrame": 4774,
+      "endFrameExclusive": 4840,
+      "seconds": 2.75,
+      "title": "Take your places",
+      "lyric": "Till you make your ways aways",
+      "camera": "Interior medium-wide from the empty third seat, facing the two boarding stations and hatch.",
+      "action": "Harper and Taffy settle awkwardly into ant-adapted seats. Historian remains outside. Blue destination motif briefly visible on cabin display.",
+      "cutRationale": "Cut inside the pod; reverse direction and intimate enclosure.",
+      "candidateImage": 244,
+      "starterStatus": "user approved"
+    },
+    {
+      "id": "E03",
+      "startFrame": 4840,
+      "endFrameExclusive": 4903,
+      "seconds": 2.625,
+      "title": "The Council stops the launch",
+      "lyric": "You make a great escape",
+      "camera": "Tight Council two-shot: Stability foreground, Expression behind at a different depth; controls low in frame.",
+      "action": "A launch alert draws attention. Stability gives a clear stop gesture and presses the control; Expression witnesses. The order is unmistakably from the Council.",
+      "cutRationale": "Different room, different figures, close framing; impending escape is interrupted.",
+      "candidateImage": 247,
+      "starterStatus": "user approved",
+      "displayContinuity": "Same large central disk raised; front rim cropped below frame, surface extends out of sides. Tube schematic axis aims at Expression chair/torso center; four hands visible each."
+    },
+    {
+      "id": "E04",
+      "startFrame": 4903,
+      "endFrameExclusive": 4985,
+      "seconds": 3.4166666666666665,
+      "title": "Still here",
+      "lyric": "We\u2019re still here, here on the moon",
+      "camera": "Low tight cabin two-shot from beside the hatch, faces and upper bodies; different axis from boarding.",
+      "action": "The pod shuts down: control screens go dark, then glowing cabin veins fade. Taffy slumps as last light dies; Harper looks outside for explanation. Hold in dim bay light through OPEN hatch; no door closure.",
+      "cutRationale": "Return to cabin at a closer scale and side angle, not a repeat of boarding.",
+      "candidateImage": 248,
+      "starterStatus": "user approved",
+      "actingDirection": "The pod shuts down: control screens go dark, then glowing cabin veins fade. Taffy slumps as last light dies; Harper looks outside for explanation. Hold in dim bay light through OPEN hatch; no door closure."
+    },
+    {
+      "id": "E05",
+      "startFrame": 4985,
+      "endFrameExclusive": 5060,
+      "seconds": 3.125,
+      "title": "The order reaches him",
+      "lyric": "Musical space after here on the moon",
+      "camera": "Close over left shoulder: historian on right, console left, left hand on controls and rear sash emblem visible.",
+      "action": "Council stop order appears on launch console. Historian pauses; he understands this is an explicit command.",
+      "cutRationale": "Object-detail shot establishes receipt of the order without another group composition.",
+      "continuity": "Console attached immediately left of pod entrance as established243. Close massive tube shell blocks background in front of historian; only near entrance rim visible, no view inside. Historian right, left hand at controls, left-shoulder sash/back emblem still worn. Hatch remains open but interior occluded from this grazing angle.",
+      "candidateImage": 252,
+      "starterStatus": "user approved"
+    },
+    {
+      "id": "E06",
+      "startFrame": 5060,
+      "endFrameExclusive": 5137,
+      "seconds": 3.2083333333333335,
+      "title": "Framed by the hatch",
+      "lyric": "Been stuck behind the picture",
+      "camera": "Medium-close looking into large open pod hatch. Opening extends outside crop; only sliver of near-left edge visible. Both properly supported by own cushions/backrests, shallow semicircle of inward-facing chairs, third rear seat empty.",
+      "action": "From outside the open hatch, Harper watches the historian with worried understanding; Taffy slumps and makes a small palm-up appeal. Cabin screens and organic lights are dark; bay light reaches their faces. No hatch closure.",
+      "cutRationale": "Reverse to outside glass; human response rather than another control insert.",
+      "candidateImage": 256,
+      "starterStatus": "user approved",
+      "continuity": "Correct hatch/body/chair perspective; no tight circular border enclosing pair. Dark cabin; bay light through open hatch."
+    },
+    {
+      "id": "E07",
+      "startFrame": 5137,
+      "endFrameExclusive": 5255,
+      "seconds": 4.916666666666667,
+      "title": "He gives up his office",
+      "lyric": "Time still staring at the room; following space",
+      "camera": "Oblique medium-wide relationship shot from bay. Historian left foreground in front three-quarter view, head through upper thighs; all four arms and sash readable. Console beside him attached left of hatch; Harper and Taffy seated deeper right in open dark pod, watching him.",
+      "action": "He looks at the pair, then at the watching Council. Deliberately removes the ivory emblem sash. No cutting within this action. His authority still functions; this is a conscious surrender of office and acceptance of consequences.",
+      "cutRationale": "Wider relational view after pair close-up shows storyteller and seated pair together; hold sash removal through nearly five seconds.",
+      "candidateImage": 254,
+      "starterStatus": "user approved",
+      "starterMoment": "Upper hands take sash at left shoulder/right waist, still worn. He looks toward pair before deliberate removal during animation."
+    },
+    {
+      "id": "E08",
+      "startFrame": 5255,
+      "endFrameExclusive": 5317,
+      "seconds": 2.5833333333333335,
+      "title": "Sign off",
+      "lyric": "I gotta sign off; following space",
+      "camera": "Steep overhead close insert of console, hands and ivory sash.",
+      "action": "He lays the sash down with emblem visible, then the same hand presses the local override. A previously blocked launch indicator activates. Sash is not inserted or scanned; it is not a technical key.",
+      "cutRationale": "Distinct downward angle and detail scale. One continuous lay-down-to-override gesture.",
+      "candidateImage": 255,
+      "starterStatus": "user approved",
+      "starterMoment": "Sash just laid on unlit left console lip, emblem visible. Left hand releases cloth before moving to local override. Blocked-launch state remains; no scanning of sash."
+    },
+    {
+      "id": "E09",
+      "startFrame": 5317,
+      "endFrameExclusive": 5409,
+      "seconds": 3.8333333333333335,
+      "title": "The shaft opens",
+      "lyric": "Open up the secret room",
+      "camera": "Wider oblique bay view, historian outside left of console and tube hatch right.",
+      "action": "Override restores cabin lighting; seated pair look surprised, hatch closes, sashless historian remains beside sash on console. Launch acceleration moves to following interior shot per accepted tail revision.",
+      "cutRationale": "Large spatial change after hand detail; vertical movement replaces intimate acting.",
+      "closureEndReferenceImage": 257,
+      "referenceStatus": "user approved",
+      "continuity": "257 is closed-hatch endpoint reference, not opening action starter. Four arms/two legs, no worn sash, removed sash on console unlit left edge."
+    },
+    {
+      "id": "E10",
+      "startFrame": 5457,
+      "endFrameExclusive": 5588,
+      "seconds": 5.458333333333333,
+      "title": "A kept promise",
+      "lyric": "Musical ending",
+      "camera": "Extreme exterior wide in orbit: moon below, purple parent planet and blue destination beyond.",
+      "action": "Pod clears the concealed outlet and recedes toward the blue moon. Surface settles back to ordinary rock; civilization stays hidden. Let the final course and emotional release settle.",
+      "cutRationale": "Different environment and enormous scale; hold one continuous departure rather than several similar flight cuts."
+    }
+  ],
+  "invariants": [
+    "Council causes the stall.",
+    "Sash removal is symbolic resignation/disobedience, not a technical credential or magical key.",
+    "No new inherited privilege, token or prior setup required.",
+    "Council witnesses the choice; do not invent punishment.",
+    "Outer concealment remains active.",
+    "No near-identical camera distance/orientation on successive cuts.",
+    "Sash must be visibly absent on historian afterE08; emblem remains visible on laid-down sash.",
+    "All new shots remain provisional until lyric-timing animatic review."
+  ],
+  "userFeedback": "Complete arc within song length, enough back and forth to sustain interest, satisfying ending.",
+  "launchBayLayoutReference": "generated/storyboard/launch-bay-reveal-v002/image-262.png",
+  "pacingReviewNote": "User requests another whole-sequence pacing pass after assembly; preserve flexibility to adjust durations/cuts for natural acting. Current grid timings retained for now.",
+  "launchFinishProposal20261129": {
+    "status": "user accepted; applied with shotplan --merge via launch-finish-timing-v001",
+    "date": "2026-11-29",
+    "userDirection": "Keep254 and256 without further chair refinement;255 accepted. Override restores lights, pair surprised, hatch closes; wider closed-door launch-ready reference may help. Then inside acceleration and distant departure over moon arc. Possible Council reaction insert.",
+    "totalRemainingFrames": 333,
+    "totalRemainingSeconds": 13.875,
+    "beats": [
+      {
+        "startFrame": 5255,
+        "endFrameExclusive": 5317,
+        "action": "255: release sash, move same hand to override; launch status changes",
+        "frames": 62
+      },
+      {
+        "startFrame": 5317,
+        "endFrameExclusive": 5409,
+        "action": "Wider bay: lights return inside, pair look up surprised, hatch closes, sashless historian remains beside console",
+        "frames": 92
+      },
+      {
+        "startFrame": 5409,
+        "endFrameExclusive": 5457,
+        "action": "Tight cabin: acceleration presses pair into seats, light streaks and controlled vibration",
+        "frames": 48
+      },
+      {
+        "startFrame": 5457,
+        "endFrameExclusive": 5588,
+        "action": "Extreme exterior wide: small pod rises over moon curvature, heads toward blue destination",
+        "frames": 131
+      }
+    ],
+    "newCutBasis": {
+      "position": "130.2.0",
+      "beatmapSeconds": 227.362062,
+      "frame": 5457
+    },
+    "recommendation": "Keep Council already present on255 monitor; omit separate reaction cut to preserve final flight breathing room. Generate one closed-hatch bay reference first for review, no reversed closure animation. No Kling before exact frame approval."
+  },
+  "launchInteriorReference": {
+    "candidateImage": 260,
+    "shotId": "L16-E10A",
+    "startFrame": 5409,
+    "endFrameExclusive": 5457,
+    "starterStatus": "awaiting spatial reference261 review and final interior reframing",
+    "layout": "Harper rear12 facing6, Taffy right3 facing9, empty left9 facing3; entry6 no fourth seat.",
+    "clearance": "Taller dome and central standing/passage space; retain three inward-facing seats and vacant entry side."
+  },
+  "podEntryDepthReference": {
+    "candidateImage": 261,
+    "status": "user approved as spatial reference",
+    "role": "spatial reference; not launch starter",
+    "requirement": "Chairs behind threshold with clear entry landing, wall thickness and door closing plane. Move people rather than architecture to reveal them."
+  },
+  "sealedCabinRevision20261129": {
+    "date": "2026-11-29",
+    "status": "user directed; stills pending",
+    "principle": "Separate sealed passenger experience from exterior historian decision. No direct eye contact, appeals, shared doorway compositions, or passenger feed substituting for these exchanges.",
+    "hatch": "Closed by the first seated interior, before Council cancellation. Remains closed through blackout, override, restart and launch. Closure can happen across the boarding cut; no extra shot required.",
+    "timing": "All existing frame boundaries and prompt locks preserved. No new shots.",
+    "changedShots": [
+      "L16-E02",
+      "L16-E04",
+      "L16-E06",
+      "L16-E07",
+      "L16-E09",
+      "L16-E10A"
+    ],
+    "preserve": [
+      "Council stop order",
+      "Historian receives explicit order",
+      "Sash removal as symbolic sacrifice, not a technical key",
+      "Manual override",
+      "Concealed escape toward blue destination moon"
+    ],
+    "lighting": "Residual interior safety glow permits faces in blackout; no bay light through open hatch.",
+    "next": "Review cradle layout268 then create sealed interiors one at a time; historian exterior shots independent. No video generation authorized by this planning change."
+  },
+  "image244InteriorReset20261129": {
+    "date": "2026-11-29",
+    "interiorAnchor": "Image 244",
+    "pendingClosedDoorImage": "Image 278",
+    "status": "pending user review",
+    "direction": "Use Image244 camera and seating throughout the interior sequence; hatch closed before Council interruption. Omit boarding and exterior tube views; a hallway segue may precede the interior. Historian works at a separate console away from the tube with no direct view of passengers. Exterior is a spherical pod with compact advanced propulsion. Retain existing frame timings.",
+    "supersedes": "Images277 and prior multi-angle pod geometry requirements; Image276 retained as an approved asset but omitted from the current staging."
+  },
+  "openHatch244Approval20261129": {
+    "date": "2026-11-29",
+    "direction": "Image244 explicitly approved as-is for initial powered interior, hatch open. Do not use278 for initial interior. First closed-door view occurs at L16-E06 Passengers wait, in the darkened cabin. Shutdown reaction can frame away from hatch. Other staging and timings unchanged."
+  }
+}

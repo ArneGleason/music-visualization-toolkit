@@ -1,0 +1,30 @@
+{
+  "status": "verified and ready for user playback",
+  "date": "2026-11-29",
+  "full": {
+    "frames": 3840,
+    "fps": 24,
+    "seconds": 160,
+    "shots": 45
+  },
+  "section": {
+    "startFrame": 3019,
+    "endFrameExclusive": 3840,
+    "frames": 821,
+    "seconds": 34.208333333333336
+  },
+  "checks": [
+    "First39 canonical shots unchanged; retained original motion trims, society dissolves and historian wipe.",
+    "No frame gaps/overlaps and prompt locks identical.",
+    "Full and section exports have24fps video with exact frame counts and audio streams.",
+    "Visually inspected captions at3235 and3495: acting text switches at the intended frame while still image remains continuous.",
+    "Review server API returns45 shots and3840frames; opened at preview frame3020 for song frame3019."
+  ],
+  "limitations": [
+    "Image200 is the planned end pose held through the ungenerated reverse take; captions specify the absent motion.",
+    "Image223 is held through both speakers;224 is reference only.",
+    "Images89/91/96 retain earlier design and are explicitly marked placeholders."
+  ],
+  "noNewGeneration": true,
+  "userReview": "User says timing preview is good;223 accepted.89 requires current outfits;91 background must match room;96 return coverage should be replaced with more literal out-of-sight action, possibly storyteller."
+}

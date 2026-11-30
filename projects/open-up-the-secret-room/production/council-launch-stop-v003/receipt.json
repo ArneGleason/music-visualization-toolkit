@@ -1,0 +1,18 @@
+{
+  "label": "Image 247",
+  "tool": "built-in image_gen",
+  "source": "/Users/arnegleason/.codex/generated_images/01a213d6-5dc3-7223-bfcc-c98aad91d8a8/exec-28e4b068-8e55-46d2-a387-409322e46892.png",
+  "output": "generated/storyboard/council-launch-stop-v003/image-247.png",
+  "prompt": "production/council-launch-stop-v003/image-247.prompt.txt",
+  "references": [
+    "generated/storyboard/council-launch-stop-v002/image-246.png"
+  ],
+  "status": "user approved",
+  "shotId": "L16-E03",
+  "startFrame": 4840,
+  "endFrameExclusive": 4903,
+  "durationFrames": 63,
+  "fps": 24,
+  "userDirection": "Widen table further, align launch-tube axis toward Expression as display center, crop front/bottom curve below frame.",
+  "review": "Much larger surface extends beyond bottom and side edges; front rim/base no longer visible. Tube axis and capsule shifted right toward Expression lap/chair center. Four hands per figure remain visible, stop gesture and separate side control retained. No Kling or preview rebuild."
+}

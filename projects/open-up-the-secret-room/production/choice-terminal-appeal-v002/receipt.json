@@ -1,0 +1,20 @@
+{
+  "label": "Image 230",
+  "tool": "built-in image_gen",
+  "source": "/Users/arnegleason/.codex/generated_images/01a213d6-5dc3-7223-bfcc-c98aad91d8a8/exec-6e1bd152-a66c-4e45-8285-65d79b871c0f.png",
+  "output": "generated/storyboard/choice-terminal-appeal-v002/image-230.png",
+  "prompt": "production/choice-terminal-appeal-v002/image-230.prompt.txt",
+  "references": [
+    "generated/storyboard/choice-terminal-appeal-v001/image-229.png",
+    "generated/character-development/pair-height-reference-v001/image-75.png",
+    "generated/character-development/taffy-angle-reference-v002/image-66.png",
+    "generated/storyboard/terminal-insert-v001/image-196.png"
+  ],
+  "status": "user approved",
+  "supersedesCandidate": 229,
+  "startFrame": 3840,
+  "endFrameExclusive": 3908,
+  "durationFrames": 68,
+  "fps": 24,
+  "review": "Taffy visibly fuller through abdomen, chest and arms without added height; gestures retained. Terminal now shows familiar cave/gateway, cyan concealment mesh, amber linked node and simple three-node status strip. Harper pose/face and room retained. No threat alert, confirmation or cancellation yet. Entrance overview is now present at starter; later motion should open override details rather than first reveal the overview. Pending user review."
+}

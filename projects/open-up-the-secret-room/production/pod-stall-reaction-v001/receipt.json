@@ -1,0 +1,24 @@
+{
+  "label": "Image 248",
+  "tool": "built-in image_gen",
+  "source": "/Users/arnegleason/.codex/generated_images/01a213d6-5dc3-7223-bfcc-c98aad91d8a8/exec-adb9e172-a8c2-4802-a22a-c08821c11c8a.png",
+  "output": "generated/storyboard/pod-stall-reaction-v001/image-248.png",
+  "prompt": "production/pod-stall-reaction-v001/image-248.prompt.txt",
+  "references": [
+    "generated/storyboard/pod-boarding-v001/image-244.png",
+    "generated/character-development/harper-angle-reference-v001/image-64.png",
+    "generated/character-development/taffy-angle-reference-v002/image-66.png",
+    "generated/character-development/pair-height-reference-v001/image-75.png"
+  ],
+  "status": "user approved",
+  "shotId": "L16-E04",
+  "startFrame": 4903,
+  "endFrameExclusive": 4985,
+  "durationFrames": 82,
+  "fps": 24,
+  "lyric": "We’re still here, here on the moon",
+  "review": "Tight low reverse from hatch, Harper left foreground/Taffy right behind consistent with reversed view, both eyes toward outside camera-left. Two hands/arms each visible; spare third seat behind. Amber status indicators and dimmed teal. Hatch lip at extreme left suggests location, actual halt must be conveyed through motion/light change. No extra people, no Kling or preview render.",
+  "actingDirection": "The pod shuts down: control screens go dark, then glowing cabin veins fade. Taffy slumps as last light dies; Harper looks outside for explanation. Hold in dim bay light through OPEN hatch; no door closure.",
+  "pacingReview": "User wants full pass for natural flow; current timing retained provisionally, no need to rush or lock against later adjustments.",
+  "userShutdownDirection": "Lights inside pod all turn off, making shutdown explicit; keep outside light through open hatch to read faces."
+}

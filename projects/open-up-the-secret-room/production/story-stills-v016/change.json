@@ -1,0 +1,26 @@
+{
+  "date": "2026-11-29",
+  "fps": 24,
+  "totalFrames": 3840,
+  "shots": 45,
+  "timingUnchanged": true,
+  "replacements": [
+    {
+      "oldShot": "L12-I89",
+      "newShot": "L12-I225",
+      "image": 225
+    },
+    {
+      "oldShot": "L12-I91",
+      "newShot": "L12-I226",
+      "image": 226
+    },
+    {
+      "oldShot": "L13-I96",
+      "newShot": "L13-I228",
+      "image": 228
+    }
+  ],
+  "sectionStartFrame": 3019,
+  "sectionEndFrameExclusive": 3840
+}

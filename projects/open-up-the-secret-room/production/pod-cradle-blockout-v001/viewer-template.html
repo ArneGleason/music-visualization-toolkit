@@ -1,0 +1,77 @@
+<div id="pod-layout-268">
+  <div class="viz-controls">
+    <label class="form-label">View
+      <select class="form-select" id="pod268-view">
+        <option value="overview">Three-cradle overview</option>
+        <option value="plan">Overhead layout</option>
+        <option value="interior">Interior camera</option>
+      </select>
+    </label>
+    <label class="form-label">Rotate <span id="pod268-angle">0°</span>
+      <input id="pod268-rotate" class="form-range" type="range" min="-180" max="180" value="0" step="5">
+    </label>
+  </div>
+  <canvas id="pod268-canvas" role="img" aria-label="Three-dimensional spherical cabin with three reclining wall cradles, Harper and Taffy placeholders, a third empty cradle, and an entry between cradles."></canvas>
+  <div class="viz-row text-small"><span>268 · Three wall cradles</span><span>3.7 m sphere</span><span>2.8 m central headroom</span></div>
+</div>
+<style>
+  #pod-layout-268 {display:grid;gap:calc(var(--font-size-base)*.75)}
+  #pod-layout-268 canvas {display:block;width:100%;height:auto;aspect-ratio:4/3;touch-action:pan-y}
+</style>
+<script>
+(()=>{
+  const root=document.getElementById('pod-layout-268');
+  const canvas=root.querySelector('canvas'),ctx=canvas.getContext('2d');
+  const select=root.querySelector('#pod268-view'),slider=root.querySelector('#pod268-rotate');
+  const scene=__POD_GEOMETRY__;
+  const sub=(a,b)=>a.map((x,i)=>x-b[i]),dot=(a,b)=>a.reduce((s,x,i)=>s+x*b[i],0);
+  const cross=(a,b)=>[a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]];
+  const unit=a=>a.map(x=>x/Math.hypot(...a));
+  function color(token){
+    const el=document.createElement('span');el.style.color='var('+token+')';root.appendChild(el);
+    const col=getComputedStyle(el).color;el.remove();return col;
+  }
+  let state={view:'overview',angle:0};
+  function restore(s){if(s&&['overview','plan','interior'].includes(s.view)){state={view:s.view,angle:Number(s.angle)||0};select.value=state.view;slider.value=state.angle;}}
+  restore(window.openai?.widgetState?.privateContent);
+  function draw(){
+    const W=Math.max(320,root.clientWidth),H=W*.75,dpr=window.devicePixelRatio||1;
+    canvas.width=W*dpr;canvas.height=H*dpr;ctx.setTransform(dpr,0,0,dpr,0,0);ctx.clearRect(0,0,W,H);
+    const bg=color('--background'),fg=color('--foreground'),muted=color('--muted-foreground');
+    const palette={floor:color('--muted'),seat:color('--muted-foreground'),structure:fg,pad:color('--secondary'),harper:color('--viz-series-1'),taffy:color('--viz-series-2'),door:color('--viz-series-3')};
+    let eye=state.view==='plan'?[0,-.001,8]:state.view==='interior'?[1.23,-.72,1.65]:[0,-7,4.6];
+    const az=state.angle*Math.PI/180;eye=[eye[0]*Math.cos(az)-eye[1]*Math.sin(az),eye[0]*Math.sin(az)+eye[1]*Math.cos(az),eye[2]];
+    const target=state.view==='plan'?[0,0,.1]:[0,0,1.05];
+    const forward=unit(sub(target,eye)),right=unit(cross(forward,[0,0,1])),up=cross(right,forward);
+    const focal=W*(state.view==='interior'?.48:1.13);
+    const project=p=>{const v=sub(p,eye),z=dot(v,forward);return [W*.5+dot(v,right)*focal/z,H*.53-dot(v,up)*focal/z,z];};
+    const polys=[];const light=unit([-.4,-.5,1]);
+    for(const m of scene.meshes){
+      for(const f of m.faces){const points=f.map(i=>m.verts[i]),pr=points.map(project);if(pr.some(p=>p[2]<.08))continue;
+        const n=cross(sub(points[1],points[0]),sub(points[2],points[0]));if(Math.hypot(...n)<.00001)continue;
+        polys.push({z:pr.reduce((s,p)=>s+p[2],0)/3,pr,col:palette[m.mat],shade:.1+.26*(1-Math.abs(dot(unit(n),light)))});
+      }
+    }
+    for(const p of polys.sort((a,b)=>b.z-a.z)){
+      ctx.beginPath();p.pr.forEach((v,i)=>i?ctx.lineTo(v[0],v[1]):ctx.moveTo(v[0],v[1]));ctx.closePath();ctx.fillStyle=p.col;ctx.fill();ctx.globalAlpha=p.shade;ctx.fillStyle=fg;ctx.fill();ctx.globalAlpha=1;
+    }
+    for(const l of scene.lines){
+      ctx.strokeStyle=l.mat==='shell'?muted:palette.door;ctx.globalAlpha=l.mat==='shell'?.35:.8;ctx.lineWidth=1;ctx.beginPath();let moved=false;
+      for(const point of l.points){const p=project(point);if(p[2]<.08){moved=false;continue;}if(moved)ctx.lineTo(p[0],p[1]);else ctx.moveTo(p[0],p[1]);moved=true;}ctx.stroke();ctx.globalAlpha=1;
+    }
+    ctx.font=getComputedStyle(root).font;ctx.textAlign='center';ctx.textBaseline='middle';
+    for(const l of scene.labels){
+      if(state.view==='interior'&&(l.text.startsWith('Empty')||l.text.startsWith('Entry')))continue;
+      const p=project(l.at);if(p[2]<.1||p[0]<15||p[0]>W-15||p[1]<15||p[1]>H-15)continue;
+      const width=ctx.measureText(l.text).width;ctx.fillStyle=bg;ctx.fillRect(p[0]-width/2-5,p[1]-11,width+10,22);ctx.fillStyle=fg;ctx.fillText(l.text,p[0],p[1]);
+    }
+    root.querySelector('#pod268-angle').textContent=state.angle+'°';
+  }
+  function change(){state={view:select.value,angle:Number(slider.value)};draw();window.openai?.setWidgetState({modelContent:{layout:268,view:state.view,angle:state.angle},privateContent:state})?.catch(()=>{});}
+  select.addEventListener('change',change);slider.addEventListener('input',change);
+  new ResizeObserver(draw).observe(root);
+  new MutationObserver(draw).observe(document.documentElement,{attributes:true,attributeFilter:['class','style','data-theme']});
+  window.addEventListener('openai:set_globals',e=>{restore(e.detail?.globals?.widgetState?.privateContent);draw();});
+  draw();
+})();
+</script>

@@ -1,0 +1,228 @@
+{
+  "format": "musical-anchors-v1",
+  "id": "ending-sacrifice-plan-v001",
+  "promptLock": "TA REMAINDER LOCK v036: Realistic illustrated cinematic desert-colony caper; dimensional natural faces and material detail, not Disney or photoreal live action. Approved direct character references govern identity; Harper retains her established short hair and outfit; Taffy is portly with full cheeks and large rounded ears. Humanoid hands have four fingers plus one thumb and natural wrists. Scrapper is kind beaked ant alien with four arms, two bare clawed legs, metallic-knit sleeveless top, separate teal wrap and canvas powered-tool belt. Private guards wear cream uniforms and cobalt armor. Ship is the approved broad ivory/teal Harrier motorhome, stubby wings, one fin, four side vector nozzles, fixed recessed forward nose radar and missing machinery covers. No external radar dish or pre-Harrier twin engine pods. Clean landscape16:9 single starter frame, no titles, borders, rulers, readable Earth text or montage. Depict the setup just before action; all necessary visible participants and props already present, no duplicated characters or future outcomes prematurely enacted. END LOCK.",
+  "endAnchor": "133.1.935",
+  "shots": [
+    {
+      "id": "L16-E01",
+      "sceneId": "L16",
+      "startAnchor": "line-050:start",
+      "title": "The real launch chamber",
+      "description": "Access aperture reveals the transport boarding hatch within its launch tube. Historian guides pair toward it; actual craft remains mostly enclosed.",
+      "reviewDirection": "Access aperture reveals the transport boarding hatch within its launch tube. Historian guides pair toward it; actual craft remains mostly enclosed.",
+      "cameraDirection": "Wide from high inside the launch bay, looking diagonally toward the arriving trio.",
+      "cutRationale": "New scene and large spatial reveal after the close diagram.",
+      "lyricIntent": "Open up the secret room",
+      "storyCard": true,
+      "starterApproval": false,
+      "status": "proposed_ending_story_card",
+      "animaticTreatment": "static_hold",
+      "actionTimes": [
+        {
+          "startFrame": 4683,
+          "endFrameExclusive": 4774,
+          "text": "Access aperture reveals the transport boarding hatch within its launch tube. Historian guides pair toward it; actual craft remains mostly enclosed."
+        }
+      ]
+    },
+    {
+      "id": "L16-E02",
+      "sceneId": "L16",
+      "startAnchor": "line-051:start",
+      "title": "Take your places",
+      "description": "Harper and Taffy settle awkwardly into ant-adapted seats. Historian remains outside. Blue destination motif briefly visible on cabin display.",
+      "reviewDirection": "Harper and Taffy settle awkwardly into ant-adapted seats. Historian remains outside. Blue destination motif briefly visible on cabin display.",
+      "cameraDirection": "Interior medium-wide from the empty third seat, facing the two boarding stations and hatch.",
+      "cutRationale": "Cut inside the pod; reverse direction and intimate enclosure.",
+      "lyricIntent": "Till you make your ways aways",
+      "storyCard": true,
+      "starterApproval": false,
+      "status": "proposed_ending_story_card",
+      "animaticTreatment": "static_hold",
+      "actionTimes": [
+        {
+          "startFrame": 4774,
+          "endFrameExclusive": 4840,
+          "text": "Harper and Taffy settle awkwardly into ant-adapted seats. Historian remains outside. Blue destination motif briefly visible on cabin display."
+        }
+      ]
+    },
+    {
+      "id": "L16-E03",
+      "sceneId": "L16",
+      "startAnchor": "line-052:start",
+      "title": "The Council stops the launch",
+      "description": "A launch alert draws attention. Stability gives a clear stop gesture and presses the control; Expression witnesses. The order is unmistakably from the Council.",
+      "reviewDirection": "A launch alert draws attention. Stability gives a clear stop gesture and presses the control; Expression witnesses. The order is unmistakably from the Council.",
+      "cameraDirection": "Tight Council two-shot: Stability foreground, Expression behind at a different depth; controls low in frame.",
+      "cutRationale": "Different room, different figures, close framing; impending escape is interrupted.",
+      "lyricIntent": "You make a great escape",
+      "storyCard": true,
+      "starterApproval": false,
+      "status": "proposed_ending_story_card",
+      "animaticTreatment": "static_hold",
+      "actionTimes": [
+        {
+          "startFrame": 4840,
+          "endFrameExclusive": 4903,
+          "text": "A launch alert draws attention. Stability gives a clear stop gesture and presses the control; Expression witnesses. The order is unmistakably from the Council."
+        }
+      ]
+    },
+    {
+      "id": "L16-E04",
+      "sceneId": "L16",
+      "startAnchor": "line-053:start",
+      "title": "Still here",
+      "description": "The hatch halts before sealing; launch illumination drops to amber. Both react to the sudden stall and look toward the historian outside.",
+      "reviewDirection": "The hatch halts before sealing; launch illumination drops to amber. Both react to the sudden stall and look toward the historian outside.",
+      "cameraDirection": "Low tight cabin two-shot from beside the hatch, faces and upper bodies; different axis from boarding.",
+      "cutRationale": "Return to cabin at a closer scale and side angle, not a repeat of boarding.",
+      "lyricIntent": "We’re still here, here on the moon",
+      "storyCard": true,
+      "starterApproval": false,
+      "status": "proposed_ending_story_card",
+      "animaticTreatment": "static_hold",
+      "actionTimes": [
+        {
+          "startFrame": 4903,
+          "endFrameExclusive": 4985,
+          "text": "The hatch halts before sealing; launch illumination drops to amber. Both react to the sudden stall and look toward the historian outside."
+        }
+      ]
+    },
+    {
+      "id": "L16-E05",
+      "sceneId": "L16",
+      "startAnchor": "line-053:end",
+      "title": "The order reaches him",
+      "description": "Council stop order appears on launch console. Historian pauses; he understands this is an explicit command.",
+      "reviewDirection": "Council stop order appears on launch console. Historian pauses; he understands this is an explicit command.",
+      "cameraDirection": "Screen insert over the historian’s shoulder: Council live image and simple halted-launch icon; one poised segmented hand.",
+      "cutRationale": "Object-detail shot establishes receipt of the order without another group composition.",
+      "lyricIntent": "Musical space after here on the moon",
+      "storyCard": true,
+      "starterApproval": false,
+      "status": "proposed_ending_story_card",
+      "animaticTreatment": "static_hold",
+      "actionTimes": [
+        {
+          "startFrame": 4985,
+          "endFrameExclusive": 5060,
+          "text": "Council stop order appears on launch console. Historian pauses; he understands this is an explicit command."
+        }
+      ]
+    },
+    {
+      "id": "L16-E06",
+      "sceneId": "L16",
+      "startAnchor": "line-054:start",
+      "title": "Behind the window",
+      "description": "Harper watches the historian, realizing the problem. Taffy silently appeals toward the empty third place. They remain confined behind the viewport.",
+      "reviewDirection": "Harper watches the historian, realizing the problem. Taffy silently appeals toward the empty third place. They remain confined behind the viewport.",
+      "cameraDirection": "Close view from OUTSIDE through pod window, framing Harper and Taffy together with glass reflections.",
+      "cutRationale": "Reverse to outside glass; human response rather than another control insert.",
+      "lyricIntent": "Been stuck behind the picture",
+      "storyCard": true,
+      "starterApproval": false,
+      "status": "proposed_ending_story_card",
+      "animaticTreatment": "static_hold",
+      "actionTimes": [
+        {
+          "startFrame": 5060,
+          "endFrameExclusive": 5137,
+          "text": "Harper watches the historian, realizing the problem. Taffy silently appeals toward the empty third place. They remain confined behind the viewport."
+        }
+      ]
+    },
+    {
+      "id": "L16-E07",
+      "sceneId": "L16",
+      "startAnchor": "line-055:start",
+      "title": "He gives up his office",
+      "description": "He looks at the pair, then at the watching Council. Deliberately removes the ivory emblem sash. No cutting within this action. His authority still functions; this is a conscious surrender of office and acceptance of consequences.",
+      "reviewDirection": "He looks at the pair, then at the watching Council. Deliberately removes the ivory emblem sash. No cutting within this action. His authority still functions; this is a conscious surrender of office and acceptance of consequences.",
+      "cameraDirection": "Held three-quarter medium close-up of historian from pod side, head through waist; sash fully readable, Council screen small behind him.",
+      "cutRationale": "Single-character emotional shot, clear change from pair close-up; give removal nearly five seconds.",
+      "lyricIntent": "Time still staring at the room; following space",
+      "storyCard": true,
+      "starterApproval": false,
+      "status": "proposed_ending_story_card",
+      "animaticTreatment": "static_hold",
+      "actionTimes": [
+        {
+          "startFrame": 5137,
+          "endFrameExclusive": 5255,
+          "text": "He looks at the pair, then at the watching Council. Deliberately removes the ivory emblem sash. No cutting within this action. His authority still functions; this is a conscious surrender of office and acceptance of consequences."
+        }
+      ]
+    },
+    {
+      "id": "L16-E08",
+      "sceneId": "L16",
+      "startAnchor": "line-056:start",
+      "title": "Sign off",
+      "description": "He lays the sash down with emblem visible, then the same hand presses the local override. A previously blocked launch indicator activates. Sash is not inserted or scanned; it is not a technical key.",
+      "reviewDirection": "He lays the sash down with emblem visible, then the same hand presses the local override. A previously blocked launch indicator activates. Sash is not inserted or scanned; it is not a technical key.",
+      "cameraDirection": "Steep overhead close insert of console, hands and ivory sash.",
+      "cutRationale": "Distinct downward angle and detail scale. One continuous lay-down-to-override gesture.",
+      "lyricIntent": "I gotta sign off; following space",
+      "storyCard": true,
+      "starterApproval": false,
+      "status": "proposed_ending_story_card",
+      "animaticTreatment": "static_hold",
+      "actionTimes": [
+        {
+          "startFrame": 5255,
+          "endFrameExclusive": 5317,
+          "text": "He lays the sash down with emblem visible, then the same hand presses the local override. A previously blocked launch indicator activates. Sash is not inserted or scanned; it is not a technical key."
+        }
+      ]
+    },
+    {
+      "id": "L16-E09",
+      "sceneId": "L16",
+      "startAnchor": "line-057:start",
+      "title": "The shaft opens",
+      "description": "The pod hatch seals, launch aperture above opens, and the capsule accelerates upward. Historian remains behind beside the laid-down sash.",
+      "reviewDirection": "The pod hatch seals, launch aperture above opens, and the capsule accelerates upward. Historian remains behind beside the laid-down sash.",
+      "cameraDirection": "Low very wide view up the launch tube, pod below and small sashless historian at side console.",
+      "cutRationale": "Large spatial change after hand detail; vertical movement replaces intimate acting.",
+      "lyricIntent": "Open up the secret room",
+      "storyCard": true,
+      "starterApproval": false,
+      "status": "proposed_ending_story_card",
+      "animaticTreatment": "static_hold",
+      "actionTimes": [
+        {
+          "startFrame": 5317,
+          "endFrameExclusive": 5409,
+          "text": "The pod hatch seals, launch aperture above opens, and the capsule accelerates upward. Historian remains behind beside the laid-down sash."
+        }
+      ]
+    },
+    {
+      "id": "L16-E10",
+      "sceneId": "L16",
+      "startAnchor": "line-057:end",
+      "title": "A kept promise",
+      "description": "Pod clears the concealed outlet and recedes toward the blue moon. Surface settles back to ordinary rock; civilization stays hidden. Let the final course and emotional release settle.",
+      "reviewDirection": "Pod clears the concealed outlet and recedes toward the blue moon. Surface settles back to ordinary rock; civilization stays hidden. Let the final course and emotional release settle.",
+      "cameraDirection": "Extreme exterior wide in orbit: moon below, purple parent planet and blue destination beyond.",
+      "cutRationale": "Different environment and enormous scale; hold one continuous departure rather than several similar flight cuts.",
+      "lyricIntent": "Musical ending",
+      "storyCard": true,
+      "starterApproval": false,
+      "status": "proposed_ending_story_card",
+      "animaticTreatment": "static_hold",
+      "actionTimes": [
+        {
+          "startFrame": 5409,
+          "endFrameExclusive": 5588,
+          "text": "Pod clears the concealed outlet and recedes toward the blue moon. Surface settles back to ordinary rock; civilization stays hidden. Let the final course and emotional release settle."
+        }
+      ]
+    }
+  ]
+}

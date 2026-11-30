@@ -1,0 +1,19 @@
+{
+  "label": "Image 246",
+  "tool": "built-in image_gen",
+  "source": "/Users/arnegleason/.codex/generated_images/01a213d6-5dc3-7223-bfcc-c98aad91d8a8/exec-eb50c95c-77f2-4c9e-aa02-192afe80f77b.png",
+  "output": "generated/storyboard/council-launch-stop-v002/image-246.png",
+  "prompt": "production/council-launch-stop-v002/image-246.prompt.txt",
+  "references": [
+    "generated/storyboard/council-launch-stop-v001/image-245.png",
+    "generated/storyboard/council-arrival-v010/image-216.png"
+  ],
+  "status": "pending user review",
+  "shotId": "L16-E03",
+  "startFrame": 4840,
+  "endFrameExclusive": 4903,
+  "durationFrames": 63,
+  "fps": 24,
+  "userDirection": "Larger shared circular display approximately matching original chamber diameter, raised into view. Expression chair/body faces inward more toward camera. Holographic alternative discussed but user concerned about animating figures behind translucent overlays.",
+  "review": "Display enlarged and raised with rim/base visible. Expression now front-facing seated body, head toward Stability. Four arms/hands visible per councillor; Stability stop palm and side control preserved. Solid display avoids translucent graphics over figures. Exact diameter remains approximate perspective match. No Kling or preview rebuild."
+}

@@ -1,6 +1,6 @@
 # Stable image labels
 
-Labels identify assets, not shot order. Never reuse or renumber. Next label: Image 223. Face-picker 03A is separate.
+Labels identify assets, not shot order. Never reuse or renumber. Next label: Image 297. Face-picker 03A is separate.
 
 | Image | Description | Status |
 | --- | --- | --- |
@@ -383,3 +383,152 @@ Labels identify assets, not shot order. Never reuse or renumber. Next label: Ima
 | Image 221 | [Harper shifted clear of Expression arm](generated/storyboard/council-explanation-v008/image-221.png) | pending user review |
 
 | Image 222 | [Harper lower gesture clear of Expression](generated/storyboard/council-explanation-v009/image-222.png) | selected for animatic trial; arm perspective concern retained |
+
+| Image 223 | [Council request reverse angle](generated/storyboard/council-explanation-reverse-v001/image-223.png) | user approved |
+
+| Image 224 | [Taffy indicates the blue destination](generated/storyboard/council-taffy-wishes-v001/image-224.png) | acting reference; continuous223 handoff proposed |
+
+| Image 225 | [Council reaction in current outfits](generated/storyboard/council-deliberation-v004/image-225.png) | user approved; replaces89 |
+
+| Image 226 | [Pair absorbs Council decision](generated/storyboard/pair-council-reaction-v002/image-226.png) | user accepted; replaces91 |
+
+| Image 227 | [Historian watches from his own room](generated/storyboard/historian-private-watch-v001/image-227.png) | superseded by228 circular screen |
+
+| Image 228 | [Historian circular viewing screen](generated/storyboard/historian-private-watch-v002/image-228.png) | user approved; replaces96 in edit |
+
+| Image 229 | [Taffy appeals at the terminal](generated/storyboard/choice-terminal-appeal-v001/image-229.png) | weight/screen revised230 |
+
+| Image 230 | [Fuller Taffy and concealment overview](generated/storyboard/choice-terminal-appeal-v002/image-230.png) | user approved |
+
+| Image 231 | [Screen insert — scanner and pending override](generated/storyboard/choice-screen-risk-v001/image-231.png) | wireframe/diamond revision232 |
+
+| Image 232 | [Wireframe probe and diamond threat marker](generated/storyboard/choice-screen-risk-v002/image-232.png) | user approved |
+
+| Image 233 | [Harper refuses; Taffy reacts](generated/storyboard/choice-pair-refusal-v001/image-233.png) | emotional/scale revision234 |
+
+| Image 234 | [Taffy pleads; Harper is torn](generated/storyboard/choice-pair-refusal-v002/image-234.png) | user approved |
+
+| Image 235 | [Historian decides to intervene](generated/storyboard/historian-decision-v001/image-235.png) | user approved |
+
+| Image 236 | [Historian opens the internal route](generated/storyboard/historian-route-control-v001/image-236.png) | user approved |
+
+| Image 237 | [Historian fetches them at the open doorway](generated/storyboard/holding-release-v001/image-237.png) | user approved; no door animation |
+
+| Image 238 | [Following the historian into the passage](generated/storyboard/escape-follow-v001/image-238.png) | checkpoint gesture revision planned |
+
+| Image 239 | [A questioning glance — tight two-shot](generated/storyboard/release-pair-glance-v001/image-239.png) | user approved |
+
+| Image 240 | [Hidden gallery — wide lateral journey](generated/storyboard/hidden-gallery-v001/image-240.png) | user approved |
+
+| Image 241 | [Historian explains the launch route](generated/storyboard/launch-explanation-v001/image-241.png) | superseded by242 simplified diagram |
+
+| Image 242 | [Launch explainer start — pod below ground](generated/storyboard/launch-explanation-v002/image-242.png) | user approved |
+
+| Image 243 | [Launch bay and pod boarding access](generated/storyboard/launch-bay-reveal-v001/image-243.png) | superseded by262 |
+
+| Image 244 | [Inside the pod — taking their seats](generated/storyboard/pod-boarding-v001/image-244.png) | user approved |
+
+| Image 245 | [Stability orders the launch stopped](generated/storyboard/council-launch-stop-v001/image-245.png) | superseded by246 display/chair revision |
+
+| Image 246 | [Council stop — raised shared display](generated/storyboard/council-launch-stop-v002/image-246.png) | superseded by247 wider crop/alignment |
+
+| Image 247 | [Council stop — broad display aligned to Expression](generated/storyboard/council-launch-stop-v003/image-247.png) | user approved |
+
+| Image 248 | [Launch stalled — close cabin reaction](generated/storyboard/pod-stall-reaction-v001/image-248.png) | user approved |
+
+| Image 249 | [Council order on exterior console](generated/storyboard/launch-order-console-v001/image-249.png) | superseded by250: hand and sash orientation |
+
+| Image 250 | [Council order — right hand and sash corrected](generated/storyboard/launch-order-console-v002/image-250.png) | superseded by251 |
+
+| Image 251 | [Council order — left shoulder, left hand, rear sash emblem](generated/storyboard/launch-order-console-v003/image-251.png) | superseded by252 |
+
+| Image 252 | [Council order — launch-tube wall and entrance rim](generated/storyboard/launch-order-console-v004/image-252.png) | user approved |
+
+| Image 253 | [Outside pod — pair appeal through open hatch](generated/storyboard/pod-appeal-exterior-v001/image-253.png) | superseded by256: perspective |
+
+| Image 254 | [Historian begins surrendering his sash](generated/storyboard/historian-sash-decision-v001/image-254.png) | user approved |
+
+| Image 255 | [Sign off — sash beside override controls](generated/storyboard/sash-override-insert-v001/image-255.png) | user approved |
+
+| Image 256 | [Pod pair — corrected seating and hatch perspective](generated/storyboard/pod-appeal-exterior-v002/image-256.png) | user approved |
+
+| Image 257 | [Launch-ready bay — hatch sealed, historian remains](generated/storyboard/launch-bay-sealed-v001/image-257.png) | user approved; closure-end reference |
+
+| Image 258 | [Inside launch — startled pair bracing](generated/storyboard/pod-launch-reaction-v001/image-258.png) | superseded by259: seating |
+
+| Image 259 | [Pod launch — three inward-facing seats, rear Harper](generated/storyboard/pod-launch-reaction-v002/image-259.png) | layout liked; headroom superseded by260 |
+
+| Image 260 | [Three-seat pod — added headroom and standing space](generated/storyboard/pod-launch-reaction-v003/image-260.png) | headroom liked; entry depth revised in261 |
+
+| Image 261 | [Pod entry — chairs recessed behind structural doorway](generated/storyboard/pod-entry-depth-v001/image-261.png) | user approved; spatial reference |
+
+| Image 262 | [Launch bay — widened tube and recessed three-seat cabin](generated/storyboard/launch-bay-reveal-v002/image-262.png) | user approved |
+
+| Image 263 | [Boarding interior — pair listening to historian at doorway](generated/storyboard/pod-boarding-v002/image-263.png) | rejected; boarding revision deferred |
+
+| Image 264 | [Sealed pod — three-seat interior ready for lift-off](generated/storyboard/pod-launch-interior-v004/image-264.png) | door alignment revised in265 |
+
+| Image 265 | [Sealed pod — door moved opposite Harper](generated/storyboard/pod-launch-interior-v005/image-265.png) | launch layout accepted; materials revised in266 |
+
+| Image 266 | [Pod — organic machine interior](generated/storyboard/pod-launch-interior-v006/image-266.png) | rejected; amorphous hull |
+
+| Image 267 | [Passenger cabin — adjacent seats and rounded engineered hull](generated/storyboard/pod-cabin-reset-v001/image-267.png) | rejected; too human |
+
+| Image 268 | [Three reclining wall cradles —3D spatial study](generated/storyboard/pod-cradle-blockout-v001/image-268.png) | pending layout review; not a starter |
+
+| Image 269 | [Launch-bay approach — revised ant cradle cabin](generated/storyboard/launch-bay-reveal-v003/image-269.png) | needs inward-facing geometry correction |
+
+| Image 270 | [Solid3D reference — circular entrance and shaded cradles](generated/storyboard/pod-cradle-blockout-v002/image-270.png) | pending reference review |
+
+| Image 271 | [Pod reference — exterior light and cast shadows](generated/storyboard/pod-cradle-blockout-v003/image-271.png) | pending lighting-reference review |
+
+| Image 272 | [Pod reference — two shadow-casting lights](generated/storyboard/pod-cradle-blockout-v004/image-272.png) | pending lighting-reference review |
+
+| Image 273 | [Pod reference — distinct light floor](generated/storyboard/pod-cradle-blockout-v005/image-273.png) | pending reference review |
+
+| Image 274 | [Camera-match attempt](generated/storyboard/pod-cradle-blockout-v006/image-274.png) | rejected; abandoned |
+
+| Image 275 | [Launch approach — straight shaded reference](generated/storyboard/launch-bay-reveal-v004/image-275.png) | pending review |
+
+| Image 276 | [Launch approach — two-section entrance depth](generated/storyboard/launch-bay-reveal-v005/image-276.png) | user approved |
+
+| Image 277 | [Seated pair — active pod controls and lighting](generated/storyboard/pod-boarding-v003/image-277.png) | pending review |
+
+| Image 278 | [Image244 interior — closed hatch, cabin powered](generated/storyboard/pod-interior-anchor-v001/image-278.png) | pending user review |
+
+Continuity correction (2026-11-29): Image244 is approved and selected for the first interior, hatch open. Image278 is not selected there. The first closed-door view belongs to the later darkened “Passengers wait” shot.
+
+| Image 279 | [Toward departure — distant launch entrance and console](generated/storyboard/toward-departure-v001/image-279.png) | pending user review |
+
+| Image 280 | [Toward departure — vertical launch shaft](generated/storyboard/toward-departure-v002/image-280.png) | approved; selected E01 |
+
+| Image 281 | [Smaller passengers, lit intermediate](generated/storyboard/cabin-shutdown-v002/image-281.png) | intermediate |
+| Image 282 | [Cabin shutdown, functional hatch](generated/storyboard/cabin-shutdown-v002/image-282.png) | approved; subdued normal light, animate shutdown |
+
+| Image 283 | [Historian receives stop order](generated/storyboard/historian-stop-order-v001/image-283.png) | pending user review |
+
+| Image 284 | [Passengers wait — dark cabin close two-shot](generated/storyboard/passengers-wait-v001/image-284.png) | rejected; oversized Taffy, replace with singles |
+
+| Image 285 | [Taffy looks around — single](generated/storyboard/passengers-wait-singles-v001/image-285.png) | approved |
+
+| Image 286 | [Harper worried close-up](generated/storyboard/passengers-wait-singles-v001/image-286.png) | approved |
+
+| Image 287 | [Historian decides — sash still worn](generated/storyboard/historian-decision-v002/image-287.png) | pending user review |
+
+| Image 288 | [Override insert — sash on screen housing](generated/storyboard/sash-override-insert-v002/image-288.png) | pending user review |
+
+| Image 289 | [Overhead pod two-shot](generated/storyboard/pod-scale-and-overhead-v001/image-289.png) | approved; scale accepted |
+| Image 290 | [Side-view cabin, smaller Taffy](generated/storyboard/pod-scale-and-overhead-v001/image-290.png) | approved; replaces282 |
+
+Image288 approved for override. Image282 side-view scale flagged;290 pending replacement.
+
+| Image 291 | [Harper hopeful, lights on](generated/storyboard/harper-restart-reverse-v001/image-291.png) | pending review; planned reverse activation |
+
+| Image 292 | [Pod just clear of crater-floor launch shaft](generated/storyboard/pod-surface-launch-v001/image-292.png) | approved; pod design anchor |
+
+| Image 293 | [Initial powered interior, no historian](generated/storyboard/pod-initial-interior-v001/image-293.png) | approved shot57 replacement |
+
+| Image 294 | [Pod exterior reference — four angles](generated/vehicle-development/pod-exterior-reference-v001/image-294.png) | pending reference review |
+
+| Image 295 | [Pod sheet — smooth rear junction](generated/vehicle-development/pod-exterior-reference-v002/image-295.png) | approved pod reference |
+| Image 296 | [High-altitude desert moon surface](generated/environment-development/moon-high-altitude-v001/image-296.png) | pending user review |

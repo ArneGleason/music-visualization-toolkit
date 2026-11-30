@@ -1,0 +1,112 @@
+{
+  "date": "2026-11-29",
+  "previousTotalFrames": 3495,
+  "totalFrames": 3840,
+  "fps": 24,
+  "previousShotsUnchanged": 39,
+  "shots": 45,
+  "retiredShots": [
+    "L10-I197",
+    "L12-I222"
+  ],
+  "preserved": "All earlier media, trims, six-frame society dissolves and24-frame wipe.",
+  "reviewSection": {
+    "startFrame": 3019,
+    "endFrameExclusive": 3840
+  },
+  "actionTimes": [
+    {
+      "id": "L11-I200",
+      "imageLabel": "Image 200",
+      "startFrame": 3177,
+      "endFrameExclusive": 3303,
+      "actionTimes": [
+        {
+          "startFrame": 3177,
+          "endFrameExclusive": 3235,
+          "text": "Tight on pair absorbed in terminal. Cloak remains active. Still200 shows the planned END pose."
+        },
+        {
+          "startFrame": 3235,
+          "endFrameExclusive": 3303,
+          "text": "SAME SHOT: pull back, reveal historian beckoning; pair turn startled. End in this pose."
+        }
+      ]
+    },
+    {
+      "id": "L12-I216",
+      "imageLabel": "Image 216",
+      "startFrame": 3303,
+      "endFrameExclusive": 3421,
+      "actionTimes": [
+        {
+          "startFrame": 3303,
+          "endFrameExclusive": 3385,
+          "text": "Establish the Council room, all Three and circular display. Historian introduces the visitors."
+        },
+        {
+          "startFrame": 3385,
+          "endFrameExclusive": 3421,
+          "text": "SAME SHOT: the Three attend to the pair; an inviting gesture asks why they are here."
+        }
+      ]
+    },
+    {
+      "id": "L12-I223",
+      "imageLabel": "Image 223",
+      "startFrame": 3421,
+      "endFrameExclusive": 3533,
+      "actionTimes": [
+        {
+          "startFrame": 3421,
+          "endFrameExclusive": 3495,
+          "text": "Harper explains and indicates their current moon. Taffy listens, ready to contribute."
+        },
+        {
+          "startFrame": 3495,
+          "endFrameExclusive": 3533,
+          "text": "SAME SHOT: Taffy eagerly indicates the blue destination; Harper turns to listen. No cut to224."
+        }
+      ]
+    },
+    {
+      "id": "L12-I89",
+      "imageLabel": "Image 89",
+      "startFrame": 3533,
+      "endFrameExclusive": 3576,
+      "actionTimes": [
+        {
+          "startFrame": 3533,
+          "endFrameExclusive": 3576,
+          "text": "Council exchanges a look; a restrained gesture signals refusal. Earlier costume design is a placeholder."
+        }
+      ]
+    },
+    {
+      "id": "L12-I91",
+      "imageLabel": "Image 91",
+      "startFrame": 3576,
+      "endFrameExclusive": 3673,
+      "actionTimes": [
+        {
+          "startFrame": 3576,
+          "endFrameExclusive": 3673,
+          "text": "Taffy’s hope fades. Harper understands they must remain. Hold the reaction through the echoes."
+        }
+      ]
+    },
+    {
+      "id": "L13-I96",
+      "imageLabel": "Image 96",
+      "startFrame": 3673,
+      "endFrameExclusive": 3840,
+      "actionTimes": [
+        {
+          "startFrame": 3673,
+          "endFrameExclusive": 3840,
+          "text": "They are taken back to the holding room, kept out of sight. The later choice at the terminal is still ahead."
+        }
+      ]
+    }
+  ]
+}

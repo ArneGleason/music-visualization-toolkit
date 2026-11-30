@@ -1,0 +1,20 @@
+{
+  "label": "Image 245",
+  "tool": "built-in image_gen",
+  "source": "/Users/arnegleason/.codex/generated_images/01a213d6-5dc3-7223-bfcc-c98aad91d8a8/exec-83afdd13-bb51-4262-ad1f-bf1d33609a9d.png",
+  "output": "generated/storyboard/council-launch-stop-v001/image-245.png",
+  "prompt": "production/council-launch-stop-v001/image-245.prompt.txt",
+  "references": [
+    "generated/storyboard/council-deliberation-v004/image-225.png",
+    "generated/storyboard/council-arrival-v010/image-216.png",
+    "generated/storyboard/launch-bay-reveal-v001/image-243.png"
+  ],
+  "status": "pending user review",
+  "shotId": "L16-E03",
+  "startFrame": 4840,
+  "endFrameExclusive": 4903,
+  "durationFrames": 63,
+  "fps": 24,
+  "lyric": "You make a great escape",
+  "review": "Stability foreground leans forward, palm-out stop gesture and opposite upper hand at control; two lower hands separately on thighs. Four arms clearly traceable on both councillors, two rooted antennae each. Expression smaller/right behind, current outfits match225. Shared screen launch-tube/capsule alert below. Operating arm is upper rather than requested lower, coherent anatomy and reachable pad. No Kling or preview render."
+}
