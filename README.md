@@ -4,7 +4,7 @@
 
 | Project | Checkpoint |
 | --- | --- |
-| [Open Up the Secret Room](projects/open-up-the-secret-room/CONTINUE-HERE.md) | Full animatic v019 ready:67 shots,3:52.83, approved293 replaces244 in shot57. Notes player localhost:8795. Pod reference295 approved; high-altitude moon296 pending, whole-moon reference next. Public checkpoint through296; release secret-room-20261130-ending-v001. |
+| [Open Up the Secret Room](projects/open-up-the-secret-room/CONTINUE-HERE.md) | Revised full animatic v020:68 shots,3:52.83; living exploration/flyer insert, circular lift, cabin and launch revisions. Notes player localhost:8796; pending review. Next image318. Public checkpoint through317; release secret-room-20261204-motion-ready-v001. |
 
 See [project workflow](docs/PROJECT_WORKFLOW.md) for handoff and retention.
 

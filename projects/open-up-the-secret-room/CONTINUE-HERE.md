@@ -1,5 +1,121 @@
 # Open Up the Secret Room
 
+## Motion preparation checkpoint (2026-12-04)
+
+v020 remains current:68 shots,5588frames/24fps. All notes, prompts and stills through317 checkpointed for motion production. See production/KLING-PRODUCTION-ORDER.md for proposed hybrid order: cabin feasibility experiment then chronological connected groups. No Kling submissions authorized in this discussion. Early Harper reaction insert still outstanding. Media archive excludes assembled previews/caches; regenerate v020 from retained snapshot.
+
+## Full revised animatic v020 (2026-12-03)
+
+Built and verified68 shots,5588frames at24fps (3:52.833), with audio. Player http://127.0.0.1:8796/ with prior frame-anchored comments copied forward; old notes remain in v019. Approved307/308/311/312/314/316/317 included. Flyer split via shotplan --merge at27.4,frame1017:115frames walking +53frames insert. Downstream numbers shift+1; former57/59/66 now58/60/67.316 used as shutdown placeholder too. Existing motion and six-frame society dissolves retained. Full preview: generated/wip/previews/story-stills/v020/Secret-Room-story-stills-v020.mp4. Render receipt and disposable recipe saved. Pending user review; no cleanup while playback active. Early Harper reaction insert still outstanding.
+
+## Launch reference selected for animatic (2026-12-03)
+
+317 approved, assigned shot66/L16-E10A with existing timing unchanged. Also retained as fallback launch starter if316 continuous take fails. Shared-take plan remains preferred. Canonical shotlist updated; rendered v019 preview has not yet been rebuilt. No Kling submitted.
+
+## Shared cabin take and launch reference — Image317 (2026-12-03)
+
+316 approved and assigned shot57. User plans one continuous316-based take for57 settled,59 lights-out/worry,66 restored power/launch, intercut with existing Council/historian/close-ups.317 is optional launch acting reference, same camera/cabin with pair gripping seats and looking up; pending review, not mandated starter/end frame. User said shot16, interpreted as66/L16-E10A based on launch description.59/66 existing stills remain placeholders pending replacement/take. No timing changes or Kling. Next image318.
+
+## Cabin screen perspective — Image316 (2026-12-03)
+
+User notices315 circular display is too face-on for elevated camera.316 edits screen/bezel/diagram together into horizontal ellipse while retaining pair. Pending review;293 remains assigned. Projection is illustrative, not calibrated. No timing or Kling changes. Next image317.
+
+## Shot57 cabin revision — Image315 (2026-12-03)
+
+314 approved and assigned shot13. User moves to shot57.315 candidate revises293 using289 spatial/scale and64/66 likeness references, adding round launch schematic to sealed door. Pending review;293 remains assigned. Generated camera is higher than293. After selection reconcile shot59 shutdown and66 overhead display. No Kling, timing edits or animatic render. Next image316.
+
+## Shot13 close circular lift — Image314 (2026-12-03)
+
+313 approved as spatial reference for pullback.314 edits106 preserving Harper/Taffy faces, poses and close framing, replacing deck/rim with circular geometry and partial central well. Pending review;106 remains assigned until approval. No Kling, retiming or animatic render. Next image315.
+
+## Descent spatial reference — Image313 (2026-12-03)
+
+312 approved and assigned to shot12, timing unchanged.313 is a wide detached-platform reference ONLY for Kling pullback: full circular lift, central well, pair aboard. Pending review. User likes106 pair; next314 should preserve them while updating shot13 platform/background to round lift. Do not replace starter106 with313. One image at a time. No Kling or new animatic.
+
+## Shot12 circular lift — Image312 (2026-12-03)
+
+311 approved for flyer departure insert; exact split still pending.312 generated for shot12 with circular deck, recessed organic mechanism, boarding pair and distant lower landing. Pending review;105 remains assigned. Shot12 remains1070–1158 (88frames). Shot13 needs lift continuity after selection. No Kling or animatic render. Next image313.
+
+## Flyer departure close-up — Image311 (2026-12-03)
+
+User retains308 but rejects310 scale and focus on Taffy.311 returns to309 setting at a later moment: organic capsule delivered and resting, one flyer close to camera, other two flying away at depth. Pending review. plannedInsert updated only; timing and v019 unchanged. No Kling. Next image312.
+
+## Separate flyer encounter — Image310 (2026-12-03)
+
+User finds309 repeats the delivery action already covered during308. New310: tight Taffy close-up with one unladen flyer buzzing his face, hand raised to shoo; same cavern setting, separate activity. Pending review. plannedInsert updated only; existing timing, assigned308, prompt lock and v019 unchanged. No Kling. Next image311.
+
+## Flyer close-up insert — Image309 (2026-12-03)
+
+User requests close-up around5s into shot11 passage.309 generated from308/304: three luminous workers lift same organic capsule clear of service cradle, cavern/stairs soft behind. Pending review. Planned roughly2s insert after5s of308 within current168-frame slot; exact grid boundary and shotplan merge outstanding. Recorded in plannedInsert only, no timing changes or Kling. v019 unchanged. Next image310.
+
+## Shot11 walking starter approved (2026-12-03)
+
+User approves308, particularly its depth.308 now assigned to L2-I102, replacing102. Current168-frame slot remains unsplit pending distinct flyer carrying insert (next image309). Proposed roughly5s walking +2s insert; exact timing-grid boundary to be reviewed and merged. No Kling or new animatic; v019 remains unchanged.
+
+## Shot11 progress and flyer insert — Image308 (2026-12-03)
+
+User requests about5s walking progress then2–3s close-up carrying flyer inspired by301.308 generated first, closer lower-angle descent with service crew beside stairs; pending review before separate insert. Existing11 spans902–1070,168frames (7s); suggested5+2 fits, exact musical boundary and shotplan --merge still to do after visual review.102 remains assigned;308 candidate. Check gateway geography in reverse angle. No Kling or animatic update. Next image309 for distinct flyer insert after308 review.
+
+## Shot10 approved; curl-and-roll direction (2026-12-03)
+
+User approves307 and suggests cleaner startles at Taffy, curls into ball, rolls ahead/partway while pair follow and look around.307 now assigned to L2-I099; duration723–902 unchanged. Canonical animationDirection records tentative step, readable curl, grounded roll toward stairs, cautious following, distant flyers only. No Kling requested/submitted; v019 movie still contains99 until next render. Next image308; next scene revision is stairs11.
+
+## Shot10 simplified — Image307 (2026-12-03)
+
+User finds306 too busy: introduce one creature at a time, enlarge cleaner, shrink/recede flyers to luminous motes.307 implements single larger foreground pill bug under flashlight, tiny distant flying activity, removes prominent carrier team and second cleaner. Pending review.99 still assigned;307 candidate replaces306.179frame duration unchanged. Later Kling direction may bring flyers closer but no motion request yet. Next image308.
+
+## Shot10 revision — Image306 (2026-12-03)
+
+User starts new shot pass at10, not stairs11.306 revises99 with approved304/305 utility references and64/66 character sheets: Taffy looks down at cleaner in flashlight, flying carriers and distant traffic animate arch/cavern. Pending starter review. Foreground carriers acquired long sling strands rather than direct grips; review before motion. Original99 remains assigned,306 recorded as candidate only. Timing723–902 (179frames) unchanged, no Kling or new animatic. Next image307.
+
+## Utility references approved (2026-12-03)
+
+User approves305 pill-bug reference. Use304 luminous flying worker and305 crawling/curling/rolled cleaner as current utility-creature references. Next planned scene revision: closer stairs102 with a simple infrastructure encounter, following review-20261203/revision-plan.md. Review each starter before any Kling generation. No timeline edits or motion request. Next image306.
+
+## Pill-bug reference — Image305 (2026-12-03)
+
+304 luminous flyer direction accepted. User requests pill-bug sheet;305 derives from302 on charcoal: A side/three-quarter, B front, C rear, D top, E curling, F rolled. Matte blue-gray plates with one burgundy band, no new glow. Pending reference review; curl is a conceptual intermediate, not proof of motion/plate correspondence. No Kling or shotlist edits. Next image306.
+
+## Luminous flyer sheet — Image304 (2026-12-03)
+
+User requests dark background and readable glow for flying groups in dark spaces.304 revises303 to charcoal with stronger mint abdominal seam/underside emission and reflected light. Pending review; same six views and prior geometry caveats. Preserve non-emissive wings and readable shell. No Kling or timeline edits. Pill-bug sheet remains next after flyer review. Next image305.
+
+## Flying worker reference — Image303 (2026-12-03)
+
+User requests flying worker sheet first.303 uses301 for identity: A side, B front, C elevated rear, D top, E underside, F carrying. Pending careful anatomy/rotation review; C not strict horizontal rear, D wings obscure some legs. No motion approval. Pill-bug sheet next after review.302 cleaner concept accepted. No shotlist changes or Kling. Next image304.
+
+## Pill-bug cleaners — Image302 (2026-12-03)
+
+User accepts flying organic-cargo direction301 and requests crawling/rolling pill-bug concept; suggests waste eating as maintenance role.302 shows a cleaner grazing on shed membrane at a service seam and another curled into rolling form, blue-gray shell with burgundy band. Pending review. Routine biological recycling, not broken/dirty civilization; rolling is invented adaptation. Still only, no Kling or shotlist edits. Next image303.
+
+## Organic cargo and varied flight — Image301 (2026-12-03)
+
+300 concept/background enthusiastically approved; user requests lightly luminous insects, organic egg-like/module cargo, solo carriers and unloaded orderly flocks alongside cooperative transport.301 implements these changes, pending review. Cargo remains ambiguous biological module, not confirmed ant eggs. Retain varied traffic/depth as scene-integration direction. Pill-bug concepts remain queued after flying design review. No shotlist/timing/Kling changes. Next image302.
+
+## Flying service crew — Image300 (2026-12-03)
+
+User pivots away from crawling stick insects toward gnat-like coordinated flying utility crews.300 depicts five gray/burgundy insects carrying a plain component together, one nearer individual and distant work crews. Pending concept review; reads stockier than gnat and substantial load. After flying design review, explore pill-bug/woodlouse movers; user permits invented rolling locomotion. Animation ease is a hypothesis to test, not guaranteed. One image per review, no Kling or timeline edits. Next image301.
+
+## Stick-insect mover — Image299 (2026-12-03)
+
+User selects R1 primary and R2 possible later specialist, requests R1 in situation.299 is a close environmental view of pale sage matte stick-insect mover carrying an opaque mineral cartridge, tiny traffic behind. Pending review; cargo clips read somewhat as straps, anatomy requires dedicated review before animation. Reference102 for setting, insect anatomy described rather than photo-conditioned. No shotlist changes or Kling. Next image300.
+
+## Utility bug research — 2026-12-03
+
+298 rejected as too jewelry-like; seek real insect anatomy/movement anchors and contrasting matte palette as a third infrastructure element. [Research](production/utility-bug-research-20261203/research.md) compares stick insects, weevils and mole crickets, with ground beetle reserve and photo/video source links. Recommend compact weevil service worker and slender stick-insect courier; selection pending. No new images or Kling; next image299.
+
+## Hollow utility organisms — Image298 (2026-12-03)
+
+User redirects297 bulky dinosaur-like bodies toward spindly insect-inspired exoskeletons: small heads, articulated body segments with open internal cargo volume and minimal solid body mass.297B wall unfolder can remain static infrastructure, not animated creature.298 offers A long courier, B tall straddle carrier, C segmented tender, pending review. Inspect limb count/attachments individually before animation; concepts not starters. No timings or Kling changed. Next image299.
+
+## Service bio-bot concepts — Image297 (2026-12-03)
+
+Three-panel environmental close-up design sheet: A conduit runner docking, B wall unfolder, C carrier with nutrient capsules. User requested design alternatives in context without Harper/Taffy; not production starters. Pending selection, refine individually before scene integration. Reference102 used for materials and setting. No shotlist/timing changes or Kling. Next image298.
+
+## Review plan — 2026-12-03
+
+Retrieved five v019 timeline comments and general exploration feedback. See [revision plan](production/review-20261203/revision-plan.md), with raw comments preserved alongside it. Priorities: mobile infrastructure-organism reference(s), closer interactive stairs102, circular lift105 and dependent106 continuity, earlier Harper-led pillar reaction (Taffy present but secondary), cabin293/290 aligned with overhead289 and shared circular launch display. Review references and starters individually. No new generation or timing changes; v019 remains current. Next image297. Whole-moon reference deferred behind this revision pass.
+
 ## GitHub checkpoint — 2026-11-30
 
 Checkpoint through Image296 and full animatic v019 (67 shots,5588 frames). Scripts, prompts, notes and timing snapshots in Git; 376 retained media files in public release `secret-room-20261130-ending-v001`. Archive verified locally and GitHub SHA256 matches; publication confirmation is recorded in `production/checkpoint-20261130/publication.json`. Assembled previews, decoded caches and runtime logs/PIDs excluded. Image295 approved;296 awaits review. Whole-moon reference next. No new footage generated.

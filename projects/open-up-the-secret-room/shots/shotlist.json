@@ -3,7 +3,7 @@
   "fps": 24,
   "frameIndexBase": 0,
   "endFrameExclusive": 5588,
-  "status": "Full story animatic v019 continuity review",
+  "status": "Full-song revised stills and retained motion, pending v020 review",
   "totalFrames": 5588,
   "shots": [
     {
@@ -303,12 +303,12 @@
       "sceneId": "LYRIC2",
       "startAnchor": "20.4.929",
       "title": "A living threshold",
-      "description": "Move into ant territory: plain stone, dignified statue and living lights; no relief-reading.",
-      "reviewDirection": "Move into ant territory: plain stone, dignified statue and living lights; no relief-reading.",
-      "imageLabel": "Image 99",
-      "starterImage": "generated/storyboard/technology-threshold-v003/image-99.png",
+      "description": "Taffy edges closer; the pill-bug cleaner startles, tucks its antennae and legs, curls into a ball and rolls partway ahead toward the stairs. Harper and Taffy follow cautiously, looking around the living architecture. Tiny distant flyers remain secondary.",
+      "reviewDirection": "Taffy startles the pill bug; it curls and rolls partway ahead. They follow, looking around; flyers remain distant motes.",
+      "imageLabel": "Image 307",
+      "starterImage": "generated/storyboard/living-threshold-v005/image-307.png",
       "promptLock": "TA REMAINDER LOCK v036: Realistic illustrated cinematic desert-colony caper; dimensional natural faces and material detail, not Disney or photoreal live action. Approved direct character references govern identity; Harper retains her established short hair and outfit; Taffy is portly with full cheeks and large rounded ears. Humanoid hands have four fingers plus one thumb and natural wrists. Scrapper is kind beaked ant alien with four arms, two bare clawed legs, metallic-knit sleeveless top, separate teal wrap and canvas powered-tool belt. Private guards wear cream uniforms and cobalt armor. Ship is the approved broad ivory/teal Harrier motorhome, stubby wings, one fin, four side vector nozzles, fixed recessed forward nose radar and missing machinery covers. No external radar dish or pre-Harrier twin engine pods. Clean landscape16:9 single starter frame, no titles, borders, rulers, readable Earth text or montage. Depict the setup just before action; all necessary visible participants and props already present, no duplicated characters or future outcomes prematurely enacted. END LOCK.",
-      "status": "still_pacing_review",
+      "status": "approved_starter_motion_direction_recorded",
       "batch": "story-stills-v003",
       "startFrame": 723,
       "endFrameExclusive": 902,
@@ -322,6 +322,15 @@
         "start": "20.4.929",
         "end": "25.1.396",
         "grid": "generated/beatmap.json"
+      },
+      "starterApproval": true,
+      "animationDirection": {
+        "status": "direction recorded; no generation requested",
+        "action": "Taffy makes one small tentative step toward the cleaner, without touching or chasing it. It pauses, retracts antennae and legs, curls coherently into its plated ball, then rolls away from the pair toward the top of the descending route. Let it travel only partway ahead, remaining visible long enough to register the transformation. They take a few cautious following steps while glancing around the chamber.",
+        "camera": "Gentle motivated forward travel as they follow; preserve the entrance geometry and give the curling action time to read.",
+        "background": "Flyers stay tiny and distant, quiet secondary motion. No foreground cargo reveal in this beat.",
+        "reference": "generated/creature-development/pill-bug-reference-v001/image-305.png",
+        "constraints": "Preserve179-frame edit duration; generate handles when footage is authorized. Keep roll grounded without bouncing or leaping off the path. The cleaner flees routinely rather than deliberately guiding them. Do not compress curl into an instantaneous morph."
       }
     },
     {
@@ -329,36 +338,65 @@
       "sceneId": "LYRIC2",
       "startAnchor": "line-006:start",
       "title": "The route leads downward",
-      "description": "Follow the stairs toward the dignified gateway; living machinery pulses and works below.",
-      "reviewDirection": "Follow the stairs toward the dignified gateway; living machinery pulses and works below.",
-      "imageLabel": "Image 102",
-      "starterImage": "generated/storyboard/living-descent-v003/image-102.png",
+      "description": "Harper and Taffy descend past an organic receiving bay where luminous utility flyers lift a capsule. Closer camera establishes progress and working life at multiple depths.",
+      "reviewDirection": "Harper and Taffy descend past the living service bay while flyers complete their delivery.",
+      "imageLabel": "Image 308",
+      "starterImage": "generated/storyboard/living-descent-v004/image-308.png",
       "promptLock": "TA REMAINDER LOCK v036: Realistic illustrated cinematic desert-colony caper; dimensional natural faces and material detail, not Disney or photoreal live action. Approved direct character references govern identity; Harper retains her established short hair and outfit; Taffy is portly with full cheeks and large rounded ears. Humanoid hands have four fingers plus one thumb and natural wrists. Scrapper is kind beaked ant alien with four arms, two bare clawed legs, metallic-knit sleeveless top, separate teal wrap and canvas powered-tool belt. Private guards wear cream uniforms and cobalt armor. Ship is the approved broad ivory/teal Harrier motorhome, stubby wings, one fin, four side vector nozzles, fixed recessed forward nose radar and missing machinery covers. No external radar dish or pre-Harrier twin engine pods. Clean landscape16:9 single starter frame, no titles, borders, rulers, readable Earth text or montage. Depict the setup just before action; all necessary visible participants and props already present, no duplicated characters or future outcomes prematurely enacted. END LOCK.",
-      "status": "still_pacing_review",
-      "batch": "story-stills-v003",
+      "status": "approved_starter_pending_insert_split",
+      "batch": "story-stills-v020-flyer-insert",
       "startFrame": 902,
-      "endFrameExclusive": 1070,
-      "frames": 168,
+      "endFrameExclusive": 1017,
+      "frames": 115,
       "startSeconds": 37.583333333333336,
-      "endSeconds": 44.583333333333336,
+      "endSeconds": 42.375,
       "start": "25.1.396",
-      "end": "28.4.827",
-      "seconds": 7.0,
+      "end": "27.3.952",
+      "seconds": 4.791666666666667,
       "boundaryBasis": {
         "start": "line-006:start",
         "end": "28.4.827",
         "grid": "generated/beatmap.json"
+      },
+      "starterApproval": true,
+      "plannedInsert": {
+        "status": "Applied at bar27 beat4, frame1017 in v020",
+        "description": "Later moment after delivery: capsule rests in cradle, one unladen flyer in close foreground while two others disperse at depth. No Taffy interaction.",
+        "timingProposal": "Approximately5s walking plus2s insert within existing168-frame slot; exact grid-derived split pending.",
+        "imageLabel": "Image 311",
+        "path": "generated/storyboard/flyer-departure-insert-v001/image-311.png"
       }
+    },
+    {
+      "id": "L2-I311",
+      "sceneId": "LYRIC2",
+      "startAnchor": "27.4",
+      "title": "Delivery complete",
+      "description": "Organic capsule rests in cradle; close flyer departs while two others disperse at depth.",
+      "reviewDirection": "Close on one luminous flyer after delivery; the other two fly away. Capsule rests in its cradle.",
+      "imageLabel": "Image 311",
+      "starterImage": "generated/storyboard/flyer-departure-insert-v001/image-311.png",
+      "promptLock": "TA REMAINDER LOCK v036: Realistic illustrated cinematic desert-colony caper; dimensional natural faces and material detail, not Disney or photoreal live action. Approved direct character references govern identity; Harper retains her established short hair and outfit; Taffy is portly with full cheeks and large rounded ears. Humanoid hands have four fingers plus one thumb and natural wrists. Scrapper is kind beaked ant alien with four arms, two bare clawed legs, metallic-knit sleeveless top, separate teal wrap and canvas powered-tool belt. Private guards wear cream uniforms and cobalt armor. Ship is the approved broad ivory/teal Harrier motorhome, stubby wings, one fin, four side vector nozzles, fixed recessed forward nose radar and missing machinery covers. No external radar dish or pre-Harrier twin engine pods. Clean landscape16:9 single starter frame, no titles, borders, rulers, readable Earth text or montage. Depict the setup just before action; all necessary visible participants and props already present, no duplicated characters or future outcomes prematurely enacted. END LOCK.",
+      "status": "blocking_proposal_pending_animatic_review",
+      "batch": "story-stills-v020-flyer-insert",
+      "startFrame": 1017,
+      "endFrameExclusive": 1070,
+      "frames": 53,
+      "startSeconds": 42.375,
+      "endSeconds": 44.583333333333336,
+      "start": "27.3.952",
+      "end": "28.4.827",
+      "seconds": 2.2083333333333335
     },
     {
       "id": "L2-I105",
       "sceneId": "LYRIC2",
       "startAnchor": "line-008:start",
       "title": "A platform over the depths",
-      "description": "Board the large solid platform. Its motion is supported invisibly; no gears or energy bridge.",
-      "reviewDirection": "Board the large solid platform. Its motion is supported invisibly; no gears or energy bridge.",
-      "imageLabel": "Image 105",
-      "starterImage": "generated/storyboard/mechanical-descent-v003/image-105.png",
+      "description": "Board the large circular solid lift with recessed luminous central mechanism. Silent organic activation precedes descent; invisible support, no gears.",
+      "reviewDirection": "Board the large circular solid lift with recessed luminous central mechanism. Silent organic activation precedes descent; invisible support, no gears.",
+      "imageLabel": "Image 312",
+      "starterImage": "generated/storyboard/circular-lift-v001/image-312.png",
       "promptLock": "TA REMAINDER LOCK v036: Realistic illustrated cinematic desert-colony caper; dimensional natural faces and material detail, not Disney or photoreal live action. Approved direct character references govern identity; Harper retains her established short hair and outfit; Taffy is portly with full cheeks and large rounded ears. Humanoid hands have four fingers plus one thumb and natural wrists. Scrapper is kind beaked ant alien with four arms, two bare clawed legs, metallic-knit sleeveless top, separate teal wrap and canvas powered-tool belt. Private guards wear cream uniforms and cobalt armor. Ship is the approved broad ivory/teal Harrier motorhome, stubby wings, one fin, four side vector nozzles, fixed recessed forward nose radar and missing machinery covers. No external radar dish or pre-Harrier twin engine pods. Clean landscape16:9 single starter frame, no titles, borders, rulers, readable Earth text or montage. Depict the setup just before action; all necessary visible participants and props already present, no duplicated characters or future outcomes prematurely enacted. END LOCK.",
       "status": "still_pacing_review",
       "batch": "story-stills-v003",
@@ -382,9 +420,9 @@
       "startAnchor": "line-009:start",
       "title": "Descending into the world",
       "description": "Closer on the pair as the platform descends; the entrance recedes high above them.",
-      "reviewDirection": "Closer on the pair as the platform descends; the entrance recedes high above them.",
-      "imageLabel": "Image 106",
-      "starterImage": "generated/storyboard/platform-descent-v001/image-106.png",
+      "reviewDirection": "Close on the pair descending on the circular lift; gently pull back using313 as spatial reference.",
+      "imageLabel": "Image 314",
+      "starterImage": "generated/storyboard/platform-descent-v002/image-314.png",
       "promptLock": "TA REMAINDER LOCK v036: Realistic illustrated cinematic desert-colony caper; dimensional natural faces and material detail, not Disney or photoreal live action. Approved direct character references govern identity; Harper retains her established short hair and outfit; Taffy is portly with full cheeks and large rounded ears. Humanoid hands have four fingers plus one thumb and natural wrists. Scrapper is kind beaked ant alien with four arms, two bare clawed legs, metallic-knit sleeveless top, separate teal wrap and canvas powered-tool belt. Private guards wear cream uniforms and cobalt armor. Ship is the approved broad ivory/teal Harrier motorhome, stubby wings, one fin, four side vector nozzles, fixed recessed forward nose radar and missing machinery covers. No external radar dish or pre-Harrier twin engine pods. Clean landscape16:9 single starter frame, no titles, borders, rulers, readable Earth text or montage. Depict the setup just before action; all necessary visible participants and props already present, no duplicated characters or future outcomes prematurely enacted. END LOCK.",
       "status": "still_pacing_review",
       "batch": "story-stills-v003",
@@ -400,6 +438,12 @@
         "start": "line-009:start",
         "end": "32.3.384",
         "grid": "generated/beatmap.json"
+      },
+      "pendingSpatialReference": {
+        "imageLabel": "Image 313",
+        "path": "generated/environment-development/circular-lift-reference-v001/image-313.png",
+        "status": "approved reference for pullback, not starter",
+        "next": "Preserve pair in106, update rim and background to circular312/313 geometry before Kling."
       }
     },
     {
@@ -1067,7 +1111,8 @@
       "startSeconds": 121.79166666666667,
       "endSeconds": 123.16666666666667,
       "start": "71.3.931",
-      "end": "72.3.25"
+      "end": "72.3.25",
+      "seconds": 1.375
     },
     {
       "id": "L9-I192",
@@ -1952,8 +1997,16 @@
       },
       "continuityRevision": "sealed-cabin-independent-historian-v001",
       "continuityNote": "User approved293 replacement for244. Matches290 interior and scale.",
-      "starterImage": "generated/storyboard/pod-initial-interior-v001/image-293.png",
-      "imageLabel": "Image 293"
+      "starterImage": "generated/storyboard/pod-initial-interior-v003/image-316.png",
+      "imageLabel": "Image 316",
+      "continuousTakePlan": {
+        "group": "cabin-316",
+        "starterImage": "generated/storyboard/pod-initial-interior-v003/image-316.png",
+        "direction": "One forward take: settled powered cabin, lights/screen dim, worried reaction, pause, lights return, pair look upward and brace for launch. Select separate passages around Council/historian/close-up cuts.",
+        "launchReference": "generated/storyboard/pod-launch-reference-v001/image-317.png",
+        "launchReferenceStatus": "approved reference; selected shot66 animatic still and fallback starter",
+        "status": "creative plan only; duration/lead handles and frame allocations to plan before generation; no Kling submitted"
+      }
     },
     {
       "id": "L16-E03",
@@ -2001,7 +2054,7 @@
       "startAnchor": "line-053:start",
       "title": "Cabin shutdown",
       "description": "Start from approved Image290 at its subdued normal cabin light level. Lights and displays fade during the shot as Harper and Taffy react to shutdown; preserve enough residual light to read their faces.",
-      "reviewDirection": "Cabin lights and panels fade out. Harper and Taffy react to the unexpected shutdown.",
+      "reviewDirection": "SAME CABIN TAKE: lights and display dim; both look worried. Lit still is a placeholder for the shutdown performance.",
       "cameraDirection": "Interior two-shot, tighter than boarding; all illumination comes from within the sealed cabin.",
       "cutRationale": "Return to cabin at a closer scale and side angle, not a repeat of boarding.",
       "lyricIntent": "We\u2019re still here, here on the moon",
@@ -2039,8 +2092,20 @@
       },
       "continuityRevision": "sealed-cabin-independent-historian-v001",
       "continuityNote": "User approves282 on 2026-11-29 and clarifies that its lighting is normal cabin illumination, not the completed blackout. Functional hatch and smaller passenger scale accepted. No replacement of approved initial Image244 requested.",
-      "starterImage": "generated/storyboard/pod-scale-and-overhead-v001/image-290.png",
-      "imageLabel": "Image 290"
+      "starterImage": "generated/storyboard/pod-initial-interior-v003/image-316.png",
+      "imageLabel": "Image 316",
+      "continuousTakePlan": {
+        "group": "cabin-316",
+        "starterImage": "generated/storyboard/pod-initial-interior-v003/image-316.png",
+        "direction": "One forward take: settled powered cabin, lights/screen dim, worried reaction, pause, lights return, pair look upward and brace for launch. Select separate passages around Council/historian/close-up cuts.",
+        "launchReference": "generated/storyboard/pod-launch-reference-v001/image-317.png",
+        "launchReferenceStatus": "approved reference; selected shot66 animatic still and fallback starter",
+        "status": "creative plan only; duration/lead handles and frame allocations to plan before generation; no Kling submitted"
+      },
+      "previousStill": {
+        "imageLabel": "Image 290",
+        "starterImage": "generated/storyboard/pod-scale-and-overhead-v001/image-290.png"
+      }
     },
     {
       "id": "L16-E05",
@@ -2379,7 +2444,7 @@
           "text": "From overhead, both passengers brace as the pod accelerates."
         }
       ],
-      "reviewDirection": "From overhead, both passengers brace as the pod accelerates.",
+      "reviewDirection": "Lights restored: both grip their seats, look upward and brace as acceleration begins.317 is fallback starter/reference for continuous316 take.",
       "previousStarterReference": {
         "path": "generated/storyboard/pod-launch-interior-v005/image-265.png",
         "imageLabel": "Image 265",
@@ -2387,8 +2452,16 @@
       },
       "continuityRevision": "sealed-cabin-independent-historian-v001",
       "continuityNote": "Use Image244 camera and seating throughout the interior sequence; hatch closed before Council interruption. Omit boarding and exterior tube views; a hallway segue may precede the interior. Historian works at a separate console away from the tube with no direct view of passengers. Exterior is a spherical pod with compact advanced propulsion. Retain existing frame timings.",
-      "starterImage": "generated/storyboard/pod-scale-and-overhead-v001/image-289.png",
-      "imageLabel": "Image 289"
+      "starterImage": "generated/storyboard/pod-launch-reference-v001/image-317.png",
+      "imageLabel": "Image 317",
+      "continuousTakePlan": {
+        "group": "cabin-316",
+        "starterImage": "generated/storyboard/pod-initial-interior-v003/image-316.png",
+        "direction": "One forward take: settled powered cabin, lights/screen dim, worried reaction, pause, lights return, pair look upward and brace for launch. Select separate passages around Council/historian/close-up cuts.",
+        "launchReference": "generated/storyboard/pod-launch-reference-v001/image-317.png",
+        "launchReferenceStatus": "approved; selected animatic still and fallback launch starter",
+        "status": "creative plan only; duration/lead handles and frame allocations to plan before generation; no Kling submitted"
+      }
     },
     {
       "id": "L16-E10",
@@ -3673,5 +3746,5 @@
       "supersededByBatch": "story-stills-v016"
     }
   ],
-  "reviewScope": "Full song through escape. Retained existing footage and society dissolves; latest ending stills with action captions. New shots are not animated. Taffy/Harper waiting singles split at bar122 beat1, frame5093."
+  "reviewScope": "December3 revisions: living exploration307/308/311, circular lift312/314, coherent cabin316 and launch317. Flyer insert adds one shot; subsequent display shot numbers shift by1. Existing footage and six-frame society dissolves retained. Shutdown is an acting placeholder."
 }

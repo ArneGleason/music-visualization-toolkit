@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "repository": "ArneGleason/music-visualization-toolkit",
   "access": "public",
-  "tag": "secret-room-20261130-ending-v001",
-  "archive": "secret-room-20261130-ending-v001.zip",
-  "sha256": "b02cec5119b2e435b40615a0860199a03cdeb3e1529f8079bdbb796145b73daf",
-  "bytes": 1183426538,
-  "scope": "All Secret Room stills through Image296, character references and concept alternatives; source audio/cached timing; retained original Kling takes including alternatives and two reused opening clips. Excludes assembled MP4 previews, WIP and caches.",
+  "tag": "secret-room-20261204-motion-ready-v001",
+  "archive": "secret-room-20261204-motion-ready-v001.zip",
+  "sha256": "4c10749ba09638268937798c212fe08c5aedd6864b678d3a83751c414cdb6de9",
+  "bytes": 1231132332,
+  "scope": "All Secret Room stills through Image317, character references and concept alternatives; source audio/cached timing; retained original Kling takes including alternatives and two reused opening clips. Excludes assembled MP4 previews, WIP and caches.",
   "files": [
     {
       "path": "projects/open-up-the-secret-room/generated/animatic/Open-Up-the-Secret-Room-lyric-timing-v001.ass",
@@ -162,6 +162,56 @@
       "path": "projects/open-up-the-secret-room/generated/character-development/taffy-angle-reference-v002/image-66.png",
       "bytes": 2536467,
       "sha256": "87b16e46b961a43acf0e3aa523a2fdfed970a83beaf2a761e74f7f1d24bab9b2"
+    },
+    {
+      "path": "projects/open-up-the-secret-room/generated/creature-development/flying-utility-crew-v001/image-300.png",
+      "bytes": 2338469,
+      "sha256": "53b082a4bcc22b5e2472ce15429d6834255cdcaa0a8d4c94178b22c46d39212e"
+    },
+    {
+      "path": "projects/open-up-the-secret-room/generated/creature-development/flying-utility-crew-v002/image-301.png",
+      "bytes": 2303728,
+      "sha256": "a99929da5fb882f519e55d42f59de2d6b2c51ed195e5ab679569ade3b41c5f19"
+    },
+    {
+      "path": "projects/open-up-the-secret-room/generated/creature-development/flying-worker-reference-v001/image-303.png",
+      "bytes": 2159203,
+      "sha256": "82e283f58387e8d1d0ad737f8cc3ee43c08dfaa750c30bb98fd56fd1b10664bb"
+    },
+    {
+      "path": "projects/open-up-the-secret-room/generated/creature-development/flying-worker-reference-v002/image-304.png",
+      "bytes": 2151872,
+      "sha256": "812346107dc9e4c23570e357d92d5a090278eb0eda820e36cf98bb82419aa4d8"
+    },
+    {
+      "path": "projects/open-up-the-secret-room/generated/creature-development/pill-bug-cleaners-v001/image-302.png",
+      "bytes": 2599637,
+      "sha256": "5fb19018b6443bdb1f18b836082027cc1909bd5ddf3d25ca29deebe9fec18cec"
+    },
+    {
+      "path": "projects/open-up-the-secret-room/generated/creature-development/pill-bug-reference-v001/image-305.png",
+      "bytes": 2302731,
+      "sha256": "88b38c5837dfa4d97861875d95eee5e2e89d4793d81b50c791a2c2ef21f073bd"
+    },
+    {
+      "path": "projects/open-up-the-secret-room/generated/creature-development/service-bio-bots-v001/image-297.png",
+      "bytes": 2432003,
+      "sha256": "3d02ac95f5a4ff6482d9958dc22ba365374d9b9e2f68c3edb609db534327f786"
+    },
+    {
+      "path": "projects/open-up-the-secret-room/generated/creature-development/service-bio-bots-v002/image-298.png",
+      "bytes": 2262552,
+      "sha256": "648eae37e93698e016fd1353f24e7e271f0474d08f2c73348c52ed4ee45226f7"
+    },
+    {
+      "path": "projects/open-up-the-secret-room/generated/creature-development/stick-insect-mover-v001/image-299.png",
+      "bytes": 2218579,
+      "sha256": "b6aa39473be36d7ab11127f072c1a7a491dff4fb22f22c67ee8a6a0afaf62fec"
+    },
+    {
+      "path": "projects/open-up-the-secret-room/generated/environment-development/circular-lift-reference-v001/image-313.png",
+      "bytes": 2140149,
+      "sha256": "c09718c9de7eeacffb6e8403f7690694248f7ee981bc9a7c3a8a3caf3d02a0a8"
     },
     {
       "path": "projects/open-up-the-secret-room/generated/environment-development/moon-high-altitude-v001/image-296.png",
@@ -352,6 +402,11 @@
       "path": "projects/open-up-the-secret-room/generated/storyboard/choice-terminal-appeal-v002/image-230.png",
       "bytes": 2394589,
       "sha256": "29e0e3fdef2e411b1db2457c5db43681c31549ca6dcd586125c293a67f30895f"
+    },
+    {
+      "path": "projects/open-up-the-secret-room/generated/storyboard/circular-lift-v001/image-312.png",
+      "bytes": 2486387,
+      "sha256": "f83b23937b71f99c5296c3066d1f50579e0fd1ebe9bce4cf314c4e97761b3cbd"
     },
     {
       "path": "projects/open-up-the-secret-room/generated/storyboard/come-on-through-v001/image-121.png",
@@ -652,6 +707,21 @@
       "path": "projects/open-up-the-secret-room/generated/storyboard/first-contact-v003/image-55.png",
       "bytes": 2065516,
       "sha256": "9fdc193f803d308b2c0db00f696f906e4f170f4ac7c319167550fbc92c9c2937"
+    },
+    {
+      "path": "projects/open-up-the-secret-room/generated/storyboard/flyer-carrying-insert-v001/image-309.png",
+      "bytes": 2454686,
+      "sha256": "44521a8e858c342f96560ba42624232cce74622897e3238e78d3bf923794148e"
+    },
+    {
+      "path": "projects/open-up-the-secret-room/generated/storyboard/flyer-departure-insert-v001/image-311.png",
+      "bytes": 1981924,
+      "sha256": "202d626f55a95d31eaa9dd09a300115d542d2593e07747dd803c6eacc8bddb26"
+    },
+    {
+      "path": "projects/open-up-the-secret-room/generated/storyboard/flyer-taffy-insert-v001/image-310.png",
+      "bytes": 2478287,
+      "sha256": "3384c681e14bd46bce76104d6bcc98186ae05ea6d2c3da034a9d18533193d503"
     },
     {
       "path": "projects/open-up-the-secret-room/generated/storyboard/guard-direction-v001/image-133.png",
@@ -984,6 +1054,11 @@
       "sha256": "e6ac9169df6dd3279aacfd2326d6ac5715f5a02ad0030c7dc9659f8e55d166a5"
     },
     {
+      "path": "projects/open-up-the-secret-room/generated/storyboard/living-descent-v004/image-308.png",
+      "bytes": 2682565,
+      "sha256": "6af8fcce29695aee4c7c1b0c36b610b562bbdca91100a3b0ace0a913d3adf491"
+    },
+    {
       "path": "projects/open-up-the-secret-room/generated/storyboard/living-guide-v001/image-38.png",
       "bytes": 2543336,
       "sha256": "6b5a69ffbffaa103672641cb0f088198b80564e7d6441c382387ae9ff949bf80"
@@ -1007,6 +1082,16 @@
       "path": "projects/open-up-the-secret-room/generated/storyboard/living-threshold-v001/image-42.png",
       "bytes": 2836929,
       "sha256": "7d37d26890409a673254e2d722a208587143db9e720373b6ba6ab143921be209"
+    },
+    {
+      "path": "projects/open-up-the-secret-room/generated/storyboard/living-threshold-v004/image-306.png",
+      "bytes": 2563531,
+      "sha256": "85d19cecd4284e12fbae51a6fb551928ef438d38559339ea618db144b3bb7423"
+    },
+    {
+      "path": "projects/open-up-the-secret-room/generated/storyboard/living-threshold-v005/image-307.png",
+      "bytes": 2404799,
+      "sha256": "061a875bb18818e7252b2a7ebb9fdf9a02e1df6699ad84c9053cc0e26cbea444"
     },
     {
       "path": "projects/open-up-the-secret-room/generated/storyboard/mechanical-descent-v001/image-103.png",
@@ -1119,6 +1204,11 @@
       "sha256": "5b91ed871d72b50cd6ac51cae6ccc27663d3d06b7cb185f94772f83e28b22fa8"
     },
     {
+      "path": "projects/open-up-the-secret-room/generated/storyboard/platform-descent-v002/image-314.png",
+      "bytes": 2565666,
+      "sha256": "34e1f90924da530fe88f149e91069d929b1f646d6497bccf9b487c4ebc1a347d"
+    },
+    {
       "path": "projects/open-up-the-secret-room/generated/storyboard/pod-appeal-exterior-v001/image-253.png",
       "bytes": 2532314,
       "sha256": "2b23c9e8c136292202833651f7c18927b559c23e1db74f371f03f5546322d54b"
@@ -1214,6 +1304,16 @@
       "sha256": "21744fbc63d23a3001b815424d897acbfe3152edeb6d8e7ecda0f395f967f9f5"
     },
     {
+      "path": "projects/open-up-the-secret-room/generated/storyboard/pod-initial-interior-v002/image-315.png",
+      "bytes": 2279139,
+      "sha256": "0e50919373786d051e17ef6208a52df08aa53653507711b1339d23a48bb48e21"
+    },
+    {
+      "path": "projects/open-up-the-secret-room/generated/storyboard/pod-initial-interior-v003/image-316.png",
+      "bytes": 2181050,
+      "sha256": "e92374e9d8c5d2a63ac01fea7922491c1523cee31a574c654efd78486fe22b42"
+    },
+    {
       "path": "projects/open-up-the-secret-room/generated/storyboard/pod-interior-anchor-v001/image-278.png",
       "bytes": 2825350,
       "sha256": "aeea520de8d6ac97dcfcff010109db3ae84aa7ed3159e9cbaf8b50b13154a281"
@@ -1247,6 +1347,11 @@
       "path": "projects/open-up-the-secret-room/generated/storyboard/pod-launch-reaction-v003/image-260.png",
       "bytes": 2681694,
       "sha256": "71301fbb8c232a5c7e53381d69986e2a6add3a635e484892ca75dd94c0f46654"
+    },
+    {
+      "path": "projects/open-up-the-secret-room/generated/storyboard/pod-launch-reference-v001/image-317.png",
+      "bytes": 2181166,
+      "sha256": "c6a3650f93e3fe1047050e411596c22224595ef4a0f0f6bd37635708a66d4bd8"
     },
     {
       "path": "projects/open-up-the-secret-room/generated/storyboard/pod-scale-and-overhead-v001/image-289.png",
@@ -1889,5 +1994,5 @@
       "sha256": "5643b8e0f2964a8389e0032718cbb0dc4134fee405052d9e356c08133f1f958b"
     }
   ],
-  "url": "https://github.com/ArneGleason/music-visualization-toolkit/releases/download/secret-room-20261130-ending-v001/secret-room-20261130-ending-v001.zip"
+  "url": "https://github.com/ArneGleason/music-visualization-toolkit/releases/download/secret-room-20261204-motion-ready-v001/secret-room-20261204-motion-ready-v001.zip"
 }

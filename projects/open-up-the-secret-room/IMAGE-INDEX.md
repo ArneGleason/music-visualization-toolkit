@@ -1,6 +1,6 @@
 # Stable image labels
 
-Labels identify assets, not shot order. Never reuse or renumber. Next label: Image 297. Face-picker 03A is separate.
+Labels identify assets, not shot order. Never reuse or renumber. Next label: Image 318. Face-picker 03A is separate.
 
 | Image | Description | Status |
 | --- | --- | --- |
@@ -532,3 +532,32 @@ Image288 approved for override. Image282 side-view scale flagged;290 pending rep
 
 | Image 295 | [Pod sheet — smooth rear junction](generated/vehicle-development/pod-exterior-reference-v002/image-295.png) | approved pod reference |
 | Image 296 | [High-altitude desert moon surface](generated/environment-development/moon-high-altitude-v001/image-296.png) | pending user review |
+| Image 297 | [Service bio-bots in context: A runner, B unfolder, C carrier](generated/creature-development/service-bio-bots-v001/image-297.png) | pending concept selection |
+| Image 298 | [Hollow exoskeleton bio-bots: A courier, B carrier, C tender](generated/creature-development/service-bio-bots-v002/image-298.png) | pending concept review |
+| Image 299 | [Stick-insect mover at service bay](generated/creature-development/stick-insect-mover-v001/image-299.png) | pending concept review |
+| Image 300 | [Flying utility crew lifting a component](generated/creature-development/flying-utility-crew-v001/image-300.png) | pending concept review |
+| Image 301 | [Glowing flyers carrying organic capsules, with varied traffic](generated/creature-development/flying-utility-crew-v002/image-301.png) | pending concept review |
+| Image 302 | [Pill-bug cleaners: crawling and curled rolling form](generated/creature-development/pill-bug-cleaners-v001/image-302.png) | pending concept review |
+| Image 303 | [Flying worker reference sheet: side/front/rear/top/underside/carrying](generated/creature-development/flying-worker-reference-v001/image-303.png) | pending reference review |
+| Image 304 | [Flying worker luminous sheet on charcoal](generated/creature-development/flying-worker-reference-v002/image-304.png) | pending reference review |
+| Image 305 | [Pill-bug reference: side/front/rear/top/curling/rolled](generated/creature-development/pill-bug-reference-v001/image-305.png) | approved pill-bug reference |
+| Image 306 | [Shot10 living threshold with utility creatures](generated/storyboard/living-threshold-v004/image-306.png) | pending starter review |
+| Image 307 | [Shot10 larger cleaner, distant flying motes](generated/storyboard/living-threshold-v005/image-307.png) | approved starter; curl and roll ahead |
+| Image 308 | [Shot11 pair descending beside flying service crew](generated/storyboard/living-descent-v004/image-308.png) | approved walking starter |
+| Image 309 | [Luminous flyer carrying insert after walking portion](generated/storyboard/flyer-carrying-insert-v001/image-309.png) | pending starter review |
+
+| Image 310 | [Taffy shoos a luminous flyer](generated/storyboard/flyer-taffy-insert-v001/image-310.png) | pending user review; separate encounter instead of309 delivery |
+
+| Image 311 | [Luminous flyers depart after delivery](generated/storyboard/flyer-departure-insert-v001/image-311.png) | approved flyer departure insert; timing split pending |
+
+| Image 312 | [Circular communal lift with living central well](generated/storyboard/circular-lift-v001/image-312.png) | approved shot12 circular lift |
+
+| Image 313 | [Detached circular lift with pair — spatial reference only](generated/environment-development/circular-lift-reference-v001/image-313.png) | approved spatial reference; not selected as starter |
+
+| Image 314 | [Close descent on circular lift](generated/storyboard/platform-descent-v002/image-314.png) | approved shot13 circular lift close-up |
+
+| Image 315 | [Pod cabin with round launch display](generated/storyboard/pod-initial-interior-v002/image-315.png) | pending shot57 review |
+
+| Image 316 | [Cabin display perspective correction](generated/storyboard/pod-initial-interior-v003/image-316.png) | pending shot57 review |
+
+| Image 317 | [Cabin launch bracing — acting reference](generated/storyboard/pod-launch-reference-v001/image-317.png) | approved shot66 animatic still; fallback launch starter/reference |

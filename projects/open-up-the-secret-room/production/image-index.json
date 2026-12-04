@@ -1,5 +1,5 @@
 {
-  "nextImageNumber": 297,
+  "nextImageNumber": 318,
   "images": [
     {
       "label": "Image 01",
@@ -1779,6 +1779,132 @@
       "title": "High-altitude desert moon surface at edge of space",
       "path": "generated/environment-development/moon-high-altitude-v001/image-296.png",
       "status": "pending user review"
+    },
+    {
+      "label": "Image 297",
+      "title": "Service bio-bot concepts A runner B unfolder C carrier",
+      "path": "generated/creature-development/service-bio-bots-v001/image-297.png",
+      "status": "pending concept selection"
+    },
+    {
+      "label": "Image 298",
+      "title": "Spindly hollow-body bio-bots A courier B carrier C tender",
+      "path": "generated/creature-development/service-bio-bots-v002/image-298.png",
+      "status": "pending concept review"
+    },
+    {
+      "label": "Image 299",
+      "title": "Pale sage stick-insect mover at service bay",
+      "path": "generated/creature-development/stick-insect-mover-v001/image-299.png",
+      "status": "pending concept review"
+    },
+    {
+      "label": "Image 300",
+      "title": "Flying utility crew lifting a service component",
+      "path": "generated/creature-development/flying-utility-crew-v001/image-300.png",
+      "status": "direction and background approved; cargo/glow revised in301"
+    },
+    {
+      "label": "Image 301",
+      "title": "Glowing utility flyers with organic cargo and varied traffic",
+      "path": "generated/creature-development/flying-utility-crew-v002/image-301.png",
+      "status": "concept direction accepted; motion not approved"
+    },
+    {
+      "label": "Image 302",
+      "title": "Pill-bug cleaners crawling and curled for rolling",
+      "path": "generated/creature-development/pill-bug-cleaners-v001/image-302.png",
+      "status": "pending concept review"
+    },
+    {
+      "label": "Image 303",
+      "title": "Flying worker reference sheet A\u2013F",
+      "path": "generated/creature-development/flying-worker-reference-v001/image-303.png",
+      "status": "pending reference review"
+    },
+    {
+      "label": "Image 304",
+      "title": "Flying worker dark-background luminous reference sheet",
+      "path": "generated/creature-development/flying-worker-reference-v002/image-304.png",
+      "status": "reference direction accepted; no motion approval"
+    },
+    {
+      "label": "Image 305",
+      "title": "Pill-bug cleaner reference sheet including curl and roll",
+      "path": "generated/creature-development/pill-bug-reference-v001/image-305.png",
+      "status": "approved pill-bug reference; no motion approval"
+    },
+    {
+      "label": "Image 306",
+      "title": "Shot10 living threshold with flyers and pill-bug encounter",
+      "path": "generated/storyboard/living-threshold-v004/image-306.png",
+      "status": "superseded: too many competing creature actions; see307"
+    },
+    {
+      "label": "Image 307",
+      "title": "Shot10 focused pill-bug encounter with distant flyers",
+      "path": "generated/storyboard/living-threshold-v005/image-307.png",
+      "status": "approved starter; curl-and-roll direction recorded"
+    },
+    {
+      "label": "Image 308",
+      "title": "Shot11 descent beside organic transport bay",
+      "path": "generated/storyboard/living-descent-v004/image-308.png",
+      "status": "approved starter for shot11 walking portion"
+    },
+    {
+      "label": "Image 309",
+      "title": "Shot11 close-up luminous flyers lifting organic capsule",
+      "path": "generated/storyboard/flyer-carrying-insert-v001/image-309.png",
+      "status": "superseded insert concept: repeats cargo delivery; retained reference"
+    },
+    {
+      "label": "Image 310",
+      "title": "Taffy shoos a luminous flyer",
+      "path": "generated/storyboard/flyer-taffy-insert-v001/image-310.png",
+      "status": "superseded: scale and character focus not desired"
+    },
+    {
+      "label": "Image 311",
+      "title": "Luminous flyers depart after delivery",
+      "path": "generated/storyboard/flyer-departure-insert-v001/image-311.png",
+      "status": "approved flyer departure insert; timing split pending"
+    },
+    {
+      "label": "Image 312",
+      "title": "Circular communal lift with living central well",
+      "path": "generated/storyboard/circular-lift-v001/image-312.png",
+      "status": "approved shot12 circular lift"
+    },
+    {
+      "label": "Image 313",
+      "title": "Detached circular lift with pair \u2014 spatial reference only",
+      "path": "generated/environment-development/circular-lift-reference-v001/image-313.png",
+      "status": "approved spatial reference; not selected as starter"
+    },
+    {
+      "label": "Image 314",
+      "title": "Close descent on circular lift",
+      "path": "generated/storyboard/platform-descent-v002/image-314.png",
+      "status": "approved shot13 circular lift close-up"
+    },
+    {
+      "label": "Image 315",
+      "title": "Pod cabin with round launch display",
+      "path": "generated/storyboard/pod-initial-interior-v002/image-315.png",
+      "status": "pending shot57 review"
+    },
+    {
+      "label": "Image 316",
+      "title": "Cabin display perspective correction",
+      "path": "generated/storyboard/pod-initial-interior-v003/image-316.png",
+      "status": "approved shared cabin starter for planned57/59/66 continuous take"
+    },
+    {
+      "label": "Image 317",
+      "title": "Cabin launch bracing \u2014 acting reference",
+      "path": "generated/storyboard/pod-launch-reference-v001/image-317.png",
+      "status": "approved shot66 animatic still; fallback launch starter/reference"
     }
   ]
 }

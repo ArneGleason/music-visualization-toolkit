@@ -1,0 +1,1 @@
+Secret Room motion-preparation checkpoint: all stills and references through Image317, including alternatives, plus retained original source media. Git contains v020 animatic recipe, 68-shot timeline, review notes and generation prompts. Assembled previews and caches excluded.
