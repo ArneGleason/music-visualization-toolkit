@@ -1,0 +1,43 @@
+{
+  "shotNumber": 55,
+  "targetShot": "L15-CARD4493",
+  "model": "Kling4.0",
+  "mode": "Omni reference",
+  "durationSeconds": 6,
+  "resolution": "1080p",
+  "outputs": 1,
+  "displayedCreditCost": 90,
+  "references": [
+    "generated/storyboard/hidden-gallery-v004/image-322.png",
+    "generated/character-development/harper-angle-reference-v001/image-64.png",
+    "generated/character-development/taffy-angle-reference-v002/image-66.png",
+    "generated/character-development/storyteller-reference-v002/image-187.png",
+    "generated/creature-development/flying-worker-reference-v002/image-304.png"
+  ],
+  "status": "accepted_for_timing_trial",
+  "preflight": "All five reference thumbnails inspected in order before Generate:322,64,66,187,304. 1080p 6s 16:9 one output. Task submitted alert confirmed.",
+  "direction": "Substantial straight backward dolly reveals platform high above cavern with abundant organized cargo-flyer traffic; trio follows open floor through existing right arch. Main reveal first3seconds; moving handles retained.",
+  "source": "generated/kling-tests/hidden-gallery-v001/hidden-gallery-original-1080p.mp4",
+  "sha256": "3f4966a42dccce3dafe65cf2d03a1f78984e6c046d969c2fd9250747550a121b",
+  "providerResultUrl": "https://kling.ai/app/creations/grid?ac=1&designerRouteName=all-tools&project=927884373590937657&slotId=958205302066380834&materialId=328453946312453",
+  "media": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "r_frame_rate": "0/0",
+        "nb_frames": "262"
+      },
+      {
+        "width": 1920,
+        "height": 1080,
+        "r_frame_rate": "24/1",
+        "nb_frames": "145"
+      }
+    ],
+    "format": {
+      "duration": "6.041667"
+    }
+  },
+  "review": "User prefers front half, requests entry around0.75s; hovering flyers noted. v027 uses18\u201383 exclusive for65-frame slot."
+}

@@ -1,5 +1,113 @@
 # Open Up the Secret Room
 
+## Paused checkpoint — 2026-12-05
+
+User accepts v044 opening sequence as working well enough. Resume at **shot 10**. Shot9 closed-wall hold before the clap reveal may feel too long or may build anticipation; leave it unchanged for fresh-eyes review. Shot8 retained tail works well. No further generation requested tonight. Preserve all local media; cleanup remains deferred. Scripts, prompts, notes and timing snapshots checkpointed; supplemental stills in release secret-room-20261205-evening-v001. Videos remain local and excluded from this upload.
+
+## Current animatic v044 — shot8 uses remaining conversation tail
+
+Shot8 now uses source205–241 from approved daylight-conversation take,36frames fitted to44frames at81.8% speed. Continues the same performance after the exterior closure insert. All timing and other selections unchanged fromv043. Full5602-frame render verified with audio. Review http://127.0.0.1:8796/?frame=377 . Pending user review. No generation or cleanup.
+
+## Current animatic v043 — conversation replaces prolonged closure
+
+Approved shot5 take source12–205 plays continuously at normal speed across navigation slots5/6,8.042s. Shot4 now2s, boundary13.1.320/frame377. Shot7 source168–212 at2x for0.917s shows final closure; shot8 unchanged1.833s. Shot9 uses closed-state clap-reveal substrate fromv040, snap still frame701. Full5602-frame render verified with audio. Review http://127.0.0.1:8796/?frame=329 . Pending integrated review; no cleanup.
+
+## Shot 5 daylight conversation — take ready for review
+
+10-second Kling take from Image17 with Harper64 and Taffy66 verified before submission. Locked conversation with gradual daylight loss. Plan: shot5 absorbs shot6 (7.29s combined), potentially takes another ~0.75s from shot4 for ~8s; return outside only for final closure. Optional close-up if needed. No retiming yet: v042 remains current. See production/daylight-conversation-kling-v001/ for exact prompt, plan and receipt; original retained. No cleanup.
+
+## Current animatic v042 — longer reaction, quicker closure
+
+Transferred two beats (22 frames) from shot 7 to shot 5: shot 5 now 88 frames / 3.667s, shot 6 shifts later with its 87-frame duration preserved, shot 7 now 22 frames / 0.917s and twice its prior playback rate. Musical boundaries 15.3.34 and 17.2.946. Shots 8 onward unchanged, including snap reveal at frame 701. Full render completed; pending review at http://127.0.0.1:8796/?frame=329 . Prior versions retained; no cleanup.
+
+## Current animatic v041 — whole shot9 at2x
+
+Shot9 source113–287 fitted174→87frames,2x throughout; snap source243 lands master701. Earlier exterior stages backed up continuously:4 source36–60→66frames;6 source60–93→87;7 source93–113→44. Slower earlier buildup is tradeoff for continuity and earlier moving closure in9. All musical boundaries unchanged. Full5602-frame24fps render verified with audio. Review http://127.0.0.1:8796/?frame=329 . Pending review; v040 retained, no cleanup.
+
+## Current animatic v040 — original reveal on claps
+
+Dedicated rockslide take rejected for use, retained locally. Shot9 uses original concealment take: closed source192–243 fitted to65frames, wide243–287 at2x for22frames. Snap lands master701 near user clap cue. Substrate recipe production/clap-reveal-v001/render.py. All musical boundaries and other shots unchanged. Full5602-frame24fps render verified with audio. Review http://127.0.0.1:8796/?frame=548 . Pending timing review. No cleanup.
+
+## Current animatic v039 — shot9 pullback trial
+
+Dedicated pullback take source12–99 (0.500–4.125s),87frames normal speed. User notices rockslide; included for contextual review, not final approval. Other shots/timings unchanged from v038, which remains available for comparison. Full5602-frame24fps render verified with audio. Review http://127.0.0.1:8796/?frame=548 . Originals/previews retained, no cleanup.
+
+## Current animatic v038 — immediate exterior activation
+
+Shot4 now starts at source36 (1.5s), using54frames through90 fitted to66. Shot6 continues source90–168 fitted to87. Organic growth starts at first exterior appearance and continues without backwards source jump after interior5. Shot7/9 and all musical timing unchanged. Full5602-frame24fps render verified with audio. Review http://127.0.0.1:8796/?frame=329 . Pending review; originals and previews retained, no cleanup.
+
+## Current animatic v037 — opening approach and concealment
+
+Shot3 approved take integrated source12–132 at normal speed. One exterior take supplies4/6/7/9: source0–36→66frames,60–168→87,168–212→44,216–312→87. Opening slowed, closure mildly accelerated, generated pullback retained for9. Interior5/8 still cutaways. All musical boundaries and approved ending unchanged. Full5602-frame24fps render verified with audio. Review http://127.0.0.1:8796/?frame=209 . Pending integrated review. All originals and previous previews retained; no cleanup.
+
+## Current animatic v036 — complete motion from shot54 through ending
+
+All15 shots54–68 use video. User-approved sash removal64 source12–130 (118frames, normal speed); activation65 source8–84 (76frames fitted to62, 1.226x) retains three taps and cyan launch confirmation while Stability continues protesting. Feed stays on. Earlier musical boundaries, journey wipes, reaction cuts, cabin shake and ascent effects retained. Full5602-frame24fps render verified with audio. Review http://127.0.0.1:8796/?frame=4386 . Originals and previous previews retained; no cleanup. Pending integrated review.
+
+## Current animatic v035 — Taffy and Harper reactions
+
+Both approved reaction takes integrated with straight cuts. Taffy62 source20–53 (0.833–2.208s),33frames, begins at blink. Harper63 source16–60 (0.667–2.500s),44frames, worried glance and brief inaudible reply. Normal speed; musical timing and other edits unchanged. Full5602-frame24fps render verified with audio. Review http://127.0.0.1:8796/?frame=5009 . Originals and previous versions retained; no cleanup. Pending integrated review.
+
+## Shot63 Harper reaction with brief reply submitted
+
+User added speaking direction before generation: Harper says a few inaudible words to Taffy so reaction reads as communication. One3s1080p take submitted from286 with64 face reference, verified before Generate (45credits). No silent Harper take was submitted. Completed; original retained in generated/kling-tests/harper-dark-reaction-v001/. Await review. Taffy62 take approved pending blink-led1.375s trim; not yet integrated. v034 remains current, no cleanup. See production/harper-dark-reaction-kling-v001/.
+
+## Shot62 Taffy reaction submitted
+
+User approves v034 shot61 trim. Requests both passenger reactions, proceeding one at a time for review. Taffy62: one3s1080p take from285 with66 identity reference, verified uploads (45credits). Small worried glance/blink/breath, locked camera. Existing33-frame1.375s slot. Harper63 (44frames1.833s) is next after review. Taffy completed; source retained in generated/kling-tests/taffy-dark-reaction-v001/. Await user review; v034 unchanged. No cleanup. See production/taffy-dark-reaction-kling-v001/.
+
+## Current animatic v034 — shot61 halt reaction
+
+Approved take1 trimmed to source24–75 (1.000–3.125s),51frames normal speed. Stability halt gesture and historian lowering gaze retained; later button press excluded. Straight cuts both sides, all musical timing unchanged. v033 transitions approved and retained. Full5602-frame24fps render verified with audio. Review http://127.0.0.1:8796/?frame=4903 . Originals and older versions retained; no cleanup. Pending integrated review.
+
+## Shot61 acting take submitted
+
+User approves v033 transitions and requests acting-led61. One5s1080p Kling4.0 Omni take submitted from283 with187/209/210 references, all verified before Generate (75credits). Locked camera; forceful Stability on monitor, deeply troubled historian. Existing51-frame2.125s slot; straight cuts planned. Completed; original retained at generated/kling-tests/historian-stop-order-v001/historian-stop-order-original-1080p.mp4. Await user review before integration. v033 remains current. No cleanup. See production/historian-stop-order-kling-v001/.
+
+## Current animatic v033 — journey wipe into pod
+
+57→58 now uses matching12-frame (0.5s) right-to-left soft wipe, continuing the journey progression. 58→59 uses18-frame (0.75s) centered cross-dissolve to Council. Clean cabin-only span51frames (2.125s). All musical cuts and source selections unchanged. Supersedes unreviewed v032 short-dissolve trial. Full5602-frame24fps render verified with audio. Review http://127.0.0.1:8796/?frame=4683 . All versions retained, no cleanup. Pending review.
+
+## Current animatic v031 — cabin establishing dissolves
+
+User approves v030 journey sequence, including unexpected hall angle. Trial36-frame (1.5s) centered dissolves57→58 and58→59 shorten the cabin-only read to30frames (1.25s), retaining all musical cut positions. Cabin retiming respected throughout blends. Full5602-frame24fps render verified with audio. Review http://127.0.0.1:8796/?frame=4683 . v030 preserved for comparison; no cleanup. Pending review.
+
+## Current animatic v030 — matching journey wipes
+
+Shot54 take1 integrated provisionally, source12–119 (0.500–4.958s),107frames normal speed. Same12-frame soft right-to-left wipe now connects54→55 and55→56. Shot55/56 approved v029 trims retained, all musical boundaries unchanged. User notes54 creates unexpected angled hallway; accepted for contextual review, possible later revision. Full5602-frame24fps render verified with audio. Review http://127.0.0.1:8796/?frame=4386 . v029 and original sources retained. No cleanup.
+
+## Shot54 living hall pullback submitted
+
+User approves v029 timing and requests shot54 animation from238, with stronger pullback and small reference305 pill bugs revealed/scattering on the floor. All three identity references included and uploads verified before one6s1080p Kling4.0 Omni request (90 credits). Completed; original retained at generated/kling-tests/escape-follow-v001/escape-follow-original-1080p.mp4. Await user review before integration. v029 remains current; no cleanup. Direction and receipt: production/escape-follow-kling-v001/.
+
+## Current animatic v029 — foreground flies and shorter explanation
+
+Trial: shot55 source30–110 (1.25–4.583s) over80frames; shot56 source33–143 over110frames. Boundary moves15frames to4573, on faster, with the12-frame right-to-left feathered wipe retained. Shot55 now reveals larger foreground flies. All later timing unchanged. Full5602-frame render verified at24fps with audio. Review http://127.0.0.1:8796/?frame=4493 . v028 retained for easy reversion; no cleanup. Pending review.
+
+## Current animatic v028 — shot55 to56 soft wipe
+
+Half-second (12-frame) soft-edge right-to-left wipe centered on frame4558, with a 30% width feather. Both source handles keep moving; all musical cuts and the shot55 0.75s source start remain unchanged. Full render verified: 5602 frames, 24fps, audio present. Review at http://127.0.0.1:8796/?frame=4493 . Pending user review. No cleanup.
+
+## Current animatic v027 — shot55 early trim trial
+
+Shot55 source18–83 exclusive (0.750–3.458s) at normal24fps, existing65-frame musical slot unchanged. Earlier moving start and end before large foreground flyer cluster dominates. Remaining edits retained from v026; notes carried forward. Review cued at shot54 frame4386 for transition context. Pending user review. No cleanup; original6s take preserved.
+
+## Shot55 cavern pullback submitted (2026-12-05)
+
+User approves322 for animation. One6s1080p Omni reference take submitted with322/64/66/187/304, all uploads verified. Substantial pullback and abundant transport traffic under walkway; trio heads through right opening. Completed; original retained at generated/kling-tests/hidden-gallery-v001/hidden-gallery-original-1080p.mp4. Await user review. v026 remains current preview. Cleanup hold remains.
+
+## Shot 55 portal alignment attempt — Image 322
+
+User approves321 appearance but requests straight entry with no walking turn, plus stronger pullback revealing lower cavern traffic. Image322 attempts portal rotation; still appears to recede away from walking axis, so geometry remains unresolved pending review. No Kling submitted; canonical shot/v026 unchanged. Next image323. Cleanup hold remains.
+
+## Shot 55 scale correction — Image 321
+
+Image320 architecture was too small relative to travelers. Image321 preserves figure framing and enlarges entrance/passage to a credible full-scale opening for the closer start, before gentle pullback. Pending user review; canonical shot and v026 remain unchanged. No Kling submitted. Next image322. Cleanup hold remains.
+
+## Shot 55 revision — Image 320 (2026-12-05)
+
+New hidden-gallery starter candidate with separated historian antennae, four principal arms and uneven background transport flyers. References 240/64/66/187/304. Pending user review, including waist-side silhouette. Canonical shot and v026 unchanged. Planned gentle pullback over existing 65-frame beat (2.708s), no rack focus. No Kling submitted. Next image 321. Cleanup hold remains in force.
+
 ## Evening checkpoint — 2026-12-04
 
 Paused for the night at animatic v026. Approved shots 56/57 are integrated; resume with review of that section, then remaining historian and passenger animation. All local sources, takes and previews must remain in place: user explicitly defers cleanup until the project is wrapped up. Do not run retention or decoded-frame deletion during this hold. New stills backed up in supplemental release `secret-room-20261204-evening-v001`; see `production/checkpoint-20261204-evening/media-manifest.json`. Earlier stills remain in the base release. No new video uploads.
@@ -2274,3 +2382,25 @@ review. Source takes and character/reference imagery were not deleted.
 This rebuilds the WIP preview from retained inputs; the approved copy remains
 in generated/approved/opening-v004/. Musical boundaries use the cached DAW grid.
 For re-planning use tools/shotplan.py --merge. See [project workflow](../../docs/PROJECT_WORKFLOW.md).
+
+
+## December 5 — historian resignation generation
+Shot64/Image287 approved for motion; six-second Kling take submitted with historian187, Stability209 and Expression210 references verified loaded. Prompt/receipt: production/historian-resigns-kling-v001/. Brief argument and hesitation, removes sash and holds it up; no lay-down. Next shot begins sash draped, cuts off Stability feed before override. Existing v035 animatic unchanged pending take review.
+
+Shot64 take1 completed and retained at generated/kling-tests/historian-resigns-v001/historian-resigns-original-1080p.mp4 (145frames24fps). Contact review shows hesitation, sash removed around3–4s, held toward screen at4–5s; no lay-down. Await user video review before integrating or generating shot65. Receipt contains source hash/provider URL.
+
+Shot64 take1 approved by user. Shot65 take1 submitted: four seconds for62-frame edit, Image288 plus187/209/210 references verified. Center ring, left button, right button turn green in order; red stop bar clears and launch icon turns cyan. Stability continues protesting; feed remains ON, superseding screen-off plan. Prompt/receipt in production/historian-override-kling-v001/.
+
+Shot65 take1 completed: generated/kling-tests/historian-override-v001/historian-override-original-1080p.mp4,97frames24fps. Contact review shows central green then left/right green, launch symbol cyan around3s, feed stays active. Await user review and edit selection; current animatic remains v035. Prompt and receipt retained.
+
+Shot3/Image16 motion take1 submitted:6s1080p, references16/64/66 verified. Slow rear following shot with brief profile conversation, statues stay in view and motionless. Prompt/receipt production/three-pillars-kling-v001/. v036 remains current; no cleanup.
+
+Shot3 take1 completed; original retained in generated/kling-tests/three-pillars-v001/. Receipt includes hash and provider URL. Await user review before integration; v036 unchanged.
+
+Shot3 approved despite imperfect likenesses. Exterior4/6/7/9 now planned from ONE continuous15s concealment pullback, refs31(open)/35(iris)/32(concealed)/33(wide), all verified before submission. Four slots total284frames11.833s; interior5/8 remain cutaways. Optical organic iris, solid-looking natural rock finish. Prompt/receipt production/concealment-pullout-kling-v001/. v036 remains current pending review/integration.
+
+Continuous exterior take1 completed, retained at generated/kling-tests/concealment-pullout-v001/concealment-pullout-original-1080p.mp4. Await user review before splitting into4/6/7/9; original15s retained with hash/provider receipt. v036 unchanged.
+
+User approves v038 through8, requests new smooth9 pullback from close concealed32 to wide33. Submitted5s1080p with both refs verified; direction prioritizes continuous travel over exact end matching. User clap landmark just after700; full-mix energy peaks near701/707/712/715, not isolated claps. v038 unchanged pending take review. See production/concealed-wall-pullback-kling-v001/.
+
+Dedicated shot9 take1 completed, original retained generated/kling-tests/concealed-wall-pullback-v001/. Await user review before replacing v038 shot9. Receipt includes hash/provider URL.

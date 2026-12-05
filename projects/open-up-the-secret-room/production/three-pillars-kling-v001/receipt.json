@@ -1,0 +1,43 @@
+{
+  "shotNumber": 3,
+  "targetShot": "S01-SH03",
+  "model": "Kling4.0",
+  "mode": "Omni reference",
+  "durationSeconds": 6,
+  "resolution": "1080p",
+  "outputs": 1,
+  "displayedCreditCost": 90,
+  "references": [
+    "generated/storyboard/dark-cavern-v001/image-16.png",
+    "generated/character-development/harper-angle-reference-v001/image-64.png",
+    "generated/character-development/taffy-angle-reference-v002/image-66.png"
+  ],
+  "status": "approved_by_user",
+  "preflight": "All three loaded thumbnails visually verified before Generate;6s1080p16:9 one output. Submission confirmed.",
+  "direction": "Slow following track behind pair; cautious steps, modest profile exchange, flashlight sway; all statues remain visible and inanimate.",
+  "source": "generated/kling-tests/three-pillars-v001/three-pillars-original-1080p.mp4",
+  "sha256": "d46f4251e3bc0f4bd8f61012f1f8e2e6e98110411906ddd8168e356bd80a8bad",
+  "providerResultUrl": "https://kling.ai/app/creations/grid?ac=1&designerRouteName=all-tools&project=927884373590937657&slotId=958258512247795753&materialId=328466632522837",
+  "media": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_type": "audio",
+        "r_frame_rate": "0/0",
+        "nb_frames": "262"
+      },
+      {
+        "codec_type": "video",
+        "width": 1920,
+        "height": 1080,
+        "r_frame_rate": "24/1",
+        "nb_frames": "145"
+      }
+    ],
+    "format": {
+      "duration": "6.041667"
+    }
+  },
+  "review": "User accepts take despite imperfect likenesses; keep."
+}

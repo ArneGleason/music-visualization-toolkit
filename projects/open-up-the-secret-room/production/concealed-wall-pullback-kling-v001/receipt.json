@@ -1,0 +1,48 @@
+{
+  "shotNumber": 9,
+  "targetShot": "S01-SH10",
+  "model": "Kling4.0",
+  "mode": "Omni reference",
+  "durationSeconds": 5,
+  "resolution": "1080p",
+  "outputs": 1,
+  "displayedCreditCost": 75,
+  "references": [
+    "generated/storyboard/crater-exterior-v005/image-32.png",
+    "generated/storyboard/crater-exterior-v006/image-33.png"
+  ],
+  "status": "rejected_for_edit_retained",
+  "preflight": "Both loaded references verified before Generate;5s1080p16:9 one output. Submission confirmed.",
+  "direction": "Already concealed rock face; smooth physical dolly back throughout, wide ref terrain only, prioritize continuity over exact end matching.",
+  "audioNote": "User identifies clap burst just after700. Full-mix RMS peaks701,707,712,715 etc; not isolated clap identification. Shot9 ends723, so burst occupies final ~0.9s.",
+  "source": "generated/kling-tests/concealed-wall-pullback-v001/concealed-wall-pullback-original-1080p.mp4",
+  "sha256": "8d187244ae153c1ca263daf6f64cc33d0ca3afa6198cb778affe988f0a39a430",
+  "providerResultUrl": "https://kling.ai/app/creations/grid?ac=1&designerRouteName=all-tools&project=927884373590937657&slotId=958266494188662841&materialId=328468535312840",
+  "media": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_type": "audio",
+        "r_frame_rate": "0/0",
+        "nb_frames": "219"
+      },
+      {
+        "codec_type": "video",
+        "width": 1920,
+        "height": 1080,
+        "r_frame_rate": "24/1",
+        "nb_frames": "121"
+      }
+    ],
+    "format": {
+      "duration": "5.041667"
+    }
+  },
+  "review": "User rejects rockslide; returns to original take with clap-aligned snap.",
+  "provisionalEdit": {
+    "version": "v039",
+    "sourceInFrame": 12,
+    "sourceFrames": 87
+  }
+}

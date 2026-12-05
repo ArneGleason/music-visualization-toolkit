@@ -1,0 +1,48 @@
+{
+  "model": "Kling4.0",
+  "mode": "Omni reference",
+  "resolution": "1080p",
+  "outputs": 1,
+  "references": [
+    "generated/storyboard/sash-override-insert-v002/image-288.png",
+    "generated/character-development/storyteller-reference-v002/image-187.png",
+    "generated/character-development/council-living-stability-v005/image-209.png",
+    "generated/character-development/council-living-expression-v003/image-210.png"
+  ],
+  "shotNumber": 65,
+  "targetShot": "L16-E08",
+  "durationSeconds": 4,
+  "displayedCreditCost": 60,
+  "status": "approved_by_user",
+  "preflight": "All four loaded references visually verified unobscured before submission; 4s1080p16:9 one output. Task submitted confirmation seen.",
+  "source": "generated/kling-tests/historian-override-v001/historian-override-original-1080p.mp4",
+  "sha256": "101c8c2426c69d428f52a0d8c6a24889306104d7f233e68d4b76057cfc907d5b",
+  "providerResultUrl": "https://kling.ai/app/creations/grid?ac=1&designerRouteName=all-tools&project=927884373590937657&slotId=958250910445748232&materialId=328464820522434",
+  "media": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_type": "audio",
+        "r_frame_rate": "0/0",
+        "nb_frames": "176"
+      },
+      {
+        "codec_type": "video",
+        "width": 1920,
+        "height": 1080,
+        "r_frame_rate": "24/1",
+        "nb_frames": "97"
+      }
+    ],
+    "format": {
+      "duration": "4.041667"
+    }
+  },
+  "provisionalEdit": {
+    "version": "v036",
+    "sourceInFrame": 8,
+    "sourceFrames": 76,
+    "outputFrames": 62
+  }
+}

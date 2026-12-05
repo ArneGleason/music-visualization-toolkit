@@ -4,7 +4,7 @@
 
 | Project | Checkpoint |
 | --- | --- |
-| [Open Up the Secret Room](projects/open-up-the-secret-room/CONTINUE-HERE.md) | Full animatic v026: 68 shots, 3:53.42; approved revised launch explanation and walk-and-talk integrated with Council halt and cabin/launch motion. Review player localhost:8796. Next image 320. |
+| [Open Up the Secret Room](projects/open-up-the-secret-room/CONTINUE-HERE.md) | Animatic v044 accepted as current working edit; resume shot10. Shot9 wall hold flagged for fresh-eyes review. Review localhost:8796. Next image323. Cleanup deferred. |
 
 See [project workflow](docs/PROJECT_WORKFLOW.md) for handoff and retention.
 

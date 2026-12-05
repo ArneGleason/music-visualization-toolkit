@@ -1,0 +1,39 @@
+{
+  "status": "approved_by_user",
+  "shotNumber": 5,
+  "model": "Kling 4.0",
+  "mode": "Omni reference",
+  "durationSeconds": 10,
+  "resolution": "1080p",
+  "displayedCreditCost": 150,
+  "references": [
+    "generated/storyboard/dark-cavern-v001/image-17.png",
+    "generated/character-development/harper-angle-reference-v001/image-64.png",
+    "generated/character-development/taffy-angle-reference-v002/image-66.png"
+  ],
+  "source": "generated/kling-tests/daylight-conversation-v001/daylight-conversation-original-1080p.mp4",
+  "providerResultUrl": "https://kling.ai/app/creations/grid?ac=1&designerRouteName=all-tools&project=927884373590937657&slotId=958273397828501593&materialId=328470181533828",
+  "sha256": "5e90abd7e5c067a0546962e8309177517956cf36e8f9d27b98f421ff5e499240",
+  "media": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_type": "audio",
+        "r_frame_rate": "0/0",
+        "nb_frames": "434"
+      },
+      {
+        "codec_type": "video",
+        "width": 1920,
+        "height": 1080,
+        "r_frame_rate": "24/1",
+        "nb_frames": "241"
+      }
+    ],
+    "format": {
+      "duration": "10.041667"
+    }
+  },
+  "animaticIntegration": "v043: source12\u2013205 at normal speed across shot5/6"
+}

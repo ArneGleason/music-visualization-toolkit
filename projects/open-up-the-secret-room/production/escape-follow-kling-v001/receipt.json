@@ -1,0 +1,50 @@
+{
+  "shotNumber": 54,
+  "targetShot": "L15-CARD4386",
+  "model": "Kling4.0",
+  "mode": "Omni reference",
+  "durationSeconds": 6,
+  "resolution": "1080p",
+  "outputs": 1,
+  "displayedCreditCost": 90,
+  "references": [
+    "generated/storyboard/escape-follow-v001/image-238.png",
+    "generated/character-development/harper-angle-reference-v001/image-64.png",
+    "generated/character-development/taffy-angle-reference-v002/image-66.png",
+    "generated/character-development/storyteller-reference-v002/image-187.png",
+    "generated/creature-development/pill-bug-reference-v001/image-305.png"
+  ],
+  "status": "approved_in_context",
+  "preflight": "All five uploaded thumbnail images verified:238,64,66,187,305. Settings6s1080p16:9 one output. Task submitted alert observed.",
+  "direction": "Substantial pullback, straight walking, small pill bugs revealed on floor scatter/roll away; retain moving handles.",
+  "source": "generated/kling-tests/escape-follow-v001/escape-follow-original-1080p.mp4",
+  "sha256": "f9de2145ceeecb956ec59b21bf5dafa3c5247e0e735f70a8e4dc41e041add4a0",
+  "providerResultUrl": "https://kling.ai/app/creations/grid?ac=1&designerRouteName=all-tools&project=927884373590937657&slotId=958210373160288349&materialId=328455155534589",
+  "media": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_type": "audio",
+        "r_frame_rate": "0/0",
+        "nb_frames": "262"
+      },
+      {
+        "codec_type": "video",
+        "width": 1920,
+        "height": 1080,
+        "r_frame_rate": "24/1",
+        "nb_frames": "145"
+      }
+    ],
+    "format": {
+      "duration": "6.041667"
+    }
+  },
+  "review": "User approves v030: unexpected angle changes make the journey feel like turns and direction changes between stages, rather than one long hall.",
+  "provisionalEdit": {
+    "version": "v030",
+    "sourceInFrame": 12,
+    "sourceFrames": 107
+  }
+}

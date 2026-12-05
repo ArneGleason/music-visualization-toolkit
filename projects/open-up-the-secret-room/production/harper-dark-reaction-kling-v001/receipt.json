@@ -1,0 +1,48 @@
+{
+  "shotNumber": 63,
+  "targetShot": "L16-E06B",
+  "model": "Kling4.0",
+  "mode": "Omni reference",
+  "durationSeconds": 3,
+  "resolution": "1080p",
+  "outputs": 1,
+  "displayedCreditCost": 45,
+  "references": [
+    "generated/storyboard/passengers-wait-singles-v001/image-286.png",
+    "generated/character-development/harper-angle-reference-v001/image-64.png"
+  ],
+  "status": "approved",
+  "preflight": "Both thumbnails286 and64 loaded and visually verified unobscured. 3s1080p16:9 one output; submission alert confirmed.",
+  "direction": "Blink and small turn toward off-screen Taffy left, brief three/four-word visible worried remark, quiet exhale. Locked camera and dark lighting.",
+  "note": "User added speaking direction before submission; no earlier silent Harper take was generated.",
+  "source": "generated/kling-tests/harper-dark-reaction-v001/harper-dark-reaction-original-1080p.mp4",
+  "sha256": "b2cb3510a391aef25cea022116eb01088c85a3cba4c40f82a40ccd3438d51ee8",
+  "providerResultUrl": "https://kling.ai/app/creations/grid?ac=1&designerRouteName=all-tools&project=927884373590937657&slotId=958221577236131891&materialId=328457826523832",
+  "media": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_type": "audio",
+        "r_frame_rate": "0/0",
+        "nb_frames": "133"
+      },
+      {
+        "codec_type": "video",
+        "width": 1920,
+        "height": 1080,
+        "r_frame_rate": "24/1",
+        "nb_frames": "73"
+      }
+    ],
+    "format": {
+      "duration": "3.041995"
+    }
+  },
+  "review": "User approves both reactions for animatic integration.",
+  "provisionalEdit": {
+    "version": "v035",
+    "sourceInFrame": 16,
+    "sourceFrames": 44
+  }
+}

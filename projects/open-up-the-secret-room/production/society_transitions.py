@@ -17,6 +17,30 @@ def source_frames(base, shot, offset, count, size):
     total = int(probe['streams'][0]['nb_frames'])
     edit = shot['videoEdit']
     reverse = edit.get('reverse', False)
+    source_count = edit.get('sourceFrames', shot['frames'])
+    if source_count != shot['frames']:
+        # Match the renderer's retiming before selecting transition frames.
+        # Forward takes retain their later source handles; negative handles
+        # hold the first frame when the selected take starts at frame zero.
+        first = edit['sourceInFrame']
+        filters = [f'trim=start_frame={first}']
+        if reverse:
+            filters = [f'trim=start_frame={first}:end_frame={first + source_count}', 'reverse']
+        filters += ['setpts=PTS-STARTPTS',
+                    f'setpts=PTS*{shot["frames"]}/{source_count}', 'fps=24',
+                    'tpad=stop_mode=clone:stop_duration=2']
+        indices = [max(0, n) for n in range(offset, offset + count)]
+        lo, hi = min(indices), max(indices)
+        filters += [f'trim=start_frame={lo}:end_frame={hi + 1}', 'setpts=PTS-STARTPTS',
+                    f'scale={size[0]}:{size[1]}', 'setsar=1']
+        raw = subprocess.check_output(['ffmpeg', '-v', 'error', '-i', str(source),
+            '-vf', ','.join(filters), '-f', 'rawvideo', '-pix_fmt', 'rgb24', 'pipe:1'])
+        stride = size[0] * size[1] * 3
+        assert len(raw) == (hi - lo + 1) * stride, 'Short retimed transition decode'
+        for n in indices:
+            start = (n - lo) * stride
+            yield Image.frombytes('RGB', size, raw[start:start + stride])
+        return
     indices = [edit['sourceInFrame'] + (shot['frames'] - 1 - n if reverse else n)
                for n in range(offset, offset + count)]
     indices = [max(0, min(total - 1, n)) for n in indices]

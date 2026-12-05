@@ -1,0 +1,74 @@
+{
+  "shotNumbers": [
+    4,
+    6,
+    7,
+    9
+  ],
+  "model": "Kling4.0",
+  "mode": "Omni reference",
+  "durationSeconds": 15,
+  "resolution": "1080p",
+  "outputs": 1,
+  "displayedCreditCost": 225,
+  "references": [
+    "generated/storyboard/crater-exterior-v004/image-31.png",
+    "generated/storyboard/concealment-iris-v001/image-35.png",
+    "generated/storyboard/crater-exterior-v005/image-32.png",
+    "generated/storyboard/crater-exterior-v006/image-33.png"
+  ],
+  "status": "accepted_for_animatic_review",
+  "preflight": "All four loaded thumbnails verified in order before Generate;15s1080p16:9 one output. Submission confirmed.",
+  "direction": "Continuous pullback; open dusty cave0\u20133.5s, fluid organic optical iris3.5\u20137.5, opaque rock disguise7.5\u201310, wide ordinary crater10\u201315. Intermediate references are state guides, not literal cuts.",
+  "editPlan": "Four exterior slots total284frames11.833s, intercut with interior5 and8. Select segments after review, preserve grid boundaries; no forced contiguous realtime placement.",
+  "source": "generated/kling-tests/concealment-pullout-v001/concealment-pullout-original-1080p.mp4",
+  "sha256": "9497608719ec915682886358159478eaaea7a09818d48de843d1a932fabf783c",
+  "providerResultUrl": "https://kling.ai/app/creations/grid?ac=1&designerRouteName=all-tools&project=927884373590937657&slotId=958261842684555284&materialId=328467426321792",
+  "media": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_type": "audio",
+        "r_frame_rate": "0/0",
+        "nb_frames": "649"
+      },
+      {
+        "codec_type": "video",
+        "width": 1920,
+        "height": 1080,
+        "r_frame_rate": "24/1",
+        "nb_frames": "361"
+      }
+    ],
+    "format": {
+      "duration": "15.041667"
+    }
+  },
+  "review": "User finds potential usable parts; closure may need speeding, pullback abrupt and wide tail quiet. Review in edit before deciding.",
+  "provisionalEdit": {
+    "version": "v038",
+    "shots": {
+      "4": {
+        "sourceInFrame": 36,
+        "sourceFrames": 54,
+        "reverse": false
+      },
+      "6": {
+        "sourceInFrame": 90,
+        "sourceFrames": 78,
+        "reverse": false
+      },
+      "7": {
+        "sourceInFrame": 168,
+        "sourceFrames": 44,
+        "reverse": false
+      },
+      "9": {
+        "sourceInFrame": 216,
+        "sourceFrames": 96,
+        "reverse": false
+      }
+    }
+  }
+}

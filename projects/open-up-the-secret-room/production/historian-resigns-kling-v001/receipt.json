@@ -1,0 +1,49 @@
+{
+  "model": "Kling4.0",
+  "mode": "Omni reference",
+  "resolution": "1080p",
+  "outputs": 1,
+  "shotNumber": 64,
+  "targetShot": "L16-E07",
+  "durationSeconds": 6,
+  "displayedCreditCost": 90,
+  "references": [
+    "generated/storyboard/historian-decision-v002/image-287.png",
+    "generated/character-development/storyteller-reference-v002/image-187.png",
+    "generated/character-development/council-living-stability-v005/image-209.png",
+    "generated/character-development/council-living-expression-v003/image-210.png"
+  ],
+  "status": "approved_by_user",
+  "preflight": "All four loaded thumbnails verified before submission; 6s1080p16:9, one output. Task submitted confirmation seen.",
+  "direction": "Brief tense exchange, hesitation, removal and held offering of sash; never sets it down. Locked camera.",
+  "source": "generated/kling-tests/historian-resigns-v001/historian-resigns-original-1080p.mp4",
+  "sha256": "f8e80d12700b90ecd57780ec708794b7d597e96a49c6ff331da1f28f73d6159d",
+  "providerResultUrl": "https://kling.ai/app/creations/grid?ac=1&designerRouteName=all-tools&project=927884373590937657&slotId=958248345301041206&materialId=328464208522802",
+  "media": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_type": "audio",
+        "r_frame_rate": "0/0",
+        "nb_frames": "262"
+      },
+      {
+        "codec_type": "video",
+        "width": 1920,
+        "height": 1080,
+        "r_frame_rate": "24/1",
+        "nb_frames": "145"
+      }
+    ],
+    "format": {
+      "duration": "6.041667"
+    }
+  },
+  "provisionalEdit": {
+    "version": "v036",
+    "sourceInFrame": 12,
+    "sourceFrames": 118,
+    "outputFrames": 118
+  }
+}
