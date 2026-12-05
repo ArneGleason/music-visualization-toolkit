@@ -1,0 +1,41 @@
+{
+  "status": "approved",
+  "shotNumber": 59,
+  "targetShot": "L16-E03",
+  "model": "Kling4.0",
+  "mode": "Omni reference",
+  "durationSeconds": 8,
+  "resolution": "1080p",
+  "outputs": 1,
+  "displayedCreditCost": 120,
+  "references": [
+    "generated/storyboard/council-launch-stop-v003/image-247.png",
+    "generated/character-development/council-living-stability-v005/image-209.png",
+    "generated/character-development/council-living-expression-v003/image-210.png"
+  ],
+  "preflight": "All three loaded thumbnails visually verified expanded in correct order before Generate.",
+  "submittedAt": "2026-12-05T01:48:49.303904+00:00",
+  "direction": "0\u20132 lower hands and settle;2\u20134 alert and listen;4\u20136 raise stop hand and press side control;6\u20138 living aftermath. Discard opening lowering in edit; no ending frame.",
+  "source": "generated/kling-tests/council-halt-v001/council-halt-original-1080p.mp4",
+  "sha256": "a2bc699b824ca4817b1e52cbc06f258dc90275fc44929010bb49c85d93c153cd",
+  "providerResultUrl": "https://kling.ai/app/creations/grid?ac=1&designerRouteName=all-tools&project=927884373590937657&slotId=958007563911184410&materialId=328406802313059",
+  "media": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "r_frame_rate": "0/0",
+        "nb_frames": "348"
+      },
+      {
+        "width": 1920,
+        "height": 1080,
+        "r_frame_rate": "24/1",
+        "nb_frames": "193"
+      }
+    ],
+    "format": {
+      "duration": "8.041667"
+    }
+  }
+}

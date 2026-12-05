@@ -1,5 +1,87 @@
 # Open Up the Secret Room
 
+## Evening checkpoint — 2026-12-04
+
+Paused for the night at animatic v026. Approved shots 56/57 are integrated; resume with review of that section, then remaining historian and passenger animation. All local sources, takes and previews must remain in place: user explicitly defers cleanup until the project is wrapped up. Do not run retention or decoded-frame deletion during this hold. New stills backed up in supplemental release `secret-room-20261204-evening-v001`; see `production/checkpoint-20261204-evening/media-manifest.json`. Earlier stills remain in the base release. No new video uploads.
+
+## Current animatic v026 — revised shots 56 and 57
+
+Both new takes are approved and integrated: shot 56 uses the improved profiles (take 3); shot 57 uses the corrected historian head movement (take 4). Council halt remains approved. Musical timing, cabin performance, launch effects and all other edits are unchanged. Full 68-shot, 5602-frame review at 24 fps (3:53.417), cued at http://127.0.0.1:8796/?frame=4558 . Review notes carried forward. Await integrated review; no cleanup yet.
+
+## Shot57 take4 submitted
+
+One8-second1080p Omni-reference retry from280 with64/66/187, uploads verified. Keep historian back toward camera, modest steady glance at Harper, no repeated head turn; point ahead without following hand with head. Quiet separate lower arms. Completed; original retained in generated/kling-tests/toward-departure-v004/. Awaiting user review. v025 unchanged; shot56 take3 approved for next render.
+
+## Shot56 take3 approved
+
+User reviewed repeatedly and approves revised profiles/acting. Canonical shot56 now selects Image319 and launch-explanation-v003 original with existing18–143 trim provisionally retained. Published v025 has not been rerendered and still shows take2. Next: redo shot57 for historian head-turn and stray-hand defects; shot59 remains approved.
+
+## Shot56 revised profile animation take3
+
+Image319 approved; submitted one8s1080p Omni reference take with319, Harper64, Taffy66, historian187 all visibly loaded before Generate. Successful screen launch direction retained; historian alone talks, Taffy amazed, Harper mildly dubious. Completed; original retained in generated/kling-tests/launch-explanation-v003/. Awaiting user review; v025 unchanged. See production/launch-explanation-kling-v003/.
+
+## Review corrections — shot56 first
+
+User approves shot59 timing/performance in v025. Shot57 take3 rejected on closer review: historian backward head rotation and stray hands; redo needed, retained in current preview until replacement. Start with shot56 likeness: Image319 generated from242 plus Harper64/Taffy66, clearer right-facing profiles, pending review. No new video authorized until starter approved. Preserve successful launch-screen direction and attach all present character references.
+
+## Current animatic v025 — approved new takes integrated
+
+Full68-shot5602-frame24fps review (3:53.417). Adds shot56 launch explanation source18–143,57 referenced walk source24–115,59 Council halt source60–123 at normal speed. Existing cabin performance, ascent, effects and transitions retained; musical timing unchanged. User approved Council take. Notes carried forward. Player http://127.0.0.1:8796/?frame=4558 . Await integrated timing review. No new generation or cleanup. See production/story-stills-v025/motion-edit-notes.md.
+
+## Shot59 Council halt performance
+
+User chose original247 starter with209/210 character references in Omni reference. End-only keyframes experiment abandoned because no separate character refs. One8s120credit take submitted after all three thumbnails verified. Lower hands0–2, listen to alert2–4, renewed halt/control4–6, aftermath6–8. Trim initial reset in edit. Completed and original retained at generated/kling-tests/council-halt-v001/council-halt-original-1080p.mp4. Awaiting user review; v024 unchanged. See production/council-halt-kling-v001/.
+
+## Shot59 before-alert starter — Image318
+
+New candidate generated from247 with approved209/210 character references. Stability hand lowered, calm seating, quiet network display before launch alert. Pending review: Expression lower/upper hands overlap on thighs and may need clearer separation before Kling. No video submitted; existing animatic unchanged. Planned8s action: settle0–2, receive alert2–4, halt order/control4–6, aftermath6–8.
+
+## Mandatory character references for Kling
+
+Always attach available relevant character, object and environment references, even when the starter clearly establishes their appearance. The starter supplies one view; references supply the other sides and angles revealed by acting and camera movement. Verify all references have loaded before submission. Shot57 take3 is approved; preserve this practice for all subsequent takes.
+
+User requires approved character references for EVERY video containing Harper, Taffy or historian, even when faces start hidden. Attach all present characters: Harper64, Taffy66, historian187; use reference-capable mode and explicit identity roles. Scene starter alone is insufficient. Verify ALL loaded thumbnails and order before Generate. Shot57 take2 submitted with all four images in Omni reference,8seconds; provider rejected generated content as sensitive and refunded credits. No video produced from take2. User subsequently authorized take3: same prompt and all four references visually verified loaded; completed successfully. Original retained at generated/kling-tests/toward-departure-v003/toward-departure-original-1080p.mp4; user approved take3, v024 unchanged. See production/toward-departure-kling-v002/.
+
+## Shot57 walk-and-talk take1 ready
+
+Five-second Kling4.0 Keyframes take from Image280,75credits, loaded starter verified visually and by filename before submission. Taffy eager questions; historian answering while leading; Harper subdued attentive; forward tracking. Original retained in generated/kling-tests/toward-departure-v001/toward-departure-original-1080p.mp4. Await review, no automatic integration or regeneration. v024 unchanged.
+
+## Mandatory Kling reference preflight
+
+Before EVERY generation, wait for ALL references to finish uploading; verify every loaded thumbnail visually, its filename and intended slot/order. File chooser success alone is not upload completion. Never click Generate while any reference remains unresolved. User explicitly reinforced this after shot56 first attempt.
+
+## Shot56 retry v002
+
+Submitted same eight-second direction after visual/DOM verification of Image242 in First frame. See production/launch-explanation-kling-v002/receipt.json. Completed and retained: generated/kling-tests/launch-explanation-v002/launch-explanation-original-1080p.mp4, 193frames at24fps,1916x1080. Correct starter/characters retained; screen launch demonstration and blue moon visible. User accepts take2; defer starter polish for Harper/Taffy wide eyes and awkward gaze/head angles. Reuse exact saved production/launch-explanation-kling-v002/motion.prompt.txt after future starter correction. No regeneration now. Canonical shot56 records accepted take and polish note; v024 animatic unchanged.
+
+## Shot 56 animation trial (2026-12-04)
+
+One eight-second Kling 4.0 take retained in generated/kling-tests/launch-explanation-v001/. Screen launch animation is present but characters and room were replaced, making it unusable. Possible starter upload/submission race: verify fully loaded thumbnail before any retry. See production/launch-explanation-kling-v001/receipt.json. Not integrated; no automatic retry. User approved v024 cabin vibration and heat effects; v024 remains current.
+
+## Launch effects preview v024 (2026-12-04)
+
+User accepts later-entry direction; requests stronger cabin shake and blast/heat blur. v024 adds short jolt/vibration to shot67 and localized exhaust/terrain refraction fading over first1.5seconds of exterior. Same timing and12-frame dissolve,5602frames/24fps. Original takes intact. Reproducible720p preview via production/render_launch_effects.py; processed sources generated/substrates/launch-effects-v001/. Not a native EffectCraft project; treatment pending review before final finishing. Player http://127.0.0.1:8796/?frame=5370 . No new generation or cleanup. See production/story-stills-v024/effects-notes.md.
+
+## Later-entry outro test v023 (2026-12-04)
+
+User requested edit test before any new generation. Ascent source48–193 at normal speed,12-frame dissolve centered at5457 using real source handles. Picture extended14frames to5602exclusive (3:53.417); music timing unchanged. Full68-shot render verified. Player http://127.0.0.1:8796/?frame=5317 cues restart through outro. Notes copied forward. See production/story-stills-v023/outro-edit-notes.md. No speed ramp/blur or additional generation. Future alternative of mid-emergence starter/longer take remains discussion only. Await review; no cleanup during playback.
+
+## Cinematic pod ascent ready for review (2026-12-04)
+
+User approvedv022 wider cabin acting and requested outro generation. One8-second1080p16:9 Kling4.0 Omni reference take submitted,120credits. References292 opening,295 pod geometry,296 upper-atmosphere terrain. Direction: immediate dusty liftoff, loose rising camera falls behind accelerating pod, curved moon horizon and space reveal, living wide tail. See production/pod-ascent-kling-v001/ for exact prompt/receipt. Original retained: generated/kling-tests/pod-ascent-v001/pod-ascent-original-1080p.mp4 (193frames/24fps). Await user review before integrating into131-frame L16-E10 slot; proposed12-frame dissolve remains unimplemented. v022 still current.
+
+## Wider cabin acting v022 (2026-12-04)
+
+Rendered full68 shots,5588frames/24fps. Shutdown now source36–142,106frames (24frames recovered from following historian still). Restart lit still replaced by source144–236,92frames; launch source236–284,48frames. Together restart/settling/launch read as a continuous140-frame passage, independently editable selections. Existing dark close-ups remain. Final ascent unchanged. Player http://127.0.0.1:8796/?frame=4774 ; existing notes copied forward with provenance. See production/story-stills-v022/cabin-edit-notes.md and timing-adjustment.json (shotplan --merge). Pending user review; no new Kling, grading, shake or cleanup.
+
+## Cabin motion animatic v021 (2026-12-04)
+
+User approved316 take1. Full68-shot preview rebuilt,5588frames/24fps (3:52.833), song audio and still cutaways retained. Source selections: L16-E02 source0–48 retimed to66frames; L16-E04 source60–142 normal speed; L16-E10A source264–312 normal speed. Timeline boundaries unchanged. Player http://127.0.0.1:8796/?frame=4684 starts at departure; existing notes copied forward. See production/story-stills-v021/cabin-edit-notes.md. EffectCraft finishing: selectively deepen darks while preserving faces/highlights, then recover; modest extra launch shake. Not baked into preview. Awaiting timing review, no new Kling requests or cleanup.
+
+## Cabin performance test ready for review (2026-12-04)
+
+User approved one15-second Kling4.0 Keyframes test from Image316: powered anticipation → shutdown/worry → restored power/relief → launch/bracing. Locked camera,1080p,225credits. No endframe. Exact motion prompt and receipt: production/cabin-performance-kling-v001/. Original retained at generated/kling-tests/cabin-performance-v001/cabin-performance-original-1080p.mp4 (361frames/24fps). Awaiting user review; v020 and frame boundaries unchanged. No additional take authorized.
+
 ## Motion preparation checkpoint (2026-12-04)
 
 v020 remains current:68 shots,5588frames/24fps. All notes, prompts and stills through317 checkpointed for motion production. See production/KLING-PRODUCTION-ORDER.md for proposed hybrid order: cabin feasibility experiment then chronological connected groups. No Kling submissions authorized in this discussion. Early Harper reaction insert still outstanding. Media archive excludes assembled previews/caches; regenerate v020 from retained snapshot.

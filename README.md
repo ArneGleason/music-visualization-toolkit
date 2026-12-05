@@ -4,7 +4,7 @@
 
 | Project | Checkpoint |
 | --- | --- |
-| [Open Up the Secret Room](projects/open-up-the-secret-room/CONTINUE-HERE.md) | Revised full animatic v020:68 shots,3:52.83; living exploration/flyer insert, circular lift, cabin and launch revisions. Notes player localhost:8796; pending review. Next image318. Public checkpoint through317; release secret-room-20261204-motion-ready-v001. |
+| [Open Up the Secret Room](projects/open-up-the-secret-room/CONTINUE-HERE.md) | Full animatic v026: 68 shots, 3:53.42; approved revised launch explanation and walk-and-talk integrated with Council halt and cabin/launch motion. Review player localhost:8796. Next image 320. |
 
 See [project workflow](docs/PROJECT_WORKFLOW.md) for handoff and retention.
 

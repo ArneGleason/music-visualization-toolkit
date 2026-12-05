@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "fps": 24,
   "frameIndexBase": 0,
-  "endFrameExclusive": 5588,
-  "status": "Full-song revised stills and retained motion, pending v020 review",
-  "totalFrames": 5588,
+  "endFrameExclusive": 5602,
+  "status": "v023 later-entry outro experiment pending review",
+  "totalFrames": 5602,
   "shots": [
     {
       "id": "S01-SH01",
@@ -1877,15 +1877,15 @@
       "startAnchor": "line-049:start",
       "title": "The historian explains the launch",
       "description": "Historian explains: screen begins with pod deep in a vertical shaft, ground near top. Animation follows launch upward, then reveals space and the blue destination moon. Actual craft reveal waits for next lyric.",
-      "reviewDirection": "Historian explains: screen begins with pod deep in a vertical shaft, ground near top. Animation follows launch upward, then reveals space and the blue destination moon. Actual craft reveal waits for next lyric.",
-      "animaticTreatment": "static_hold",
+      "reviewDirection": "Historian illustrates the pod rising through the shaft and toward the blue moon.",
+      "animaticTreatment": "video",
       "starterApproval": true,
-      "status": "approved_starter_awaiting_next_render",
+      "status": "approved_motion_provisional_edit",
       "actionTimes": [
         {
           "startFrame": 4558,
           "endFrameExclusive": 4683,
-          "text": "Historian explains: screen begins with pod deep in a vertical shaft, ground near top. Animation follows launch upward, then reveals space and the blue destination moon. Actual craft reveal waits for next lyric."
+          "text": "Historian illustrates the pod rising through the shaft and toward the blue moon."
         }
       ],
       "storyCard": false,
@@ -1904,8 +1904,19 @@
         "end": "112.3.23",
         "grid": "generated/beatmap.json"
       },
-      "starterImage": "generated/storyboard/launch-explanation-v002/image-242.png",
-      "imageLabel": "Image 242"
+      "starterImage": "generated/storyboard/launch-explanation-v003/image-319.png",
+      "imageLabel": "Image 319 \u00b7 Kling take3",
+      "acceptedMotionTake": "generated/kling-tests/launch-explanation-v003/launch-explanation-original-1080p.mp4",
+      "motionPrompt": "production/launch-explanation-kling-v003/motion.prompt.txt",
+      "deferredPolishNote": "Resolved by approved Image319 and take3 with all three identity references. User watched repeatedly and approves.",
+      "videoSource": "generated/kling-tests/launch-explanation-v003/launch-explanation-original-1080p.mp4",
+      "videoEdit": {
+        "sourceInFrame": 18,
+        "sourceFrames": 125,
+        "reverse": false
+      },
+      "motionApproval": true,
+      "editNote": "v026 approved take3 source18\u2013143 normal speed; same musical boundaries."
     },
     {
       "id": "L16-E01",
@@ -1913,19 +1924,19 @@
       "startAnchor": "line-050:start",
       "title": "Toward departure",
       "description": "Historian leads pair toward distant launch entrance and separate console. Cut directly to them seated inside the pod; no boarding detail or view back toward historian.",
-      "reviewDirection": "Historian leads pair toward distant launch entrance and separate console. Cut directly to them seated inside the pod; no boarding detail or view back toward historian.",
+      "reviewDirection": "Taffy asks eagerly; the historian answers and indicates the launch bay as Harper listens.",
       "cameraDirection": "Wide rear three-quarter view down the hall toward distant launch entrance.",
       "cutRationale": "New scene and large spatial reveal after the close diagram.",
       "lyricIntent": "Open up the secret room",
       "storyCard": false,
       "starterApproval": true,
-      "status": "approved_starter_awaiting_next_render",
-      "animaticTreatment": "static_hold",
+      "status": "approved_motion_provisional_edit",
+      "animaticTreatment": "video",
       "actionTimes": [
         {
           "startFrame": 4683,
           "endFrameExclusive": 4774,
-          "text": "Historian leads pair toward distant launch entrance and separate console. Cut directly to them seated inside the pod; no boarding detail or view back toward historian."
+          "text": "Taffy asks eagerly; the historian answers and indicates the launch bay as Harper listens."
         }
       ],
       "promptLock": "TA REMAINDER LOCK v036: Realistic illustrated cinematic desert-colony caper; dimensional natural faces and material detail, not Disney or photoreal live action. Approved direct character references govern identity; Harper retains her established short hair and outfit; Taffy is portly with full cheeks and large rounded ears. Humanoid hands have four fingers plus one thumb and natural wrists. Scrapper is kind beaked ant alien with four arms, two bare clawed legs, metallic-knit sleeveless top, separate teal wrap and canvas powered-tool belt. Private guards wear cream uniforms and cobalt armor. Ship is the approved broad ivory/teal Harrier motorhome, stubby wings, one fin, four side vector nozzles, fixed recessed forward nose radar and missing machinery covers. No external radar dish or pre-Harrier twin engine pods. Clean landscape16:9 single starter frame, no titles, borders, rulers, readable Earth text or montage. Depict the setup just before action; all necessary visible participants and props already present, no duplicated characters or future outcomes prematurely enacted. END LOCK.",
@@ -1951,7 +1962,18 @@
         "note": "Retained asset; staging superseded by Image244 simplification."
       },
       "starterImage": "generated/storyboard/toward-departure-v002/image-280.png",
-      "imageLabel": "Image 280"
+      "imageLabel": "Image 280 \u00b7 Kling motion",
+      "videoSource": "generated/kling-tests/toward-departure-v004/toward-departure-original-1080p.mp4",
+      "videoEdit": {
+        "sourceInFrame": 24,
+        "sourceFrames": 91,
+        "reverse": false
+      },
+      "motionApproval": true,
+      "editNote": "v026 take4 source24\u2013115 normal speed; same musical boundaries.",
+      "motionReview": "User approves take4; restrained head movement and separate arms accepted.",
+      "acceptedMotionTake": "generated/kling-tests/toward-departure-v004/toward-departure-original-1080p.mp4",
+      "motionPrompt": "production/toward-departure-kling-v004/motion.prompt.txt"
     },
     {
       "id": "L16-E02",
@@ -1959,19 +1981,19 @@
       "startAnchor": "line-051:start",
       "title": "Inside the pod \u2014 ready for departure",
       "description": "Cut from hallway approach to Harper and Taffy already seated inside the updated pod. Hatch closed, panels active, restrained hopeful anticipation. Historian stays outside and out of view. Next cut: Council issues stop order.",
-      "reviewDirection": "Seated inside with hatch closed and panels active. Harper and Taffy wait hopefully for departure; historian remains outside.",
+      "reviewDirection": "Quiet hopeful anticipation before the shutdown; first48 source frames stretched to66 edit frames.",
       "cameraDirection": "Interior medium-wide from the empty-cradle side. No historian or view through an open entrance.",
       "cutRationale": "Cut inside the pod; reverse direction and intimate enclosure.",
       "lyricIntent": "Till you make your ways aways",
       "storyCard": false,
       "starterApproval": true,
-      "status": "approved_starter_awaiting_next_render",
-      "animaticTreatment": "static_hold",
+      "status": "approved_motion_provisional_edit",
+      "animaticTreatment": "video",
       "actionTimes": [
         {
           "startFrame": 4774,
           "endFrameExclusive": 4840,
-          "text": "Cut from hallway approach to Harper and Taffy already seated inside the updated pod. Hatch closed, panels active, restrained hopeful anticipation. Historian stays outside and out of view. Next cut: Council issues stop order."
+          "text": "Quiet hopeful anticipation before the shutdown; first48 source frames stretched to66 edit frames."
         }
       ],
       "promptLock": "TA REMAINDER LOCK v036: Realistic illustrated cinematic desert-colony caper; dimensional natural faces and material detail, not Disney or photoreal live action. Approved direct character references govern identity; Harper retains her established short hair and outfit; Taffy is portly with full cheeks and large rounded ears. Humanoid hands have four fingers plus one thumb and natural wrists. Scrapper is kind beaked ant alien with four arms, two bare clawed legs, metallic-knit sleeveless top, separate teal wrap and canvas powered-tool belt. Private guards wear cream uniforms and cobalt armor. Ship is the approved broad ivory/teal Harrier motorhome, stubby wings, one fin, four side vector nozzles, fixed recessed forward nose radar and missing machinery covers. No external radar dish or pre-Harrier twin engine pods. Clean landscape16:9 single starter frame, no titles, borders, rulers, readable Earth text or montage. Depict the setup just before action; all necessary visible participants and props already present, no duplicated characters or future outcomes prematurely enacted. END LOCK.",
@@ -1998,15 +2020,24 @@
       "continuityRevision": "sealed-cabin-independent-historian-v001",
       "continuityNote": "User approved293 replacement for244. Matches290 interior and scale.",
       "starterImage": "generated/storyboard/pod-initial-interior-v003/image-316.png",
-      "imageLabel": "Image 316",
+      "imageLabel": "Image316 \u00b7 Kling take1",
       "continuousTakePlan": {
         "group": "cabin-316",
         "starterImage": "generated/storyboard/pod-initial-interior-v003/image-316.png",
         "direction": "One forward take: settled powered cabin, lights/screen dim, worried reaction, pause, lights return, pair look upward and brace for launch. Select separate passages around Council/historian/close-up cuts.",
         "launchReference": "generated/storyboard/pod-launch-reference-v001/image-317.png",
         "launchReferenceStatus": "approved reference; selected shot66 animatic still and fallback starter",
-        "status": "creative plan only; duration/lead handles and frame allocations to plan before generation; no Kling submitted"
-      }
+        "status": "User approved performance; v021 provisional source selections around retained still cutaways.",
+        "experiment": "production/cabin-performance-kling-v001/receipt.json"
+      },
+      "videoSource": "generated/kling-tests/cabin-performance-v001/cabin-performance-original-1080p.mp4",
+      "videoEdit": {
+        "sourceInFrame": 0,
+        "sourceFrames": 48,
+        "reverse": false
+      },
+      "motionApproval": true,
+      "editNote": "Quiet hopeful anticipation before the shutdown; first48 source frames stretched to66 edit frames. Provisional v021 selection; musical boundaries unchanged."
     },
     {
       "id": "L16-E03",
@@ -2014,19 +2045,19 @@
       "startAnchor": "line-052:start",
       "title": "The Council stops the launch",
       "description": "A launch alert draws attention. Stability gives a clear stop gesture and presses the control; Expression witnesses. The order is unmistakably from the Council.",
-      "reviewDirection": "A launch alert draws attention. Stability gives a clear stop gesture and presses the control; Expression witnesses. The order is unmistakably from the Council.",
+      "reviewDirection": "Launch alert draws their attention; Stability raises his hand and presses the halt control.",
       "cameraDirection": "Tight Council two-shot: Stability foreground, Expression behind at a different depth; controls low in frame.",
       "cutRationale": "Different room, different figures, close framing; impending escape is interrupted.",
       "lyricIntent": "You make a great escape",
       "storyCard": false,
       "starterApproval": true,
-      "status": "approved_starter_awaiting_next_render",
-      "animaticTreatment": "static_hold",
+      "status": "approved_motion_and_edit",
+      "animaticTreatment": "video",
       "actionTimes": [
         {
           "startFrame": 4840,
           "endFrameExclusive": 4903,
-          "text": "A launch alert draws attention. Stability gives a clear stop gesture and presses the control; Expression witnesses. The order is unmistakably from the Council."
+          "text": "Launch alert draws their attention; Stability raises his hand and presses the halt control."
         }
       ],
       "promptLock": "TA REMAINDER LOCK v036: Realistic illustrated cinematic desert-colony caper; dimensional natural faces and material detail, not Disney or photoreal live action. Approved direct character references govern identity; Harper retains her established short hair and outfit; Taffy is portly with full cheeks and large rounded ears. Humanoid hands have four fingers plus one thumb and natural wrists. Scrapper is kind beaked ant alien with four arms, two bare clawed legs, metallic-knit sleeveless top, separate teal wrap and canvas powered-tool belt. Private guards wear cream uniforms and cobalt armor. Ship is the approved broad ivory/teal Harrier motorhome, stubby wings, one fin, four side vector nozzles, fixed recessed forward nose radar and missing machinery covers. No external radar dish or pre-Harrier twin engine pods. Clean landscape16:9 single starter frame, no titles, borders, rulers, readable Earth text or montage. Depict the setup just before action; all necessary visible participants and props already present, no duplicated characters or future outcomes prematurely enacted. END LOCK.",
@@ -2046,42 +2077,50 @@
       },
       "storyPlanApproval": true,
       "starterImage": "generated/storyboard/council-launch-stop-v003/image-247.png",
-      "imageLabel": "Image 247"
+      "imageLabel": "Image 247 \u00b7 Kling motion",
+      "videoSource": "generated/kling-tests/council-halt-v001/council-halt-original-1080p.mp4",
+      "videoEdit": {
+        "sourceInFrame": 60,
+        "sourceFrames": 63,
+        "reverse": false
+      },
+      "motionApproval": true,
+      "editNote": "v025 source frames 60\u2013123 exclusive at24fps, normal speed. Original retained; musical boundaries unchanged."
     },
     {
       "id": "L16-E04",
       "sceneId": "L16",
-      "startAnchor": "line-053:start",
+      "startAnchor": "117.3.416",
       "title": "Cabin shutdown",
       "description": "Start from approved Image290 at its subdued normal cabin light level. Lights and displays fade during the shot as Harper and Taffy react to shutdown; preserve enough residual light to read their faces.",
-      "reviewDirection": "SAME CABIN TAKE: lights and display dim; both look worried. Lit still is a placeholder for the shutdown performance.",
+      "reviewDirection": "Watch the screen and cabin light fade; their anticipation gives way to worried searching.",
       "cameraDirection": "Interior two-shot, tighter than boarding; all illumination comes from within the sealed cabin.",
       "cutRationale": "Return to cabin at a closer scale and side angle, not a repeat of boarding.",
       "lyricIntent": "We\u2019re still here, here on the moon",
       "storyCard": false,
       "starterApproval": true,
-      "status": "approved_starter_awaiting_next_render",
-      "animaticTreatment": "static_hold",
+      "status": "approved_motion_provisional_edit",
+      "animaticTreatment": "video",
       "actionTimes": [
         {
           "startFrame": 4903,
-          "endFrameExclusive": 4985,
-          "text": "Cabin lights and panels fade out. Harper and Taffy react to the unexpected shutdown."
+          "endFrameExclusive": 5009,
+          "text": "Watch the screen and cabin light fade; their anticipation gives way to worried searching."
         }
       ],
       "promptLock": "TA REMAINDER LOCK v036: Realistic illustrated cinematic desert-colony caper; dimensional natural faces and material detail, not Disney or photoreal live action. Approved direct character references govern identity; Harper retains her established short hair and outfit; Taffy is portly with full cheeks and large rounded ears. Humanoid hands have four fingers plus one thumb and natural wrists. Scrapper is kind beaked ant alien with four arms, two bare clawed legs, metallic-knit sleeveless top, separate teal wrap and canvas powered-tool belt. Private guards wear cream uniforms and cobalt armor. Ship is the approved broad ivory/teal Harrier motorhome, stubby wings, one fin, four side vector nozzles, fixed recessed forward nose radar and missing machinery covers. No external radar dish or pre-Harrier twin engine pods. Clean landscape16:9 single starter frame, no titles, borders, rulers, readable Earth text or montage. Depict the setup just before action; all necessary visible participants and props already present, no duplicated characters or future outcomes prematurely enacted. END LOCK.",
-      "batch": "ending-sacrifice-plan-v001",
+      "batch": "cabin-motion-v022",
       "startFrame": 4903,
-      "endFrameExclusive": 4985,
-      "frames": 82,
+      "endFrameExclusive": 5009,
+      "frames": 106,
       "startSeconds": 204.29166666666666,
-      "endSeconds": 207.70833333333334,
+      "endSeconds": 208.70833333333334,
       "start": "117.3.416",
-      "end": "119.3.43",
-      "seconds": 3.4166666666666665,
+      "end": "120.1.258",
+      "seconds": 4.416666666666667,
       "boundaryBasis": {
-        "start": "line-053:start",
-        "end": "119.3.43",
+        "start": "117.3.416",
+        "end": "120.1.258",
         "grid": "generated/beatmap.json"
       },
       "storyPlanApproval": true,
@@ -2093,24 +2132,33 @@
       "continuityRevision": "sealed-cabin-independent-historian-v001",
       "continuityNote": "User approves282 on 2026-11-29 and clarifies that its lighting is normal cabin illumination, not the completed blackout. Functional hatch and smaller passenger scale accepted. No replacement of approved initial Image244 requested.",
       "starterImage": "generated/storyboard/pod-initial-interior-v003/image-316.png",
-      "imageLabel": "Image 316",
+      "imageLabel": "Image316 \u00b7 Kling take1",
       "continuousTakePlan": {
         "group": "cabin-316",
         "starterImage": "generated/storyboard/pod-initial-interior-v003/image-316.png",
         "direction": "One forward take: settled powered cabin, lights/screen dim, worried reaction, pause, lights return, pair look upward and brace for launch. Select separate passages around Council/historian/close-up cuts.",
         "launchReference": "generated/storyboard/pod-launch-reference-v001/image-317.png",
         "launchReferenceStatus": "approved reference; selected shot66 animatic still and fallback starter",
-        "status": "creative plan only; duration/lead handles and frame allocations to plan before generation; no Kling submitted"
+        "status": "User approved performance; v021 provisional source selections around retained still cutaways.",
+        "experiment": "production/cabin-performance-kling-v001/receipt.json"
       },
       "previousStill": {
         "imageLabel": "Image 290",
         "starterImage": "generated/storyboard/pod-scale-and-overhead-v001/image-290.png"
-      }
+      },
+      "videoSource": "generated/kling-tests/cabin-performance-v001/cabin-performance-original-1080p.mp4",
+      "videoEdit": {
+        "sourceInFrame": 36,
+        "sourceFrames": 106,
+        "reverse": false
+      },
+      "motionApproval": true,
+      "editNote": "v022 wider action selection at normal speed. Watch the screen and cabin light fade; their anticipation gives way to worried searching."
     },
     {
       "id": "L16-E05",
       "sceneId": "L16",
-      "startAnchor": "line-053:end",
+      "startAnchor": "120.1.258",
       "title": "The order reaches the historian",
       "description": "At a separate console away from the launch tube, the historian receives the Council shutdown order. No pod opening or passengers visible.",
       "reviewDirection": "Council stop order reaches the historian. He studies it, then hesitates.",
@@ -2123,23 +2171,23 @@
       "animaticTreatment": "static_hold",
       "actionTimes": [
         {
-          "startFrame": 4985,
+          "startFrame": 5009,
           "endFrameExclusive": 5060,
           "text": "Council stop order reaches the historian. He studies it, then hesitates."
         }
       ],
       "promptLock": "TA REMAINDER LOCK v036: Realistic illustrated cinematic desert-colony caper; dimensional natural faces and material detail, not Disney or photoreal live action. Approved direct character references govern identity; Harper retains her established short hair and outfit; Taffy is portly with full cheeks and large rounded ears. Humanoid hands have four fingers plus one thumb and natural wrists. Scrapper is kind beaked ant alien with four arms, two bare clawed legs, metallic-knit sleeveless top, separate teal wrap and canvas powered-tool belt. Private guards wear cream uniforms and cobalt armor. Ship is the approved broad ivory/teal Harrier motorhome, stubby wings, one fin, four side vector nozzles, fixed recessed forward nose radar and missing machinery covers. No external radar dish or pre-Harrier twin engine pods. Clean landscape16:9 single starter frame, no titles, borders, rulers, readable Earth text or montage. Depict the setup just before action; all necessary visible participants and props already present, no duplicated characters or future outcomes prematurely enacted. END LOCK.",
-      "batch": "ending-sacrifice-plan-v001",
-      "startFrame": 4985,
+      "batch": "cabin-motion-v022",
+      "startFrame": 5009,
       "endFrameExclusive": 5060,
-      "frames": 75,
-      "startSeconds": 207.70833333333334,
+      "frames": 51,
+      "startSeconds": 208.70833333333334,
       "endSeconds": 210.83333333333334,
-      "start": "119.3.43",
+      "start": "120.1.258",
       "end": "121.1.918",
-      "seconds": 3.125,
+      "seconds": 2.125,
       "boundaryBasis": {
-        "start": "line-053:end",
+        "start": "120.1.258",
         "end": "121.1.918",
         "grid": "generated/beatmap.json"
       },
@@ -2353,22 +2401,22 @@
     {
       "id": "L16-E09",
       "sceneId": "L16",
-      "startAnchor": "line-057:start",
-      "title": "Unexpected restart \u2014 Harper relieved",
+      "startAnchor": "127.1.265",
+      "title": "Power returns \u2014 relief and settling back",
       "description": "Lights and panels return. Harper notices, her worry changing to relief and cautious hope. Still shows the intended lit endpoint.",
-      "reviewDirection": "Lights and panels return. Harper notices, her worry changing to relief and cautious hope. Still shows the intended lit endpoint.",
+      "reviewDirection": "The cabin is still dim, then lights and display return. They notice, recover hope and begin settling back.",
       "cameraDirection": "Interior medium two-shot that shows the return of cabin illumination. No hatch-closing action or exterior view of passengers.",
       "cutRationale": "Large spatial change after hand detail; vertical movement replaces intimate acting.",
       "lyricIntent": "Open up the secret room",
       "storyCard": false,
       "starterApproval": false,
-      "status": "still_selected_for_animatic_review_not_motion_approved",
-      "animaticTreatment": "static_hold",
+      "status": "approved_motion_provisional_edit",
+      "animaticTreatment": "video",
       "actionTimes": [
         {
           "startFrame": 5317,
           "endFrameExclusive": 5409,
-          "text": "Lights and panels return. Harper notices, her worry changing to relief and cautious hope. Still shows the intended lit endpoint."
+          "text": "The cabin is still dim, then lights and display return. They notice, recover hope and begin settling back."
         }
       ],
       "promptLock": "TA REMAINDER LOCK v036: Realistic illustrated cinematic desert-colony caper; dimensional natural faces and material detail, not Disney or photoreal live action. Approved direct character references govern identity; Harper retains her established short hair and outfit; Taffy is portly with full cheeks and large rounded ears. Humanoid hands have four fingers plus one thumb and natural wrists. Scrapper is kind beaked ant alien with four arms, two bare clawed legs, metallic-knit sleeveless top, separate teal wrap and canvas powered-tool belt. Private guards wear cream uniforms and cobalt armor. Ship is the approved broad ivory/teal Harrier motorhome, stubby wings, one fin, four side vector nozzles, fixed recessed forward nose radar and missing machinery covers. No external radar dish or pre-Harrier twin engine pods. Clean landscape16:9 single starter frame, no titles, borders, rulers, readable Earth text or montage. Depict the setup just before action; all necessary visible participants and props already present, no duplicated characters or future outcomes prematurely enacted. END LOCK.",
@@ -2382,8 +2430,8 @@
       "end": "129.1.630",
       "seconds": 3.8333333333333335,
       "boundaryBasis": {
-        "start": "line-057:start",
-        "end": "line-057:end",
+        "start": "127.1.265",
+        "end": "129.1.630",
         "grid": "generated/beatmap.json"
       },
       "storyPlanApproval": true,
@@ -2407,20 +2455,32 @@
         "status": "Plan only; no Kling submitted; exact starter approval required."
       },
       "starterImage": "generated/storyboard/harper-restart-reverse-v001/image-291.png",
-      "imageLabel": "Image 291"
+      "imageLabel": "Image316 \u00b7 Kling take1",
+      "previousStillReference": {
+        "imageLabel": "Image 291",
+        "path": "generated/storyboard/harper-restart-reverse-v001/image-291.png"
+      },
+      "videoSource": "generated/kling-tests/cabin-performance-v001/cabin-performance-original-1080p.mp4",
+      "videoEdit": {
+        "sourceInFrame": 144,
+        "sourceFrames": 92,
+        "reverse": false
+      },
+      "motionApproval": true,
+      "editNote": "v022 wider action selection at normal speed. The cabin is still dim, then lights and display return. They notice, recover hope and begin settling back."
     },
     {
       "id": "L16-E10A",
       "sceneId": "L16",
-      "startAnchor": "line-057:end",
+      "startAnchor": "129.1.630",
       "title": "Launch reaction",
       "description": "In the same Image244 seating arrangement and closed cabin, Harper and Taffy react to acceleration. Keep the established interior angle or a close-up.",
       "cameraDirection": "High camera inside pod looking steeply down on both occupied seats; no monitor overlay.",
       "lyricIntent": "Musical ending \u2014 first acceleration",
       "storyCard": false,
       "starterApproval": true,
-      "animaticTreatment": "static_hold",
-      "status": "approved_starter_awaiting_next_render",
+      "animaticTreatment": "video",
+      "status": "approved_motion_provisional_edit",
       "storyPlanApproval": true,
       "promptLock": "TA REMAINDER LOCK v036: Realistic illustrated cinematic desert-colony caper; dimensional natural faces and material detail, not Disney or photoreal live action. Approved direct character references govern identity; Harper retains her established short hair and outfit; Taffy is portly with full cheeks and large rounded ears. Humanoid hands have four fingers plus one thumb and natural wrists. Scrapper is kind beaked ant alien with four arms, two bare clawed legs, metallic-knit sleeveless top, separate teal wrap and canvas powered-tool belt. Private guards wear cream uniforms and cobalt armor. Ship is the approved broad ivory/teal Harrier motorhome, stubby wings, one fin, four side vector nozzles, fixed recessed forward nose radar and missing machinery covers. No external radar dish or pre-Harrier twin engine pods. Clean landscape16:9 single starter frame, no titles, borders, rulers, readable Earth text or montage. Depict the setup just before action; all necessary visible participants and props already present, no duplicated characters or future outcomes prematurely enacted. END LOCK.",
       "batch": "launch-finish-timing-v001",
@@ -2433,18 +2493,18 @@
       "end": "130.2.27",
       "seconds": 2.0,
       "boundaryBasis": {
-        "start": "line-057:end",
-        "end": "130.2.0",
+        "start": "129.1.630",
+        "end": "130.2.27",
         "grid": "generated/beatmap.json"
       },
       "actionTimes": [
         {
           "startFrame": 5409,
           "endFrameExclusive": 5457,
-          "text": "From overhead, both passengers brace as the pod accelerates."
+          "text": "Launch takes hold: added short jolt and cabin vibration as they settle back and brace."
         }
       ],
-      "reviewDirection": "Lights restored: both grip their seats, look upward and brace as acceleration begins.317 is fallback starter/reference for continuous316 take.",
+      "reviewDirection": "Launch takes hold: added short jolt and cabin vibration as they settle back and brace.",
       "previousStarterReference": {
         "path": "generated/storyboard/pod-launch-interior-v005/image-265.png",
         "imageLabel": "Image 265",
@@ -2453,50 +2513,62 @@
       "continuityRevision": "sealed-cabin-independent-historian-v001",
       "continuityNote": "Use Image244 camera and seating throughout the interior sequence; hatch closed before Council interruption. Omit boarding and exterior tube views; a hallway segue may precede the interior. Historian works at a separate console away from the tube with no direct view of passengers. Exterior is a spherical pod with compact advanced propulsion. Retain existing frame timings.",
       "starterImage": "generated/storyboard/pod-launch-reference-v001/image-317.png",
-      "imageLabel": "Image 317",
+      "imageLabel": "Image316 \u00b7 Kling take1",
       "continuousTakePlan": {
         "group": "cabin-316",
         "starterImage": "generated/storyboard/pod-initial-interior-v003/image-316.png",
         "direction": "One forward take: settled powered cabin, lights/screen dim, worried reaction, pause, lights return, pair look upward and brace for launch. Select separate passages around Council/historian/close-up cuts.",
         "launchReference": "generated/storyboard/pod-launch-reference-v001/image-317.png",
         "launchReferenceStatus": "approved; selected animatic still and fallback launch starter",
-        "status": "creative plan only; duration/lead handles and frame allocations to plan before generation; no Kling submitted"
-      }
+        "status": "User approved performance; v021 provisional source selections around retained still cutaways.",
+        "experiment": "production/cabin-performance-kling-v001/receipt.json"
+      },
+      "videoSource": "generated/substrates/launch-effects-v001/cabin-shake.mp4",
+      "videoEdit": {
+        "sourceInFrame": 236,
+        "sourceFrames": 48,
+        "reverse": false
+      },
+      "motionApproval": true,
+      "editNote": "v022 wider action selection at normal speed. Continue their movement back into the seats, looking upward and bracing as launch takes hold. v024 effects preview: Launch jolt/vibration with animated overscan; source acting preserved.",
+      "originalVideoSource": "generated/kling-tests/cabin-performance-v001/cabin-performance-original-1080p.mp4",
+      "effectsRecipe": "production/render_launch_effects.py",
+      "effectsApproval": false
     },
     {
       "id": "L16-E10",
       "sceneId": "L16",
-      "startAnchor": "130.2.0",
+      "startAnchor": "130.2.27",
       "title": "Off-world \u2014 continuous ascent tracking shot",
       "description": "From approved Image292, track the spherical pod as it rapidly ascends and accelerates. The crater launch site and moon landscape recede beneath it. Stay with one continuous camera move through the exterior ending; omit separate high-altitude flyby and explicit arrival or journey to destination moon.",
-      "reviewDirection": "Track the pod rapidly upward as it accelerates; the crater and moon landscape fall away below.",
+      "reviewDirection": "Enter mid-ascent through exhaust heat distortion; distortion clears as the moon horizon opens up.",
       "cameraDirection": "Track upward alongside the accelerating pod; keep craft readable while launch terrain falls away below.",
       "cutRationale": "Different environment and enormous scale; hold one continuous departure rather than several similar flight cuts.",
       "lyricIntent": "Musical ending",
       "storyCard": false,
       "starterApproval": true,
-      "status": "approved_starter_awaiting_next_render",
-      "animaticTreatment": "static_hold",
+      "status": "motion_edit_experiment_pending_review",
+      "animaticTreatment": "video",
       "actionTimes": [
         {
           "startFrame": 5457,
-          "endFrameExclusive": 5588,
-          "text": "Track the pod rapidly upward as it accelerates; the crater and moon landscape fall away below."
+          "endFrameExclusive": 5602,
+          "text": "Enter mid-ascent through exhaust heat distortion; distortion clears as the moon horizon opens up."
         }
       ],
       "promptLock": "TA REMAINDER LOCK v036: Realistic illustrated cinematic desert-colony caper; dimensional natural faces and material detail, not Disney or photoreal live action. Approved direct character references govern identity; Harper retains her established short hair and outfit; Taffy is portly with full cheeks and large rounded ears. Humanoid hands have four fingers plus one thumb and natural wrists. Scrapper is kind beaked ant alien with four arms, two bare clawed legs, metallic-knit sleeveless top, separate teal wrap and canvas powered-tool belt. Private guards wear cream uniforms and cobalt armor. Ship is the approved broad ivory/teal Harrier motorhome, stubby wings, one fin, four side vector nozzles, fixed recessed forward nose radar and missing machinery covers. No external radar dish or pre-Harrier twin engine pods. Clean landscape16:9 single starter frame, no titles, borders, rulers, readable Earth text or montage. Depict the setup just before action; all necessary visible participants and props already present, no duplicated characters or future outcomes prematurely enacted. END LOCK.",
-      "batch": "launch-finish-timing-v001",
+      "batch": "pod-later-entry-v023",
       "startFrame": 5457,
-      "endFrameExclusive": 5588,
-      "frames": 131,
+      "endFrameExclusive": 5602,
+      "frames": 145,
       "startSeconds": 227.375,
-      "endSeconds": 232.83333333333334,
+      "endSeconds": 233.41666666666666,
       "start": "130.2.27",
-      "end": "133.1.935",
-      "seconds": 5.458333333333333,
+      "end": "133.3.242",
+      "seconds": 6.041666666666667,
       "boundaryBasis": {
-        "start": "130.2.0",
-        "end": "133.1.935",
+        "start": "130.2.27",
+        "end": "133.3.242",
         "grid": "generated/beatmap.json"
       },
       "storyPlanApproval": true,
@@ -2510,7 +2582,23 @@
         }
       ],
       "starterImage": "generated/storyboard/pod-surface-launch-v001/image-292.png",
-      "imageLabel": "Image 292"
+      "imageLabel": "Image292 \u00b7 Kling ascent take1",
+      "videoSource": "generated/substrates/launch-effects-v001/pod-heat.mp4",
+      "videoEdit": {
+        "sourceInFrame": 48,
+        "sourceFrames": 145,
+        "reverse": false
+      },
+      "transitionIn": {
+        "type": "dissolve",
+        "frames": 12,
+        "alignment": "center"
+      },
+      "motionApproval": false,
+      "editNote": "v023 later-entry test: source48\u2013193, normal speed.12-frame centered dissolve;14-frame picture extension beyond prior ending. No speed ramp, blur or new generation. v024 effects preview: Localized refractive heat ripple and softness below pod, fading during climb; rigid pod kept sharp.",
+      "originalVideoSource": "generated/kling-tests/pod-ascent-v001/pod-ascent-original-1080p.mp4",
+      "effectsRecipe": "production/render_launch_effects.py",
+      "effectsApproval": false
     }
   ],
   "supersededShots": [

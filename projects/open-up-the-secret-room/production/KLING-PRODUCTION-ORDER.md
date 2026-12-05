@@ -13,3 +13,7 @@ Use a hybrid: one high-risk ending experiment, then mostly chronological product
 Current v020 shot numbering: shared cabin passages are58 (settled),60 (shutdown),67 (launch). Stable IDs L16-E02, L16-E04 and L16-E10A. Earlier discussion used57/59/66 before the flyer insert. Shot66 is now Harper's restart close-up.
 
 Outstanding still work: early shot3 Harper-led reaction insert. Current rendered shutdown uses lit316 as an acting placeholder. v020 is a pacing/reference edit, not a completed motion edit. No new Kling requests submitted at checkpoint.
+
+## First experiment authorized and submitted
+
+User approved one Image316 performance test on4December. Submitted15seconds,1080p,Kling4.0 Keyframes,225credits. The motion brief uses natural settling around shutdown, restored power and a final launch jolt. Source duration is independent of the musical edit: retain66,82,48 timeline frames and choose source in-points after review. Receipt and exact prompt: cabin-performance-kling-v001/. No further take or fallback generation authorized yet.

@@ -56,7 +56,12 @@ def main():
                 source=(BASE/s['videoSource']).resolve()
                 first=s['videoEdit']['sourceInFrame']
                 reverse='reverse,' if s['videoEdit'].get('reverse') else ''
-                decoder=subprocess.Popen(['ffmpeg','-v','error','-i',str(source),'-vf',f'trim=start_frame={first}:end_frame={first+s["frames"]},{reverse}setpts=PTS-STARTPTS,scale=1280:720,setsar=1','-frames:v',str(s['frames']),'-f','rawvideo','-pix_fmt','rgb24','pipe:1'],stdout=subprocess.PIPE)
+                source_count=s['videoEdit'].get('sourceFrames',s['frames'])
+                filters=f'trim=start_frame={first}:end_frame={first+source_count},{reverse}setpts=PTS-STARTPTS'
+                if source_count != s['frames']:
+                    filters+=f',setpts=PTS*{s["frames"]}/{source_count},fps={fps},tpad=stop_mode=clone:stop_duration=1'
+                filters+=',scale=1280:720,setsar=1'
+                decoder=subprocess.Popen(['ffmpeg','-v','error','-i',str(source),'-vf',filters,'-frames:v',str(s['frames']),'-f','rawvideo','-pix_fmt','rgb24','pipe:1'],stdout=subprocess.PIPE)
             elif s.get('starterImage'):
                 source=(BASE/s['starterImage']).resolve()
                 still=ImageOps.fit(Image.open(source).convert('RGB'),(1280,720))

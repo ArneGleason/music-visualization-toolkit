@@ -1,0 +1,32 @@
+{
+  "targetShot": "L15-CARD4558",
+  "shotNumber": 56,
+  "starterImage": "generated/storyboard/launch-explanation-v002/image-242.png",
+  "model": "Kling4.0",
+  "mode": "Keyframes",
+  "durationSeconds": 8,
+  "resolution": "1080p",
+  "outputs": 1,
+  "displayedCreditCost": 120,
+  "providerProjectUrl": "https://kling.ai/app/creations/grid?ac=1&designerRouteName=all-tools&project=927884373590937657",
+  "direction": "Brief lead-in; pod schematic rises up shaft, diagram scrolls down within round screen to reveal space and blue destination moon; historian follows with pointing hand, other arms relaxed; Taffy hopeful, Harper serious nod; historian inviting gesture; restrained camera push; living tail. No new tools or screen replacement yet.",
+  "status": "accepted_with_deferred_starter_polish",
+  "authorization": "User: Okay, lets do that scene again.",
+  "submittedAt": "2026-12-05T00:35:41.032659+00:00",
+  "preflight": {
+    "verified": true,
+    "evidence": "Screenshot visually confirms approved Image242 historian/circular-screen thumbnail in First frame slot; DOM confirms image-242.png; Last frame empty; 1080p 8s one output; Task submitted confirmation."
+  },
+  "sourcePath": "generated/kling-tests/launch-explanation-v002/launch-explanation-original-1080p.mp4",
+  "sha256": "ed3eb0c8562287838bb03812745542b977d9704409df560168836a7e230edc4a",
+  "width": 1916,
+  "height": 1080,
+  "fps": "24/1",
+  "videoFrames": "193",
+  "durationSecondsActual": "8.041667",
+  "completedAt": "2026-12-05T00:43:36.945273+00:00",
+  "providerResultUrl": "https://kling.ai/app/creations/grid?ac=1&designerRouteName=all-tools&project=927884373590937657&slotId=957989147661828147&materialId=328402411310255",
+  "review": "Eight one-second samples inspected. Correct Image242 identities and room retained; four historian arms readable in sampled frames. Pod rises along shaft; surface scrolls downward; blue moon appears; historian turns toward listeners at tail. Minor decorative schematic marks appear. Full motion and edit selection await user review.",
+  "userReview": "User accepts take 2 for current use; no regeneration now. Animation and direction are good. Harper and Taffy inherit overly wide eyes and awkward head/eye angles from Image242, producing a dull-eyed look. Future polish: improve their natural gaze, eyelids and readable head angles in the starter, then reuse the preserved motion.prompt.txt. Do not change the successful screen-animation direction as the first remedy.",
+  "promptPath": "production/launch-explanation-kling-v002/motion.prompt.txt"
+}

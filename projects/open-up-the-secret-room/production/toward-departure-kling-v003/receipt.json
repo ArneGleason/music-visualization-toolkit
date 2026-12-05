@@ -1,0 +1,46 @@
+{
+  "status": "rejected_after_integrated_review",
+  "shotNumber": 57,
+  "targetShot": "L16-E01",
+  "model": "Kling4.0",
+  "mode": "Omni reference",
+  "durationSeconds": 8,
+  "resolution": "1080p",
+  "outputs": 1,
+  "displayedCreditCost": 120,
+  "references": [
+    "generated/storyboard/toward-departure-v002/image-280.png",
+    "generated/character-development/harper-angle-reference-v001/image-64.png",
+    "generated/character-development/taffy-angle-reference-v002/image-66.png",
+    "generated/character-development/storyteller-reference-v002/image-187.png"
+  ],
+  "preflight": "All four fully loaded thumbnails visually inspected expanded in order Image1 scene, Image2 Harper, Image3 Taffy, Image4 historian before Generate.",
+  "submittedAt": "2026-12-05T01:26:26.496547+00:00",
+  "direction": "Same walk-and-talk, plus explicit reference roles. Harper keeps facing route, slight attentive head tilt/nod, no turn back to camera. Main interaction seconds0-4; continued walking tail4-8.",
+  "providerMessage": "Task submitted. Generation in progress.",
+  "retryOf": "toward-departure-kling-v002",
+  "authorization": "User explicitly requested retry after reported failure.",
+  "source": "generated/kling-tests/toward-departure-v003/toward-departure-original-1080p.mp4",
+  "sha256": "22c72afdaa674e78a9dc03effc6765bb69dc92e1ca03237f7d7d506b68801d79",
+  "providerResultUrl": "https://kling.ai/app/creations/grid?ac=1&designerRouteName=all-tools&project=927884373590937657&slotId=958001931929796648&materialId=328405459315256",
+  "media": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "r_frame_rate": "0/0",
+        "nb_frames": "348"
+      },
+      {
+        "width": 1920,
+        "height": 1080,
+        "r_frame_rate": "24/1",
+        "nb_frames": "193"
+      }
+    ],
+    "format": {
+      "duration": "8.041667"
+    }
+  },
+  "review": "Historian head rotates unnaturally backwards; stray hands at sides. User requests redo. Original retained."
+}

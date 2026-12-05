@@ -1,0 +1,43 @@
+{
+  "shotNumber": 57,
+  "targetShot": "L16-E01",
+  "model": "Kling4.0",
+  "mode": "Omni reference",
+  "durationSeconds": 8,
+  "resolution": "1080p",
+  "outputs": 1,
+  "displayedCreditCost": 120,
+  "references": [
+    "generated/storyboard/toward-departure-v002/image-280.png",
+    "generated/character-development/harper-angle-reference-v001/image-64.png",
+    "generated/character-development/taffy-angle-reference-v002/image-66.png",
+    "generated/character-development/storyteller-reference-v002/image-187.png"
+  ],
+  "status": "approved",
+  "direction": "Steady modest glance toward Harper, back facing camera; no repeated head rotation. Indicate doorway without following gesture with head. Lower arms relaxed separately. Eight seconds with living handles.",
+  "submittedAt": "2026-12-05T02:21:40.577026+00:00",
+  "preflight": "Verified all four loaded thumbnails in correct order before Generate:280,64,66,187.",
+  "source": "generated/kling-tests/toward-departure-v004/toward-departure-original-1080p.mp4",
+  "sha256": "94e704414c5d2675d52a9fcd3da262657dbb49fb500d2cb6c635da806227c526",
+  "providerResultUrl": "https://kling.ai/app/creations/grid?ac=1&designerRouteName=all-tools&project=927884373590937657&slotId=958015784252096529&materialId=328408761326901",
+  "media": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "r_frame_rate": "0/0",
+        "nb_frames": "348"
+      },
+      {
+        "width": 1920,
+        "height": 1080,
+        "r_frame_rate": "24/1",
+        "nb_frames": "193"
+      }
+    ],
+    "format": {
+      "duration": "8.041667"
+    }
+  },
+  "review": "User: really good; requests assembled section."
+}

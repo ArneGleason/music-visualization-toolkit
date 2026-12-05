@@ -1,0 +1,23 @@
+{
+  "status": "provider_content_rejection_credits_refunded",
+  "shotNumber": 57,
+  "targetShot": "L16-E01",
+  "model": "Kling4.0",
+  "mode": "Omni reference",
+  "durationSeconds": 8,
+  "resolution": "1080p",
+  "outputs": 1,
+  "displayedCreditCost": 120,
+  "references": [
+    "generated/storyboard/toward-departure-v002/image-280.png",
+    "generated/character-development/harper-angle-reference-v001/image-64.png",
+    "generated/character-development/taffy-angle-reference-v002/image-66.png",
+    "generated/character-development/storyteller-reference-v002/image-187.png"
+  ],
+  "preflight": "All four fully loaded thumbnails visually inspected expanded in order Image1 scene, Image2 Harper, Image3 Taffy, Image4 historian before Generate.",
+  "submittedAt": "2026-12-05T01:18:44.719228+00:00",
+  "direction": "Same walk-and-talk, plus explicit reference roles. Harper keeps facing route, slight attentive head tilt/nod, no turn back to camera. Main interaction seconds0-4; continued walking tail4-8.",
+  "providerMessage": "Generation failed because the generated content contains sensitive information. Credits have been refunded.",
+  "providerResultUrl": "https://kling.ai/app/creations/grid?ac=1&designerRouteName=all-tools&project=927884373590937657&slotId=957999993141473320&materialId=328404997314044",
+  "retrySubmitted": false
+}
