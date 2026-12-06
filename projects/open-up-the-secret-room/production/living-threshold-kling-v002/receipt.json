@@ -1,0 +1,43 @@
+{
+  "status": "approved_by_user",
+  "shot": "10A",
+  "model": "Kling4.0",
+  "mode": "Omni reference",
+  "durationSeconds": 7,
+  "resolution": "1080p",
+  "outputs": 1,
+  "displayedCreditCost": 105,
+  "references": [
+    "generated/storyboard/living-threshold-v005/image-307.png",
+    "generated/character-development/harper-angle-reference-v001/image-64.png",
+    "generated/character-development/taffy-angle-reference-v002/image-66.png",
+    "generated/creature-development/pill-bug-reference-v001/image-305.png"
+  ],
+  "preflight": "All four uploaded thumbnails verified; 7s 1080p16:9 one output.",
+  "source": "generated/kling-tests/living-threshold-v002/living-threshold-original-1080p.mp4",
+  "sha256": "85bd9cd53d185b0aed2c8580f00b19dac759a30e7ca0d681525ac744e7e2aad8",
+  "providerResultUrl": "https://kling.ai/app/creations/grid?ac=1&designerRouteName=all-tools&project=927884373590937657&slotId=958360542551998558&materialId=328490958523748",
+  "media": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_type": "audio",
+        "r_frame_rate": "0/0",
+        "nb_frames": "305"
+      },
+      {
+        "codec_type": "video",
+        "width": 1920,
+        "height": 1080,
+        "r_frame_rate": "24/1",
+        "nb_frames": "169"
+      }
+    ],
+    "format": {
+      "duration": "7.041667"
+    }
+  },
+  "change": "Original cleaner stays crawling; separate already-rolled cleaner enters continuously through bottom edge from behind camera, rolls past pair. Unroll reserved for10B.",
+  "review": "User: really good. Proceed to10B close-up starter using end frame for floor/lighting continuity."
+}

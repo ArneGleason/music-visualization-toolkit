@@ -345,9 +345,9 @@
         "end": "20.4.929",
         "grid": "generated/beatmap.json"
       },
-      "reviewDirection": "Hold on settled camouflage, then snap wide on the clap burst at frame701; wide dust motion runs2x.",
+      "reviewDirection": "Start22% tighter; pull back with slight lateral drift, settle just before clap snap at701. Wide reveal unchanged.",
       "motionPrompt": "production/concealment-pullout-kling-v001/motion.prompt.txt",
-      "videoSource": "generated/substrates/clap-reveal-v001/clap-reveal.mp4",
+      "videoSource": "generated/substrates/clap-reveal-v002/clap-reveal.mp4",
       "videoEdit": {
         "sourceInFrame": 0,
         "sourceFrames": 87,
@@ -359,7 +359,7 @@
         {
           "startFrame": 636,
           "endFrameExclusive": 701,
-          "text": "Settled concealed wall; slightly slowed close view."
+          "text": "Continuous pullback from tighter rock detail with slight lateral drift; settle before snap."
         },
         {
           "startFrame": 701,
@@ -372,48 +372,86 @@
       "id": "L2-I099",
       "sceneId": "LYRIC2",
       "startAnchor": "20.4.929",
-      "title": "A living threshold",
-      "description": "Taffy edges closer; the pill-bug cleaner startles, tucks its antennae and legs, curls into a ball and rolls partway ahead toward the stairs. Harper and Taffy follow cautiously, looking around the living architecture. Tiny distant flyers remain secondary.",
-      "reviewDirection": "Taffy startles the pill bug; it curls and rolls partway ahead. They follow, looking around; flyers remain distant motes.",
-      "imageLabel": "Image 307",
+      "title": "10A \u2014 A living threshold",
+      "description": "Immediate walking; separate rolled cleaner enters from behind camera and rolls ahead.",
+      "reviewDirection": "Walk down the stairs as a second cleaner rolls past from behind; the original cleaner keeps crawling.",
+      "imageLabel": "Image 307 \u00b7 Kling take2",
       "starterImage": "generated/storyboard/living-threshold-v005/image-307.png",
       "promptLock": "TA REMAINDER LOCK v036: Realistic illustrated cinematic desert-colony caper; dimensional natural faces and material detail, not Disney or photoreal live action. Approved direct character references govern identity; Harper retains her established short hair and outfit; Taffy is portly with full cheeks and large rounded ears. Humanoid hands have four fingers plus one thumb and natural wrists. Scrapper is kind beaked ant alien with four arms, two bare clawed legs, metallic-knit sleeveless top, separate teal wrap and canvas powered-tool belt. Private guards wear cream uniforms and cobalt armor. Ship is the approved broad ivory/teal Harrier motorhome, stubby wings, one fin, four side vector nozzles, fixed recessed forward nose radar and missing machinery covers. No external radar dish or pre-Harrier twin engine pods. Clean landscape16:9 single starter frame, no titles, borders, rulers, readable Earth text or montage. Depict the setup just before action; all necessary visible participants and props already present, no duplicated characters or future outcomes prematurely enacted. END LOCK.",
-      "status": "approved_starter_motion_direction_recorded",
+      "status": "motion_edit_pending_review",
       "batch": "story-stills-v003",
       "startFrame": 723,
-      "endFrameExclusive": 902,
-      "frames": 179,
+      "endFrameExclusive": 854,
+      "frames": 131,
       "startSeconds": 30.125,
-      "endSeconds": 37.583333333333336,
+      "endSeconds": 35.583333333333336,
       "start": "20.4.929",
-      "end": "25.1.396",
-      "seconds": 7.458333333333333,
+      "end": "23.4.958",
+      "seconds": 5.458333333333333,
       "boundaryBasis": {
         "start": "20.4.929",
+        "end": "23.4.958",
+        "grid": "generated/beatmap.json"
+      },
+      "starterApproval": true,
+      "videoSource": "generated/kling-tests/living-threshold-v002/living-threshold-original-1080p.mp4",
+      "videoEdit": {
+        "sourceInFrame": 12,
+        "sourceFrames": 131,
+        "reverse": false
+      },
+      "animaticTreatment": "video",
+      "motionPrompt": "production/living-threshold-kling-v002/motion.prompt.txt",
+      "motionApproval": true
+    },
+    {
+      "id": "L2-I326",
+      "sceneId": "LYRIC2",
+      "startAnchor": "23.4.958",
+      "title": "10B \u2014 The cleaner unfolds",
+      "description": "Rolled cleaner unfolds on the landing and begins crawling.",
+      "reviewDirection": "Close tracking insert: favor the unfolding and first crawling steps; source1.25\u20133.25s.",
+      "imageLabel": "Image 326 \u00b7 Kling take1",
+      "starterImage": "generated/storyboard/pill-bug-landing-v004/image-326.png",
+      "promptLock": "TA REMAINDER LOCK v036: Realistic illustrated cinematic desert-colony caper; dimensional natural faces and material detail, not Disney or photoreal live action. Approved direct character references govern identity; Harper retains her established short hair and outfit; Taffy is portly with full cheeks and large rounded ears. Humanoid hands have four fingers plus one thumb and natural wrists. Scrapper is kind beaked ant alien with four arms, two bare clawed legs, metallic-knit sleeveless top, separate teal wrap and canvas powered-tool belt. Private guards wear cream uniforms and cobalt armor. Ship is the approved broad ivory/teal Harrier motorhome, stubby wings, one fin, four side vector nozzles, fixed recessed forward nose radar and missing machinery covers. No external radar dish or pre-Harrier twin engine pods. Clean landscape16:9 single starter frame, no titles, borders, rulers, readable Earth text or montage. Depict the setup just before action; all necessary visible participants and props already present, no duplicated characters or future outcomes prematurely enacted. END LOCK.",
+      "status": "motion_edit_pending_review",
+      "batch": "story-stills-v003",
+      "startFrame": 854,
+      "endFrameExclusive": 902,
+      "frames": 48,
+      "startSeconds": 35.583333333333336,
+      "endSeconds": 37.583333333333336,
+      "start": "23.4.958",
+      "end": "25.1.396",
+      "seconds": 2,
+      "boundaryBasis": {
+        "start": "23.4.958",
         "end": "25.1.396",
         "grid": "generated/beatmap.json"
       },
       "starterApproval": true,
-      "animationDirection": {
-        "status": "direction recorded; no generation requested",
-        "action": "Taffy makes one small tentative step toward the cleaner, without touching or chasing it. It pauses, retracts antennae and legs, curls coherently into its plated ball, then rolls away from the pair toward the top of the descending route. Let it travel only partway ahead, remaining visible long enough to register the transformation. They take a few cautious following steps while glancing around the chamber.",
-        "camera": "Gentle motivated forward travel as they follow; preserve the entrance geometry and give the curling action time to read.",
-        "background": "Flyers stay tiny and distant, quiet secondary motion. No foreground cargo reveal in this beat.",
-        "reference": "generated/creature-development/pill-bug-reference-v001/image-305.png",
-        "constraints": "Preserve179-frame edit duration; generate handles when footage is authorized. Keep roll grounded without bouncing or leaping off the path. The cleaner flees routinely rather than deliberately guiding them. Do not compress curl into an instantaneous morph."
-      }
+      "videoSource": "generated/substrates/pillbug-tail-v001/pillbug-tail.mp4",
+      "videoEdit": {
+        "sourceInFrame": 30,
+        "sourceFrames": 48,
+        "reverse": false
+      },
+      "animaticTreatment": "video",
+      "motionPrompt": "production/pill-bug-unrolling-kling-v001/motion.prompt.txt",
+      "motionApproval": true,
+      "originalVideoSource": "generated/kling-tests/pill-bug-unrolling-v001/pill-bug-unrolling-original-1080p.mp4"
     },
     {
       "id": "L2-I102",
       "sceneId": "LYRIC2",
       "startAnchor": "line-006:start",
       "title": "The route leads downward",
-      "description": "Harper and Taffy descend past an organic receiving bay where luminous utility flyers lift a capsule. Closer camera establishes progress and working life at multiple depths.",
-      "reviewDirection": "Harper and Taffy descend past the living service bay while flyers complete their delivery.",
-      "imageLabel": "Image 308",
-      "starterImage": "generated/storyboard/living-descent-v004/image-308.png",
+      "description": "Walking exchange beside airborne delivery to open receiving shelf.",
+      "reviewDirection": "Taffy talks as they descend; Harper replies with a small uncertain shrug. Flyers lower cargo onto the open shelf. Source1.75\u20136.54s.",
+      "imageLabel": "Image 327 \u00b7 Kling take2",
+      "starterImage": "generated/storyboard/living-descent-v005/image-327.png",
       "promptLock": "TA REMAINDER LOCK v036: Realistic illustrated cinematic desert-colony caper; dimensional natural faces and material detail, not Disney or photoreal live action. Approved direct character references govern identity; Harper retains her established short hair and outfit; Taffy is portly with full cheeks and large rounded ears. Humanoid hands have four fingers plus one thumb and natural wrists. Scrapper is kind beaked ant alien with four arms, two bare clawed legs, metallic-knit sleeveless top, separate teal wrap and canvas powered-tool belt. Private guards wear cream uniforms and cobalt armor. Ship is the approved broad ivory/teal Harrier motorhome, stubby wings, one fin, four side vector nozzles, fixed recessed forward nose radar and missing machinery covers. No external radar dish or pre-Harrier twin engine pods. Clean landscape16:9 single starter frame, no titles, borders, rulers, readable Earth text or montage. Depict the setup just before action; all necessary visible participants and props already present, no duplicated characters or future outcomes prematurely enacted. END LOCK.",
-      "status": "approved_starter_pending_insert_split",
+      "status": "motion_edit_pending_review",
       "batch": "story-stills-v020-flyer-insert",
       "startFrame": 902,
       "endFrameExclusive": 1017,
@@ -435,19 +473,33 @@
         "timingProposal": "Approximately5s walking plus2s insert within existing168-frame slot; exact grid-derived split pending.",
         "imageLabel": "Image 311",
         "path": "generated/storyboard/flyer-departure-insert-v001/image-311.png"
+      },
+      "videoSource": "generated/kling-tests/living-descent-v002/living-descent-original-1080p.mp4",
+      "videoEdit": {
+        "sourceInFrame": 42,
+        "sourceFrames": 115,
+        "reverse": false
+      },
+      "animaticTreatment": "video",
+      "motionApproval": true,
+      "motionPrompt": "production/living-descent-kling-v002/motion.prompt.txt",
+      "transitionIn": {
+        "type": "dissolve",
+        "frames": 24,
+        "alignment": "start"
       }
     },
     {
       "id": "L2-I311",
       "sceneId": "LYRIC2",
       "startAnchor": "27.4",
-      "title": "Delivery complete",
-      "description": "Organic capsule rests in cradle; close flyer departs while two others disperse at depth.",
-      "reviewDirection": "Close on one luminous flyer after delivery; the other two fly away. Capsule rests in its cradle.",
-      "imageLabel": "Image 311",
+      "title": "A brief aerial exchange",
+      "description": "Three luminous flyers briefly converge, communicate through small flight arcs, and continue on.",
+      "reviewDirection": "Track the nearest flyer as the three exchange small coordinated flight gestures; source1.00\u20133.21s.",
+      "imageLabel": "Image 311 \u00b7 Kling take1",
       "starterImage": "generated/storyboard/flyer-departure-insert-v001/image-311.png",
       "promptLock": "TA REMAINDER LOCK v036: Realistic illustrated cinematic desert-colony caper; dimensional natural faces and material detail, not Disney or photoreal live action. Approved direct character references govern identity; Harper retains her established short hair and outfit; Taffy is portly with full cheeks and large rounded ears. Humanoid hands have four fingers plus one thumb and natural wrists. Scrapper is kind beaked ant alien with four arms, two bare clawed legs, metallic-knit sleeveless top, separate teal wrap and canvas powered-tool belt. Private guards wear cream uniforms and cobalt armor. Ship is the approved broad ivory/teal Harrier motorhome, stubby wings, one fin, four side vector nozzles, fixed recessed forward nose radar and missing machinery covers. No external radar dish or pre-Harrier twin engine pods. Clean landscape16:9 single starter frame, no titles, borders, rulers, readable Earth text or montage. Depict the setup just before action; all necessary visible participants and props already present, no duplicated characters or future outcomes prematurely enacted. END LOCK.",
-      "status": "blocking_proposal_pending_animatic_review",
+      "status": "motion_edit_pending_review",
       "batch": "story-stills-v020-flyer-insert",
       "startFrame": 1017,
       "endFrameExclusive": 1070,
@@ -456,7 +508,16 @@
       "endSeconds": 44.583333333333336,
       "start": "27.3.952",
       "end": "28.4.827",
-      "seconds": 2.2083333333333335
+      "seconds": 2.2083333333333335,
+      "videoSource": "generated/kling-tests/flyer-air-exchange-v001/flyer-air-exchange-original-1080p.mp4",
+      "videoEdit": {
+        "sourceInFrame": 24,
+        "sourceFrames": 53,
+        "reverse": false
+      },
+      "animaticTreatment": "video",
+      "motionApproval": true,
+      "motionPrompt": "production/flyer-air-exchange-kling-v001/motion.prompt.txt"
     },
     {
       "id": "L2-I105",
@@ -3989,5 +4050,5 @@
       "supersededByBatch": "story-stills-v016"
     }
   ],
-  "reviewScope": "December3 revisions: living exploration307/308/311, circular lift312/314, coherent cabin316 and launch317. Flyer insert adds one shot; subsequent display shot numbers shift by1. Existing footage and six-frame society dissolves retained. Shutdown is an acting placeholder."
+  "reviewScope": "Shot9 camera-move trial:1.22x crop pulls back to original framing, slight drift, settles before unchanged clap snap701. All shot timing and other edits retained."
 }

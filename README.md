@@ -4,7 +4,7 @@
 
 | Project | Checkpoint |
 | --- | --- |
-| [Open Up the Secret Room](projects/open-up-the-secret-room/CONTINUE-HERE.md) | Animatic v044 accepted as current working edit; resume shot10. Shot9 wall hold flagged for fresh-eyes review. Review localhost:8796. Next image323. Cleanup deferred. |
+| [Open Up the Secret Room](projects/open-up-the-secret-room/CONTINUE-HERE.md) | Animatic v051: shot9 tighter-to-wide crop with lateral drift before clap snap; exploration motion through13 retained. Review localhost:8796. Next image328. Cleanup deferred. |
 
 See [project workflow](docs/PROJECT_WORKFLOW.md) for handoff and retention.
 

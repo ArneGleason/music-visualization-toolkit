@@ -1,0 +1,35 @@
+{
+  "status": "revision_requested",
+  "shotId": "L2-I102",
+  "model": "Kling4.0",
+  "mode": "Omni reference",
+  "durationSeconds": 7,
+  "resolution": "1080p",
+  "ratio": "16:9",
+  "outputs": 1,
+  "displayedCreditCost": 105,
+  "references": [
+    "generated/storyboard/living-descent-v004/image-308.png",
+    "generated/character-development/harper-angle-reference-v001/image-64.png",
+    "generated/character-development/taffy-angle-reference-v002/image-66.png",
+    "generated/creature-development/flying-worker-reference-v002/image-304.png"
+  ],
+  "preflight": "All four thumbnails verified loaded and labeled Image1 through Image4 before submission. Seven seconds for115-frame edit, about1s handles each side.",
+  "source": "generated/kling-tests/living-descent-v001/living-descent-original-1080p.mp4",
+  "sha256": "f82a1ee11bad08341261423d9c4f756815cd0a5316735cb1e433d24d50188151",
+  "providerResultUrl": "https://kling.ai/app/creations/grid?ac=1&designerRouteName=all-tools&project=927884373590937657&slotId=958369888124010521&materialId=328493186315865",
+  "media": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "width": 1920,
+        "height": 1080,
+        "r_frame_rate": "24/1",
+        "duration": "7.041667",
+        "nb_frames": "169"
+      }
+    ]
+  },
+  "review": "Harper and Taffy performance praised; flyer action awkward, delivery needs earlier airborne setup and open target. Original take retained."
+}

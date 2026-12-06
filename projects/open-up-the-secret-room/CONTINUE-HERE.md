@@ -1,5 +1,81 @@
 # Open Up the Secret Room
 
+## End-of-session checkpoint — December5
+
+User approves v051 wall pullback and current exploration sequence. Resume at display shot14, platform over depths; next image328. Current review remains localhost:8796. All prompts, reference selections, source trims, scripts, review notes and shotlists checkpointed. New stills323–327 plus reference frame backed up in release secret-room-20261205-session-v002. All original videos remain local, excluded from upload. Preserve everything; no cleanup.
+
+## Current animatic v051 — shot9 camera move trial
+
+Shot9 begins22% tighter and pulls back with slight lateral drift, easing to original frame at696 before clap snap701. Original wide reveal and all timing unchanged. Reproducible substrate production/clap-reveal-v002/render.py; originals retained. Full5602-frame render verified with audio. Review http://127.0.0.1:8796/?frame=592 . Await user review. No cleanup.
+
+## Current animatic v050 — flyer exchange integrated
+
+User approved flyer take1 and requested1s in. L2-I311 uses source24–76 inclusive,53frames (2.2083s) normal speed. Master1017–1070 and all other boundaries unchanged; one-second crawling-to-walking dissolve retained. Full5602-frame render verified with audio. Review http://127.0.0.1:8796/?frame=902 . Next scene is platform over depths. All originals retained; no cleanup.
+
+## Flyer close-up generation submitted
+
+User accepts longer v049 dissolve and chooses existing311 for shot13 despite shelf mismatch. Four-second1080p take submitted with311/304 verified,60credits. Camera tracks nearest flyer while three exchange brief coordinated aerial signals then continue. Completed; original retained at generated/kling-tests/flyer-air-exchange-v001/flyer-air-exchange-original-1080p.mp4. Await take review; v049 unchanged. Production: production/flyer-air-exchange-kling-v001/. No cleanup.
+
+## Current animatic v049 — one-second crawling dissolve trial
+
+Dissolve spans902–925 (24frames) into walking shot. Pillbug selected30–77 unchanged; unused19-frame tail becomes24frames at79.17% speed via reproducible substrate production/pillbug-tail-v001/render.py. v048 retained for shorter comparison. Full5602-frame render verified with audio. Review http://127.0.0.1:8796/?frame=854 . Pending review; next matching flyer close-up starter. No cleanup.
+
+## Current animatic v048 — corrected pillbug overlap
+
+User meant display11 pillbug into12 walking. Removed wrong v047 dissolve at1017. Half-second dissolve now begins at902, spans902–913: pillbug source78–89 continues crawling over first12frames of walking shot, with all timing unchanged. Full5602-frame render verified with audio. Review http://127.0.0.1:8796/?frame=854 . Flyer close-up remains provisional. No cleanup.
+
+## Current animatic v047 — delivery close-up dissolve
+
+Half-second12-frame centered dissolve at master1017, spanning1011–1022. Outgoing living-descent take continues through source162, not frozen. All timing unchanged; full5602-frame render verified with audio. Review http://127.0.0.1:8796/?frame=950 . Next close-up still uses provisional311; create matching starter after review. No cleanup.
+
+## Current animatic v046 — descent take2 starts1.75s
+
+User selected1.75s in-point: source42–156,115frames normal speed, same master902–1017 boundaries. Full5602-frame render verified with audio. Review http://127.0.0.1:8796/?frame=902 . Next: derive close-up starter from actual delivery ending; existing311 remains provisional. No new image or generation yet. All originals retained; no cleanup.
+
+## Living descent take2 submitted
+
+Image327 approved. Seven-second1080p take2 submitted with327/64/66/304 loaded and verified,105credits. Pair continues walking exchange; airborne flyers deliver to open shelf and remain near capsule for close-up continuity. Take2 completed and retained at generated/kling-tests/living-descent-v002/living-descent-original-1080p.mp4. Await user review before generating close-up starter from actual resulting geometry. v045 unchanged; no cleanup. Production: production/living-descent-kling-v002/.
+
+## Image327 — revised airborne delivery starter
+
+User likes walking performance but rejects flyer action. Revised308 into327: preserve pair, cargo team airborne with clear space above broad open receiving shelf, replacing recessed slot. Pending still review; no new Kling. Take1 retained as acting benchmark. Following flyer close-up may need matching open shelf/release geography. Next image328. v045 unchanged. Prompt/receipt production/living-descent-v005/.
+
+## Living descent — walking conversation submitted
+
+User accepts v04510A/B timing. Next L2-I102 (image308) seven-second1080p take submitted with308/64/66/304 refs verified. Taffy talks, Harper gives small uncertain shrug/reply while both descend, flyers complete delivery.105 credits. Completed; original retained at generated/kling-tests/living-descent-v001/living-descent-original-1080p.mp4. Await user review; v045 unchanged. Production: production/living-descent-kling-v001/. No cleanup.
+
+## Current animatic v045 — shot10A/B motion
+
+Full5602-frame render verified with audio. Original179-frame shot10 split at grid23.4.958/frame854:131-frame wide walk plus48-frame cleaner close-up. Close-up uses source30–77 (1.25–3.25s), favoring unfolding/crawling. Wide uses source12–142 from approved take2. Later boundaries unchanged; navigation numbers after insert shift by1. Review http://127.0.0.1:8796/?frame=723 . Pending integrated review. All sources retained; no cleanup.
+
+## Shot10B unrolling take submitted
+
+Image326 approved. Four-second1080p Kling take submitted with326/305/324 refs verified loaded,60 credits. Close track follows roll down final step, unfolds, crawls; one-second handles around two-second action. Completed; original retained at generated/kling-tests/pill-bug-unrolling-v001/pill-bug-unrolling-original-1080p.mp4. Await user review; v044 unchanged. Production receipt: production/pill-bug-unrolling-kling-v001/. No cleanup.
+
+## Image326 — continuous stairs correction
+
+Image325 had disconnected stair ends beside cleaner. Image326 extends all treads across frame, rolled bug on lowest tread above landing. Pending starter review before Kling; retain305 and324 as creature/unrolled references. Next image327. v044 unchanged; no cleanup. Prompt/receipt: production/pill-bug-landing-v004/.
+
+## Image325 — rolled starter for tracking close-up
+
+User approves324 angle but requests rolled bug, tracking descent onto landing and unrolling. Image325 places curled cleaner on lowest step; pending review before Kling. Keep324 as unrolled reference plus305 creature sheet. Plan close moving camera, roll down final step, slow and unfold, crawl; generate handles then select short10B payoff. Next image326. v044 unchanged; no cleanup. Prompt/receipt: production/pill-bug-landing-v003/.
+
+## Image324 — corrected bottom landing
+
+User corrected323 geography and heading. Image324 puts unrolled cleaner at foot of stairs rising behind to screen left, facing right along flat landing. Pending user review. No Kling submitted; reconcile unrolling action with approved starter before motion. Prompt/receipt: production/pill-bug-landing-v002/. Next image325. Animatic v044 unchanged; all sources retained.
+
+## Image323 — shot10B rolled cleaner close-up
+
+10A take2 approved. Generated one10B starter from source frame168 of approved take2 plus305 creature sheet. Bug remains fully rolled on recognizable flat stone landing, space to right for unrolling/crawling. Image323 pending review; no10B Kling until approved. Prompt/receipt in production/pill-bug-landing-v001/. Next image324. v044 unchanged. No cleanup.
+
+## Shot10A take2 — rolling entrance correction
+
+Take1 rejected for rolling bug popping into existence ahead of travelers. Take2 keeps original cleaner crawling and introduces a separate already-rolled cleaner from behind camera through bottom edge, rolling past the pair. Same307/64/66/305 references verified before submission,7s1080p105credits. Original retained under generated/kling-tests/living-threshold-v002/; prompt/receipt in production/living-threshold-kling-v002/. Await user review.10B stopping/unrolling close-up still pending. v044 unchanged; no cleanup.
+
+## Shot10A — pill bug discovery take ready
+
+User plans10A/B split: roughly5.4s immediate descending walk with cleaner curling/rolling plus another crawling, then2s separate low close-up stopping/unrolling. Approved307 starter used with64/66/305 references, all verified before generation. One7s1080p Kling4.0 take completed, awaiting review. See production/living-threshold-kling-v001/ for exact prompt/plan/receipt. v044 unchanged; do not generate10B until10A review and close-up starter approval. No cleanup.
+
 ## Paused checkpoint — 2026-12-05
 
 User accepts v044 opening sequence as working well enough. Resume at **shot 10**. Shot9 closed-wall hold before the clap reveal may feel too long or may build anticipation; leave it unchanged for fresh-eyes review. Shot8 retained tail works well. No further generation requested tonight. Preserve all local media; cleanup remains deferred. Scripts, prompts, notes and timing snapshots checkpointed; supplemental stills in release secret-room-20261205-evening-v001. Videos remain local and excluded from this upload.

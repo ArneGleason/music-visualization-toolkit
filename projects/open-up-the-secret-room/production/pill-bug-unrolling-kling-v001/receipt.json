@@ -1,0 +1,33 @@
+{
+  "status": "completed_pending_user_review",
+  "shot": "10B",
+  "model": "Kling4.0",
+  "mode": "Omni reference",
+  "durationSeconds": 4,
+  "resolution": "1080p",
+  "ratio": "16:9",
+  "outputs": 1,
+  "displayedCreditCost": 60,
+  "references": [
+    "generated/storyboard/pill-bug-landing-v004/image-326.png",
+    "generated/creature-development/pill-bug-reference-v001/image-305.png",
+    "generated/storyboard/pill-bug-landing-v002/image-324.png"
+  ],
+  "preflight": "All three thumbnails verified loaded in correct order before Generate. Four seconds: rolling lead-in, unfolding, crawling tail.",
+  "source": "generated/kling-tests/pill-bug-unrolling-v001/pill-bug-unrolling-original-1080p.mp4",
+  "sha256": "30ceb0cc1dfe28f6a271ec9fb1c66d784a553c7d7a8ab5db95910bca808c6160",
+  "providerResultUrl": "https://kling.ai/app/creations/grid?ac=1&designerRouteName=all-tools&project=927884373590937657&slotId=958366014797512784&materialId=328492263527437",
+  "media": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "width": 1920,
+        "height": 1080,
+        "r_frame_rate": "24/1",
+        "duration": "4.041667",
+        "nb_frames": "97"
+      }
+    ]
+  }
+}

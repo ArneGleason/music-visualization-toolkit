@@ -1,0 +1,40 @@
+{
+  "status": "approved_by_user",
+  "shotId": "L2-I102",
+  "model": "Kling4.0",
+  "mode": "Omni reference",
+  "durationSeconds": 7,
+  "resolution": "1080p",
+  "ratio": "16:9",
+  "outputs": 1,
+  "displayedCreditCost": 105,
+  "references": [
+    "generated/storyboard/living-descent-v005/image-327.png",
+    "generated/character-development/harper-angle-reference-v001/image-64.png",
+    "generated/character-development/taffy-angle-reference-v002/image-66.png",
+    "generated/creature-development/flying-worker-reference-v002/image-304.png"
+  ],
+  "preflight": "All four thumbnails verified loaded in order before Generate.",
+  "plan": "Preserve walking exchange; airborne capsule approaches open shelf, settles, flyers release but remain nearby. Build next close-up from actual generated ending after review.",
+  "source": "generated/kling-tests/living-descent-v002/living-descent-original-1080p.mp4",
+  "sha256": "e1d50c8cf16732d7de9a58531609c2d0caa231ac864104f1fd17db8a54f0fa1e",
+  "providerResultUrl": "https://kling.ai/app/creations/grid?ac=1&designerRouteName=all-tools&project=927884373590937657&slotId=958372856734941243&materialId=328493894533646",
+  "media": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "width": 1920,
+        "height": 1080,
+        "r_frame_rate": "24/1",
+        "duration": "7.041667",
+        "nb_frames": "169"
+      }
+    ]
+  },
+  "selectedEdit": {
+    "sourceInFrame": 42,
+    "sourceFrames": 115,
+    "fps": 24
+  }
+}

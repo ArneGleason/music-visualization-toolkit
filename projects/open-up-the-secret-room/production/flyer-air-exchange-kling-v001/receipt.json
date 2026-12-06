@@ -1,0 +1,38 @@
+{
+  "status": "approved_by_user",
+  "shotId": "L2-I311",
+  "model": "Kling4.0",
+  "mode": "Omni reference",
+  "durationSeconds": 4,
+  "resolution": "1080p",
+  "ratio": "16:9",
+  "outputs": 1,
+  "displayedCreditCost": 60,
+  "references": [
+    "generated/storyboard/flyer-departure-insert-v001/image-311.png",
+    "generated/creature-development/flying-worker-reference-v002/image-304.png"
+  ],
+  "preflight": "Both references verified fully loaded and labeled before submission.",
+  "plan": "Track nearest flyer; three briefly converge and exchange small answering arcs, then continue. Four-second take for53-frame edit. User explicitly retains311 rather than matching new shelf.",
+  "source": "generated/kling-tests/flyer-air-exchange-v001/flyer-air-exchange-original-1080p.mp4",
+  "sha256": "d3d6494c1c669f5a180bae28f6846262f55e534953731e9188b673f678c70a47",
+  "providerResultUrl": "https://kling.ai/app/creations/grid?ac=1&designerRouteName=all-tools&project=927884373590937657&slotId=958377942583750663&materialId=328495107535227",
+  "media": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "width": 1920,
+        "height": 1080,
+        "r_frame_rate": "24/1",
+        "duration": "4.041667",
+        "nb_frames": "97"
+      }
+    ]
+  },
+  "selectedEdit": {
+    "sourceInFrame": 24,
+    "sourceFrames": 53,
+    "fps": 24
+  }
+}

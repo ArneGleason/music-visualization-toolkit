@@ -1,0 +1,42 @@
+{
+  "status": "revision_requested",
+  "shot": "10A",
+  "model": "Kling4.0",
+  "mode": "Omni reference",
+  "durationSeconds": 7,
+  "resolution": "1080p",
+  "outputs": 1,
+  "displayedCreditCost": 105,
+  "references": [
+    "generated/storyboard/living-threshold-v005/image-307.png",
+    "generated/character-development/harper-angle-reference-v001/image-64.png",
+    "generated/character-development/taffy-angle-reference-v002/image-66.png",
+    "generated/creature-development/pill-bug-reference-v001/image-305.png"
+  ],
+  "preflight": "All four uploaded thumbnails verified; 7s 1080p16:9 one output.",
+  "source": "generated/kling-tests/living-threshold-v001/living-threshold-original-1080p.mp4",
+  "sha256": "31de9a7aaa473071bf5dc2375101c0ad500185f83f1c94dc29be501035c8e15f",
+  "providerResultUrl": "https://kling.ai/app/creations/grid?ac=1&designerRouteName=all-tools&project=927884373590937657&slotId=958359155575373901&materialId=328490627312938",
+  "media": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_type": "audio",
+        "r_frame_rate": "0/0",
+        "nb_frames": "305"
+      },
+      {
+        "codec_type": "video",
+        "width": 1920,
+        "height": 1080,
+        "r_frame_rate": "24/1",
+        "nb_frames": "169"
+      }
+    ],
+    "format": {
+      "duration": "7.041667"
+    }
+  },
+  "review": "User: rolling bug pops into existence ahead of travelers. Revise so separate already-curled bug rolls in from behind/out of frame."
+}

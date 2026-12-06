@@ -80,8 +80,8 @@ def dissolve_frames(base, shots, size):
         count = transition['frames']
         assert isinstance(count, int) and count > 0 and count % 2 == 0
         alignment = transition.get('alignment', 'center')
-        assert alignment in ('center', 'end')
-        before = count // 2 if alignment == 'center' else count
+        assert alignment in ('center', 'start', 'end')
+        before = {'center': count // 2, 'start': 0, 'end': count}[alignment]
         boundary = incoming['startFrame']
         assert outgoing['endFrameExclusive'] == boundary
         assert outgoing['frames'] >= before and incoming['frames'] >= count - before

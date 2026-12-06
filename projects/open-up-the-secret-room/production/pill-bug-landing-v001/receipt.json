@@ -1,0 +1,14 @@
+{
+  "imageLabel": "Image 323",
+  "shot": "10B",
+  "status": "pending_user_review",
+  "path": "generated/storyboard/pill-bug-landing-v001/image-323.png",
+  "sha256": "c10049a72ca1a0ac4243182bc4278452f002338dbfef28dfb987fd22692b663a",
+  "references": [
+    "generated/storyboard/pill-bug-landing-v001/reference-last-frame.png",
+    "generated/creature-development/pill-bug-reference-v001/image-305.png"
+  ],
+  "sourceFrame": 168,
+  "sourceVideo": "generated/kling-tests/living-threshold-v002/living-threshold-original-1080p.mp4",
+  "direction": "Fully rolled bug reaches flat landing. Planned animation: slow, stop, unroll, begin crawling right. No Kling generation until starter reviewed."
+}

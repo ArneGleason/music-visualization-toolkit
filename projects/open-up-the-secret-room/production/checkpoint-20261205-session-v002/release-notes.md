@@ -1,0 +1,1 @@
+Secret Room checkpoint through approved animatic v051. Stills323–327 and retained source-reference frame, with project-relative paths and SHA256 manifest. Notes, shotlists, prompts and reproduction scripts are in Git. Original videos and previews remain local; no video uploads.
