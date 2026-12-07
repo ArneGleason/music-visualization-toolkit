@@ -1,12 +1,27 @@
 # Music Visualization Toolkit
 
-## Current video projects
+## Start here: video projects
 
-| Project | Checkpoint |
+This is the canonical home for video production. Music preparation and Bitwig
+sessions remain in their own workspace. See the [handoff and storage workflow](docs/PROJECT_WORKFLOW.md).
+
+See [generated-video lessons and solutions](docs/GENERATED_VIDEO_LESSONS.md) before planning motion or retrying a difficult shot.
+
+| Project | Working state / entry point |
 | --- | --- |
-| [Open Up the Secret Room](projects/open-up-the-secret-room/CONTINUE-HERE.md) | Animatic v051: shot9 tighter-to-wide crop with lateral drift before clap snap; exploration motion through13 retained. Review localhost:8796. Next image328. Cleanup deferred. |
+| [Backup Camera Comedy](projects/backup-camera-comedy/CONTINUE-HERE.md) | Five eight-second Flow clips plus title; EffectCraft edit and export, review in progress. |
+| [Open Up the Secret Room](projects/open-up-the-secret-room/CONTINUE-HERE.md) | Animatic v080: historian monitor push46 integrated, quick dissolve in and straight cut to47. Timing unchanged. Review localhost:8796. Cleanup deferred. |
+| [Let the Phone Book Sing](projects/let-the-phone-book-sing/CONTINUE-HERE.md) | Local v102 export and editable EffectCraft project; finished-edit review. |
+| [Together Anyways](projects/together-anyways/CONTINUE-HERE.md) | v072 film and sequel continuity references. |
+| [A Right Little Something](projects/a-right-little-something/PRODUCTION-HANDOFF.md) | Previous production and handoff. |
+| [Monsters Undone](projects/monsters-loose/HANDOFF.md) | Stored under its earlier name, monsters-loose. |
+| [Rivers of Mars](projects/rivers-of-mars/README.md) | Earlier production archive. |
+| [Desert Colony](projects/desert-colony/character-development/README.md) | Earlier character exploration for Together Anyways. |
+| [Illustrated Singer](projects/illustrated-singer/) | Visual exploration and reference assets. |
+| [Elvis Wing Walk](projects/elvis-wing-walk/) | Local project material; not yet indexed by a production handoff. |
 
-See [project workflow](docs/PROJECT_WORKFLOW.md) for handoff and retention.
+Older history/status sections below describe their dated checkpoints. Use this
+index and each project's continuation notes for current work.
 
 A working collection of tools and project records for making music videos.
 It combines musical timing, lyric alignment, visual experiments, shot planning,
@@ -38,6 +53,15 @@ The same foundation supports two approaches:
 The code favors small Python tools, JSON files, browser interfaces, and FFmpeg.
 Project-specific solutions are retained alongside the more general tools;
 reuse is developing through actual production work.
+
+## Vocal enunciation shaping
+
+[Vocal onset shaping](tools/shape_vocal_onset.py) applies a short, time-varying
+spectral correction using a clearer consonant-to-vowel transition as a reference.
+It preserves the target performance rather than splicing in another take.
+The first listening test improved the soft onset of “name” in *Let the Phone
+Book Sing*. See the [working recipe and development bookmark](docs/vocal-enunciation-shaping.txt)
+for reuse, limitations, and the planned listening interface.
 
 ## Watch the videos
 

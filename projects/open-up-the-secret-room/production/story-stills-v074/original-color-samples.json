@@ -1,0 +1,54 @@
+{
+  "40": {
+    "wall": {
+      "median_rgb": [
+        0.2941,
+        0.1333,
+        0.0314
+      ],
+      "median_hsv_saturation": 0.9048
+    },
+    "taffy_tunic": {
+      "median_rgb": [
+        0.4118,
+        0.1529,
+        0.0745
+      ],
+      "median_hsv_saturation": 0.8034
+    },
+    "harper_scarf": {
+      "median_rgb": [
+        0.4667,
+        0.2353,
+        0.1059
+      ],
+      "median_hsv_saturation": 0.7459
+    }
+  },
+  "41": {
+    "wall": {
+      "median_rgb": [
+        0.2431,
+        0.1294,
+        0.0627
+      ],
+      "median_hsv_saturation": 0.8067
+    },
+    "taffy_tunic": {
+      "median_rgb": [
+        0.2,
+        0.0902,
+        0.0196
+      ],
+      "median_hsv_saturation": 0.8985
+    },
+    "harper_scarf": {
+      "median_rgb": [
+        0.3686,
+        0.1843,
+        0.0706
+      ],
+      "median_hsv_saturation": 0.8
+    }
+  }
+}

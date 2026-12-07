@@ -8,6 +8,9 @@ Do not create a separate video repository for a new song or computer handoff.
 Shared tools belong in `tools/`; shared procedures belong in `docs/`.
 Keep one-off production scripts in the project's `production/` directory.
 Promote useful general behavior into shared tools as it proves reusable.
+Consult [generated-video lessons and solutions](GENERATED_VIDEO_LESSONS.md) before
+planning motion/retries; append reviewed failures and solutions with their exact
+prompt/receipt links and confidence limits as production proceeds.
 
 ## Bitwig to video handoff
 

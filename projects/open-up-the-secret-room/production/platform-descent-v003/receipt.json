@@ -1,0 +1,16 @@
+{
+  "imageLabel": "Image 334",
+  "shotId": "L2-I106",
+  "status": "pending_user_review",
+  "path": "generated/storyboard/platform-descent-v003/image-334.png",
+  "sha256": "51251b797d45ef090dd28bc58470f42f5c83071ca7d2da5002b20fc38be697b4",
+  "references": [
+    "generated/storyboard/platform-descent-v002/image-314.png",
+    "generated/environment-development/transport-disk-reference-v002/image-333.png",
+    "generated/storyboard/circular-lift-v005/image-331.png",
+    "generated/character-development/harper-angle-reference-v001/image-64.png",
+    "generated/character-development/taffy-angle-reference-v002/image-66.png"
+  ],
+  "tool": "built-in image_gen",
+  "direction": "Preserve close two-shot performance and character identities; match radial disk, recessed well and developed cavern to331/333."
+}

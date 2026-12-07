@@ -1,0 +1,49 @@
+{
+  "status": "completed; pending user review",
+  "model": "Kling 4.0",
+  "mode": "Omni reference",
+  "durationSeconds": 5,
+  "resolution": "1080p",
+  "ratio": "16:9",
+  "references": [
+    191,
+    64,
+    66,
+    187
+  ],
+  "shotId": "L9-I191",
+  "editFrames": 33,
+  "fps": 24,
+  "credits": 75,
+  "allUploadsVerifiedBeforeSubmission": true,
+  "source": "generated/kling-tests/historian-departure-v001/historian-departure-original-1080p.mp4",
+  "sha256": "546c387e131546986f9a0fd7df7ca09bac0b4c0a0b68a987845c7e4de781f537",
+  "providerUrl": "https://kling.ai/app/creations/grid?ac=1&designerRouteName=all-tools&project=927884373590937657&slotId=958666429363666978&materialId=328563887530837",
+  "probe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_type": "audio",
+        "r_frame_rate": "0/0",
+        "duration": "5.039002",
+        "nb_frames": "219"
+      },
+      {
+        "codec_type": "video",
+        "width": 1920,
+        "height": 1080,
+        "r_frame_rate": "24/1",
+        "duration": "5.041667",
+        "nb_frames": "121"
+      }
+    ]
+  },
+  "animaticSelection": {
+    "version": "v067",
+    "sourceInFrame": 45,
+    "sourceFrames": 33,
+    "fps": 24
+  },
+  "review": "Contact review: departure and eating read; Harper turns then reaches to terminal around3s despite no-touch direction. User review pending."
+}

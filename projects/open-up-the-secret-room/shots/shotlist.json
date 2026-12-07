@@ -3,7 +3,7 @@
   "fps": 24,
   "frameIndexBase": 0,
   "endFrameExclusive": 5602,
-  "status": "v023 later-entry outro experiment pending review",
+  "status": "v069 terminal discovery split edit; later reaction and doorway pending",
   "totalFrames": 5602,
   "shots": [
     {
@@ -524,12 +524,12 @@
       "sceneId": "LYRIC2",
       "startAnchor": "line-008:start",
       "title": "A platform over the depths",
-      "description": "Board the large circular solid lift with recessed luminous central mechanism. Silent organic activation precedes descent; invisible support, no gears.",
-      "reviewDirection": "Board the large circular solid lift with recessed luminous central mechanism. Silent organic activation precedes descent; invisible support, no gears.",
-      "imageLabel": "Image 312",
-      "starterImage": "generated/storyboard/circular-lift-v001/image-312.png",
+      "description": "Explore the docking area cautiously before boarding; disk remains stationary.",
+      "reviewDirection": "Harper inspects the terminal while Taffy cautiously tests the stationary disk. Locked camera; source1.00\u20134.67s.",
+      "imageLabel": "Image 331 \u00b7 Kling take2",
+      "starterImage": "generated/storyboard/circular-lift-v005/image-331.png",
       "promptLock": "TA REMAINDER LOCK v036: Realistic illustrated cinematic desert-colony caper; dimensional natural faces and material detail, not Disney or photoreal live action. Approved direct character references govern identity; Harper retains her established short hair and outfit; Taffy is portly with full cheeks and large rounded ears. Humanoid hands have four fingers plus one thumb and natural wrists. Scrapper is kind beaked ant alien with four arms, two bare clawed legs, metallic-knit sleeveless top, separate teal wrap and canvas powered-tool belt. Private guards wear cream uniforms and cobalt armor. Ship is the approved broad ivory/teal Harrier motorhome, stubby wings, one fin, four side vector nozzles, fixed recessed forward nose radar and missing machinery covers. No external radar dish or pre-Harrier twin engine pods. Clean landscape16:9 single starter frame, no titles, borders, rulers, readable Earth text or montage. Depict the setup just before action; all necessary visible participants and props already present, no duplicated characters or future outcomes prematurely enacted. END LOCK.",
-      "status": "still_pacing_review",
+      "status": "motion_edit_pending_review",
       "batch": "story-stills-v003",
       "startFrame": 1070,
       "endFrameExclusive": 1158,
@@ -543,7 +543,16 @@
         "start": "line-008:start",
         "end": "30.4.922",
         "grid": "generated/beatmap.json"
-      }
+      },
+      "videoSource": "generated/kling-tests/platform-approach-v002/platform-approach-original-1080p.mp4",
+      "videoEdit": {
+        "sourceInFrame": 24,
+        "sourceFrames": 88,
+        "reverse": false
+      },
+      "animaticTreatment": "video",
+      "motionApproval": true,
+      "motionPrompt": "production/platform-approach-kling-v002/motion.prompt.txt"
     },
     {
       "id": "L2-I106",
@@ -551,11 +560,11 @@
       "startAnchor": "line-009:start",
       "title": "Descending into the world",
       "description": "Closer on the pair as the platform descends; the entrance recedes high above them.",
-      "reviewDirection": "Close on the pair descending on the circular lift; gently pull back using313 as spatial reference.",
-      "imageLabel": "Image 314",
-      "starterImage": "generated/storyboard/platform-descent-v002/image-314.png",
+      "reviewDirection": "Passengers securely standing inward on disk, descending together while looking around. Approved Omni take4, source frames24\u201393, normal speed.",
+      "imageLabel": "Image 334 \u00b7 Kling take4",
+      "starterImage": "generated/storyboard/platform-descent-v003/image-334.png",
       "promptLock": "TA REMAINDER LOCK v036: Realistic illustrated cinematic desert-colony caper; dimensional natural faces and material detail, not Disney or photoreal live action. Approved direct character references govern identity; Harper retains her established short hair and outfit; Taffy is portly with full cheeks and large rounded ears. Humanoid hands have four fingers plus one thumb and natural wrists. Scrapper is kind beaked ant alien with four arms, two bare clawed legs, metallic-knit sleeveless top, separate teal wrap and canvas powered-tool belt. Private guards wear cream uniforms and cobalt armor. Ship is the approved broad ivory/teal Harrier motorhome, stubby wings, one fin, four side vector nozzles, fixed recessed forward nose radar and missing machinery covers. No external radar dish or pre-Harrier twin engine pods. Clean landscape16:9 single starter frame, no titles, borders, rulers, readable Earth text or montage. Depict the setup just before action; all necessary visible participants and props already present, no duplicated characters or future outcomes prematurely enacted. END LOCK.",
-      "status": "still_pacing_review",
+      "status": "motion_edit_pending_review",
       "batch": "story-stills-v003",
       "startFrame": 1158,
       "endFrameExclusive": 1228,
@@ -571,11 +580,20 @@
         "grid": "generated/beatmap.json"
       },
       "pendingSpatialReference": {
-        "imageLabel": "Image 313",
-        "path": "generated/environment-development/circular-lift-reference-v001/image-313.png",
-        "status": "approved reference for pullback, not starter",
-        "next": "Preserve pair in106, update rim and background to circular312/313 geometry before Kling."
-      }
+        "imageLabel": "Image 333",
+        "path": "generated/environment-development/transport-disk-reference-v002/image-333.png",
+        "status": "approved disk design reference",
+        "next": "Take4 approved and integrated; review timing in v053."
+      },
+      "videoSource": "generated/kling-tests/disk-descent-v004/disk-descent-original-1080p.mp4",
+      "videoEdit": {
+        "sourceInFrame": 24,
+        "sourceFrames": 70,
+        "reverse": false
+      },
+      "animaticTreatment": "video",
+      "motionApproval": true,
+      "motionPrompt": "production/disk-descent-kling-v004/motion.prompt.txt"
     },
     {
       "id": "L2-I109",
@@ -583,11 +601,11 @@
       "startAnchor": "line-010:start",
       "title": "Something beyond the dark hall",
       "description": "Approach through a wide dark hall. Keep the gathering indistinct until the chorus reveal.",
-      "reviewDirection": "Approach through a wide dark hall. Keep the gathering indistinct until the chorus reveal.",
-      "imageLabel": "Image 109",
-      "starterImage": "generated/storyboard/open-hall-approach-v002/image-109.png",
+      "reviewDirection": "Cautious approach toward the performance, uncertain glances then attention forward. Gentle following camera. Approved take1, source frames24\u2013113, normal speed.",
+      "imageLabel": "Image 336 \u00b7 Kling take1",
+      "starterImage": "generated/storyboard/open-hall-approach-v004/image-336.png",
       "promptLock": "TA REMAINDER LOCK v036: Realistic illustrated cinematic desert-colony caper; dimensional natural faces and material detail, not Disney or photoreal live action. Approved direct character references govern identity; Harper retains her established short hair and outfit; Taffy is portly with full cheeks and large rounded ears. Humanoid hands have four fingers plus one thumb and natural wrists. Scrapper is kind beaked ant alien with four arms, two bare clawed legs, metallic-knit sleeveless top, separate teal wrap and canvas powered-tool belt. Private guards wear cream uniforms and cobalt armor. Ship is the approved broad ivory/teal Harrier motorhome, stubby wings, one fin, four side vector nozzles, fixed recessed forward nose radar and missing machinery covers. No external radar dish or pre-Harrier twin engine pods. Clean landscape16:9 single starter frame, no titles, borders, rulers, readable Earth text or montage. Depict the setup just before action; all necessary visible participants and props already present, no duplicated characters or future outcomes prematurely enacted. END LOCK.",
-      "status": "still_pacing_review",
+      "status": "motion_edit_pending_review",
       "batch": "story-stills-v003",
       "startFrame": 1228,
       "endFrameExclusive": 1318,
@@ -601,7 +619,24 @@
         "start": "line-010:start",
         "end": "34.3.660",
         "grid": "generated/beatmap.json"
-      }
+      },
+      "videoSource": "generated/kling-tests/dark-hall-approach-v001/dark-hall-approach-original-1080p.mp4",
+      "videoEdit": {
+        "sourceInFrame": 24,
+        "sourceFrames": 90,
+        "reverse": false
+      },
+      "animaticTreatment": "video",
+      "motionApproval": true,
+      "motionPrompt": "production/dark-hall-approach-kling-v001/motion.prompt.txt",
+      "transitionIn": {
+        "type": "feathered_wipe",
+        "frames": 12,
+        "alignment": "center",
+        "direction": "right-to-left",
+        "featherFraction": 0.3
+      },
+      "editNote": "v055: matching traveling transition,12-frame centered soft right-to-left wipe from disk descent into hall approach. Cut at1228 and all source selections unchanged."
     },
     {
       "id": "L2-I112",
@@ -609,11 +644,11 @@
       "startAnchor": "line-012:start",
       "title": "Harper smiles",
       "description": "Cut onto Harper smiling on \u201cI gotta smile on\u201d; Taffy watches from deeper shadow.",
-      "reviewDirection": "Cut onto Harper smiling on \u201cI gotta smile on\u201d; Taffy watches from deeper shadow.",
-      "imageLabel": "Image 112",
-      "starterImage": "generated/storyboard/harper-smile-v003/image-112.png",
+      "reviewDirection": "Harper smiles, quietly whispers toward Taffy while watching the performance, then settles into absorbed amusement.",
+      "imageLabel": "Image 345 \u00b7 motion take 1",
+      "starterImage": "generated/storyboard/harper-smile-v004/image-345.png",
       "promptLock": "TA REMAINDER LOCK v036: Realistic illustrated cinematic desert-colony caper; dimensional natural faces and material detail, not Disney or photoreal live action. Approved direct character references govern identity; Harper retains her established short hair and outfit; Taffy is portly with full cheeks and large rounded ears. Humanoid hands have four fingers plus one thumb and natural wrists. Scrapper is kind beaked ant alien with four arms, two bare clawed legs, metallic-knit sleeveless top, separate teal wrap and canvas powered-tool belt. Private guards wear cream uniforms and cobalt armor. Ship is the approved broad ivory/teal Harrier motorhome, stubby wings, one fin, four side vector nozzles, fixed recessed forward nose radar and missing machinery covers. No external radar dish or pre-Harrier twin engine pods. Clean landscape16:9 single starter frame, no titles, borders, rulers, readable Earth text or montage. Depict the setup just before action; all necessary visible participants and props already present, no duplicated characters or future outcomes prematurely enacted. END LOCK.",
-      "status": "still_pacing_review",
+      "status": "motion_pacing_review",
       "batch": "story-stills-v003",
       "startFrame": 1318,
       "endFrameExclusive": 1398,
@@ -627,6 +662,11 @@
         "start": "line-012:start",
         "end": "36.3.67",
         "grid": "generated/beatmap.json"
+      },
+      "videoSource": "generated/kling-tests/harper-whisper-v001/harper-whisper-original-1080p.mp4",
+      "videoEdit": {
+        "sourceInFrame": 24,
+        "sourceFrames": 80
       }
     },
     {
@@ -635,11 +675,11 @@
       "startAnchor": "line-014:start",
       "title": "The secret is a living society",
       "description": "Reveal the communal comedy on \u201cOpen up the secret room\u201d; a broad audience joins the performance.",
-      "reviewDirection": "Reveal the communal comedy on \u201cOpen up the secret room\u201d; a broad audience joins the performance.",
-      "imageLabel": "Image 120",
-      "starterImage": "generated/storyboard/performance-reveal-v008/image-120.png",
+      "reviewDirection": "Wide opening: fruit offered and ceremoniously redirected. Source 1.00\u20133.00s, natural speed.",
+      "imageLabel": "Image 349 \u00b7 comedy take 1",
+      "starterImage": "generated/storyboard/performance-reveal-v012/image-349.png",
       "promptLock": "TA REMAINDER LOCK v036: Realistic illustrated cinematic desert-colony caper; dimensional natural faces and material detail, not Disney or photoreal live action. Approved direct character references govern identity; Harper retains her established short hair and outfit; Taffy is portly with full cheeks and large rounded ears. Humanoid hands have four fingers plus one thumb and natural wrists. Scrapper is kind beaked ant alien with four arms, two bare clawed legs, metallic-knit sleeveless top, separate teal wrap and canvas powered-tool belt. Private guards wear cream uniforms and cobalt armor. Ship is the approved broad ivory/teal Harrier motorhome, stubby wings, one fin, four side vector nozzles, fixed recessed forward nose radar and missing machinery covers. No external radar dish or pre-Harrier twin engine pods. Clean landscape16:9 single starter frame, no titles, borders, rulers, readable Earth text or montage. Depict the setup just before action; all necessary visible participants and props already present, no duplicated characters or future outcomes prematurely enacted. END LOCK.",
-      "status": "still_pacing_review",
+      "status": "motion_pacing_review",
       "batch": "story-stills-v003",
       "startFrame": 1398,
       "endFrameExclusive": 1446,
@@ -653,6 +693,11 @@
         "start": "line-014:start",
         "end": "37.3.486",
         "grid": "generated/beatmap.json"
+      },
+      "videoSource": "generated/kling-tests/comedy-fruit-exchange-v001/comedy-fruit-exchange-original-1080p.mp4",
+      "videoEdit": {
+        "sourceInFrame": 24,
+        "sourceFrames": 48
       }
     },
     {
@@ -660,12 +705,12 @@
       "sceneId": "LYRIC2",
       "startAnchor": "line-015:start",
       "title": "Come on through",
-      "description": "Harper beckons Taffy into the sheltered aisle. Both remain unnoticed.",
-      "reviewDirection": "Harper beckons Taffy into the sheltered aisle. Both remain unnoticed.",
-      "imageLabel": "Image 122",
-      "starterImage": "generated/storyboard/come-on-through-v002/image-122.png",
+      "description": "Harper and Taffy covertly watch the comedy from the shadowed doorway.",
+      "reviewDirection": "Harper lowers her hand; both settle back beside the doorway and watch the performers negotiate over the fruit.",
+      "imageLabel": "Image 344 \u00b7 motion take 1",
+      "starterImage": "generated/storyboard/come-on-through-v008/image-344.png",
       "promptLock": "TA REMAINDER LOCK v036: Realistic illustrated cinematic desert-colony caper; dimensional natural faces and material detail, not Disney or photoreal live action. Approved direct character references govern identity; Harper retains her established short hair and outfit; Taffy is portly with full cheeks and large rounded ears. Humanoid hands have four fingers plus one thumb and natural wrists. Scrapper is kind beaked ant alien with four arms, two bare clawed legs, metallic-knit sleeveless top, separate teal wrap and canvas powered-tool belt. Private guards wear cream uniforms and cobalt armor. Ship is the approved broad ivory/teal Harrier motorhome, stubby wings, one fin, four side vector nozzles, fixed recessed forward nose radar and missing machinery covers. No external radar dish or pre-Harrier twin engine pods. Clean landscape16:9 single starter frame, no titles, borders, rulers, readable Earth text or montage. Depict the setup just before action; all necessary visible participants and props already present, no duplicated characters or future outcomes prematurely enacted. END LOCK.",
-      "status": "still_pacing_review",
+      "status": "motion_pacing_review",
       "batch": "story-stills-v003",
       "startFrame": 1446,
       "endFrameExclusive": 1553,
@@ -679,6 +724,11 @@
         "start": "line-015:start",
         "end": "40.1.371",
         "grid": "generated/beatmap.json"
+      },
+      "videoSource": "generated/kling-tests/concealed-watch-v001/concealed-watch-original-1080p.mp4",
+      "videoEdit": {
+        "sourceInFrame": 12,
+        "sourceFrames": 107
       }
     },
     {
@@ -687,11 +737,11 @@
       "startAnchor": "line-016:start",
       "title": "Hiding from the surveyors",
       "description": "Human mineral prospectors scan the crater. Concealment makes the hidden city appear unpromising.",
-      "reviewDirection": "Human mineral prospectors scan the crater. Concealment makes the hidden city appear unpromising.",
-      "imageLabel": "Image 123",
+      "reviewDirection": "Scan finds no new signal; crew exchange and instrument work. Source 1.500\u20134.250s, normal speed.",
+      "imageLabel": "Image 123 \u00b7 motion take 1",
       "starterImage": "generated/storyboard/mineral-survey-v003/image-123.png",
       "promptLock": "TA REMAINDER LOCK v036: Realistic illustrated cinematic desert-colony caper; dimensional natural faces and material detail, not Disney or photoreal live action. Approved direct character references govern identity; Harper retains her established short hair and outfit; Taffy is portly with full cheeks and large rounded ears. Humanoid hands have four fingers plus one thumb and natural wrists. Scrapper is kind beaked ant alien with four arms, two bare clawed legs, metallic-knit sleeveless top, separate teal wrap and canvas powered-tool belt. Private guards wear cream uniforms and cobalt armor. Ship is the approved broad ivory/teal Harrier motorhome, stubby wings, one fin, four side vector nozzles, fixed recessed forward nose radar and missing machinery covers. No external radar dish or pre-Harrier twin engine pods. Clean landscape16:9 single starter frame, no titles, borders, rulers, readable Earth text or montage. Depict the setup just before action; all necessary visible participants and props already present, no duplicated characters or future outcomes prematurely enacted. END LOCK.",
-      "status": "still_pacing_review",
+      "status": "motion_pacing_review",
       "batch": "story-stills-v003",
       "startFrame": 1553,
       "endFrameExclusive": 1619,
@@ -705,6 +755,18 @@
         "start": "line-016:start",
         "end": "41.3.456",
         "grid": "generated/beatmap.json"
+      },
+      "videoSource": "generated/kling-tests/survey-scan-v001/survey-scan-original-1080p.mp4",
+      "videoEdit": {
+        "sourceInFrame": 36,
+        "sourceFrames": 66
+      },
+      "transitionIn": {
+        "type": "feathered_iris",
+        "direction": "edges-in",
+        "frames": 16,
+        "alignment": "center",
+        "featherFraction": 0.08
       }
     },
     {
@@ -713,50 +775,68 @@
       "startAnchor": "line-017:start",
       "title": "Faster than we go",
       "description": "The complete survey craft accelerates away; hold on the apparently ordinary crater wall.",
-      "reviewDirection": "The complete survey craft accelerates away; hold on the apparently ordinary crater wall.",
-      "imageLabel": "Image 124",
+      "reviewDirection": "Craft accelerates past the camera and recedes; cut back to comedy after first oh echo. Source 1.500\u20134.875s, normal speed.",
+      "imageLabel": "Image 124 \u00b7 motion take 1",
       "starterImage": "generated/storyboard/survey-flyby-v001/image-124.png",
       "promptLock": "TA REMAINDER LOCK v036: Realistic illustrated cinematic desert-colony caper; dimensional natural faces and material detail, not Disney or photoreal live action. Approved direct character references govern identity; Harper retains her established short hair and outfit; Taffy is portly with full cheeks and large rounded ears. Humanoid hands have four fingers plus one thumb and natural wrists. Scrapper is kind beaked ant alien with four arms, two bare clawed legs, metallic-knit sleeveless top, separate teal wrap and canvas powered-tool belt. Private guards wear cream uniforms and cobalt armor. Ship is the approved broad ivory/teal Harrier motorhome, stubby wings, one fin, four side vector nozzles, fixed recessed forward nose radar and missing machinery covers. No external radar dish or pre-Harrier twin engine pods. Clean landscape16:9 single starter frame, no titles, borders, rulers, readable Earth text or montage. Depict the setup just before action; all necessary visible participants and props already present, no duplicated characters or future outcomes prematurely enacted. END LOCK.",
-      "status": "still_pacing_review",
+      "status": "motion_pacing_review",
       "batch": "story-stills-v003",
       "startFrame": 1619,
-      "endFrameExclusive": 1744,
-      "frames": 125,
+      "endFrameExclusive": 1700,
+      "frames": 81,
       "startSeconds": 67.45833333333333,
-      "endSeconds": 72.66666666666667,
+      "endSeconds": 70.83333333333333,
       "start": "41.3.456",
-      "end": "44.3.21",
-      "seconds": 5.208333333333333,
+      "end": "43.3.0",
+      "seconds": 3.375,
       "boundaryBasis": {
         "start": "line-017:start",
-        "end": "44.3.21",
+        "end": "43.3.0",
         "grid": "generated/beatmap.json"
+      },
+      "videoSource": "generated/kling-tests/survey-departure-v001/survey-departure-original-1080p.mp4",
+      "videoEdit": {
+        "sourceInFrame": 36,
+        "sourceFrames": 81
       }
     },
     {
       "id": "L2-I125",
       "sceneId": "LYRIC2",
-      "startAnchor": "line-018:start",
+      "startAnchor": "43.3.0",
       "title": "Back to the comedy",
       "description": "The woodlouse reaches for the offered snack; performers play the comic beat.",
-      "reviewDirection": "The woodlouse reaches for the offered snack; performers play the comic beat.",
-      "imageLabel": "Image 125",
-      "starterImage": "generated/storyboard/comedy-close-v001/image-125.png",
+      "reviewDirection": "Earlier return after first oh echo: finish camera push, fruit-taking action, drop and reaction. Source 5.625\u201311.000s, normal speed.",
+      "imageLabel": "Image 349 \u00b7 comedy take 1",
+      "starterImage": "generated/storyboard/performance-reveal-v012/image-349.png",
       "promptLock": "TA REMAINDER LOCK v036: Realistic illustrated cinematic desert-colony caper; dimensional natural faces and material detail, not Disney or photoreal live action. Approved direct character references govern identity; Harper retains her established short hair and outfit; Taffy is portly with full cheeks and large rounded ears. Humanoid hands have four fingers plus one thumb and natural wrists. Scrapper is kind beaked ant alien with four arms, two bare clawed legs, metallic-knit sleeveless top, separate teal wrap and canvas powered-tool belt. Private guards wear cream uniforms and cobalt armor. Ship is the approved broad ivory/teal Harrier motorhome, stubby wings, one fin, four side vector nozzles, fixed recessed forward nose radar and missing machinery covers. No external radar dish or pre-Harrier twin engine pods. Clean landscape16:9 single starter frame, no titles, borders, rulers, readable Earth text or montage. Depict the setup just before action; all necessary visible participants and props already present, no duplicated characters or future outcomes prematurely enacted. END LOCK.",
-      "status": "still_pacing_review",
+      "status": "motion_pacing_review",
       "batch": "story-stills-v003",
-      "startFrame": 1744,
+      "startFrame": 1700,
       "endFrameExclusive": 1829,
-      "frames": 85,
-      "startSeconds": 72.66666666666667,
+      "frames": 129,
+      "startSeconds": 70.83333333333333,
       "endSeconds": 76.20833333333333,
-      "start": "44.3.21",
+      "start": "43.3.0",
       "end": "46.2.831",
-      "seconds": 3.5416666666666665,
+      "seconds": 5.375,
       "boundaryBasis": {
-        "start": "line-018:start",
+        "start": "43.3.0",
         "end": "46.2.831",
-        "grid": "generated/beatmap.json"
+        "grid": "generated/beatmap.json",
+        "note": "Trial cut after first oh echo; bar43 beat3. Echo alignment requires listening review because lyric echo timings are approximate."
+      },
+      "videoSource": "generated/kling-tests/comedy-fruit-exchange-v001/comedy-fruit-exchange-original-1080p.mp4",
+      "videoEdit": {
+        "sourceInFrame": 135,
+        "sourceFrames": 129
+      },
+      "transitionIn": {
+        "type": "feathered_iris",
+        "direction": "center-out",
+        "frames": 16,
+        "alignment": "center",
+        "featherFraction": 0.08
       }
     },
     {
@@ -764,12 +844,12 @@
       "sceneId": "LYRIC2",
       "startAnchor": "line-019:start",
       "title": "Still here together",
-      "description": "Taffy suppresses a laugh; Harper shares the moment. They have not yet noticed the guard.",
-      "reviewDirection": "Taffy suppresses a laugh; Harper shares the moment. They have not yet noticed the guard.",
-      "imageLabel": "Image 127",
-      "starterImage": "generated/storyboard/quiet-laughter-v001/image-127.png",
+      "description": "Taffy laughs; Harper shushes him; he suppresses the laugh.",
+      "reviewDirection": "Taffy laughs, Harper shushes, and he settles sheepishly. Source 1.000\u20135.500s, normal speed.",
+      "imageLabel": "Image 350 \u00b7 motion take 1",
+      "starterImage": "generated/storyboard/quiet-laughter-v002/image-350.png",
       "promptLock": "TA REMAINDER LOCK v036: Realistic illustrated cinematic desert-colony caper; dimensional natural faces and material detail, not Disney or photoreal live action. Approved direct character references govern identity; Harper retains her established short hair and outfit; Taffy is portly with full cheeks and large rounded ears. Humanoid hands have four fingers plus one thumb and natural wrists. Scrapper is kind beaked ant alien with four arms, two bare clawed legs, metallic-knit sleeveless top, separate teal wrap and canvas powered-tool belt. Private guards wear cream uniforms and cobalt armor. Ship is the approved broad ivory/teal Harrier motorhome, stubby wings, one fin, four side vector nozzles, fixed recessed forward nose radar and missing machinery covers. No external radar dish or pre-Harrier twin engine pods. Clean landscape16:9 single starter frame, no titles, borders, rulers, readable Earth text or montage. Depict the setup just before action; all necessary visible participants and props already present, no duplicated characters or future outcomes prematurely enacted. END LOCK.",
-      "status": "still_pacing_review",
+      "status": "motion_pacing_review",
       "batch": "story-stills-v003",
       "startFrame": 1829,
       "endFrameExclusive": 1937,
@@ -783,6 +863,11 @@
         "start": "line-019:start",
         "end": "48.4.793",
         "grid": "generated/beatmap.json"
+      },
+      "videoSource": "generated/kling-tests/quiet-laughter-v001/quiet-laughter-original-1080p.mp4",
+      "videoEdit": {
+        "sourceInFrame": 24,
+        "sourceFrames": 108
       }
     },
     {
@@ -790,12 +875,12 @@
       "sceneId": "LYRIC2",
       "startAnchor": "line-020:start",
       "title": "Backing into the waiting guard",
-      "description": "Detected, they recoil into the guard already behind them. His lamp reveals the encounter.",
-      "reviewDirection": "Detected, they recoil into the guard already behind them. His lamp reveals the encounter.",
-      "imageLabel": "Image 132",
-      "starterImage": "generated/storyboard/sink-on-back-v005/image-132.png",
+      "description": "The sentry catches their attention; they turn in surprise and offer an apologetic explanation.",
+      "reviewDirection": "Straight cut into the surprised turn, then apologetic exchange. Source 2.250\u20135.750s; opening reset omitted.",
+      "imageLabel": "Image 338 \u00b7 motion take 1",
+      "starterImage": "generated/storyboard/sink-on-back-v006/image-338.png",
       "promptLock": "TA REMAINDER LOCK v036: Realistic illustrated cinematic desert-colony caper; dimensional natural faces and material detail, not Disney or photoreal live action. Approved direct character references govern identity; Harper retains her established short hair and outfit; Taffy is portly with full cheeks and large rounded ears. Humanoid hands have four fingers plus one thumb and natural wrists. Scrapper is kind beaked ant alien with four arms, two bare clawed legs, metallic-knit sleeveless top, separate teal wrap and canvas powered-tool belt. Private guards wear cream uniforms and cobalt armor. Ship is the approved broad ivory/teal Harrier motorhome, stubby wings, one fin, four side vector nozzles, fixed recessed forward nose radar and missing machinery covers. No external radar dish or pre-Harrier twin engine pods. Clean landscape16:9 single starter frame, no titles, borders, rulers, readable Earth text or montage. Depict the setup just before action; all necessary visible participants and props already present, no duplicated characters or future outcomes prematurely enacted. END LOCK.",
-      "status": "still_pacing_review",
+      "status": "motion_pacing_review",
       "batch": "story-stills-v003",
       "startFrame": 1937,
       "endFrameExclusive": 2021,
@@ -809,6 +894,11 @@
         "start": "line-020:start",
         "end": "50.4.560",
         "grid": "generated/beatmap.json"
+      },
+      "videoSource": "generated/kling-tests/sentry-discovery-v001/sentry-discovery-original-1080p.mp4",
+      "videoEdit": {
+        "sourceInFrame": 54,
+        "sourceFrames": 84
       }
     },
     {
@@ -817,11 +907,11 @@
       "startAnchor": "line-021:end",
       "title": "A courteous direction",
       "description": "Reverse angle: the guard gestures down the hall. Polite guidance also removes their freedom to roam.",
-      "reviewDirection": "Reverse angle: the guard gestures down the hall. Polite guidance also removes their freedom to roam.",
-      "imageLabel": "Image 133",
-      "starterImage": "generated/storyboard/guard-direction-v001/image-133.png",
+      "reviewDirection": "Late walking passage: Taffy explains, Harper quiets him and turns forward. Natural speed; quarter-second tail retained for dissolve.",
+      "imageLabel": "Image 351 \u00b7 motion take 1",
+      "starterImage": "generated/storyboard/guard-direction-v002/image-351.png",
       "promptLock": "TA REMAINDER LOCK v036: Realistic illustrated cinematic desert-colony caper; dimensional natural faces and material detail, not Disney or photoreal live action. Approved direct character references govern identity; Harper retains her established short hair and outfit; Taffy is portly with full cheeks and large rounded ears. Humanoid hands have four fingers plus one thumb and natural wrists. Scrapper is kind beaked ant alien with four arms, two bare clawed legs, metallic-knit sleeveless top, separate teal wrap and canvas powered-tool belt. Private guards wear cream uniforms and cobalt armor. Ship is the approved broad ivory/teal Harrier motorhome, stubby wings, one fin, four side vector nozzles, fixed recessed forward nose radar and missing machinery covers. No external radar dish or pre-Harrier twin engine pods. Clean landscape16:9 single starter frame, no titles, borders, rulers, readable Earth text or montage. Depict the setup just before action; all necessary visible participants and props already present, no duplicated characters or future outcomes prematurely enacted. END LOCK.",
-      "status": "still_pacing_review",
+      "status": "motion_pacing_review",
       "batch": "story-stills-v003",
       "startFrame": 2021,
       "endFrameExclusive": 2155,
@@ -835,6 +925,11 @@
         "start": "line-021:end",
         "end": "53.4.943",
         "grid": "generated/beatmap.json"
+      },
+      "videoSource": "generated/kling-tests/escorted-walk-v001/escorted-walk-original-1080p.mp4",
+      "videoEdit": {
+        "sourceInFrame": 52,
+        "sourceFrames": 134
       }
     },
     {
@@ -843,11 +938,11 @@
       "startAnchor": "54.1",
       "title": "Comfortable hospitality",
       "description": "Arrive in the waiting chamber: food, curved seating and a welcoming host. Settle before the story.",
-      "reviewDirection": "Arrive in the waiting chamber: food, curved seating and a welcoming host. Settle before the story.",
-      "imageLabel": "Image 188",
+      "reviewDirection": "Historian offers couch then food; Taffy notices and starts toward the tray. Gentle camera push. Short dissolve into seated story.",
+      "imageLabel": "Image 188 \u00b7 motion take 1",
       "starterImage": "generated/storyboard/guest-arrival-v008/image-188.png",
       "promptLock": "TA REMAINDER LOCK v036: Realistic illustrated cinematic desert-colony caper; dimensional natural faces and material detail, not Disney or photoreal live action. Approved direct character references govern identity; Harper retains her established short hair and outfit; Taffy is portly with full cheeks and large rounded ears. Humanoid hands have four fingers plus one thumb and natural wrists. Scrapper is kind beaked ant alien with four arms, two bare clawed legs, metallic-knit sleeveless top, separate teal wrap and canvas powered-tool belt. Private guards wear cream uniforms and cobalt armor. Ship is the approved broad ivory/teal Harrier motorhome, stubby wings, one fin, four side vector nozzles, fixed recessed forward nose radar and missing machinery covers. No external radar dish or pre-Harrier twin engine pods. Clean landscape16:9 single starter frame, no titles, borders, rulers, readable Earth text or montage. Depict the setup just before action; all necessary visible participants and props already present, no duplicated characters or future outcomes prematurely enacted. END LOCK.",
-      "status": "still_pacing_review",
+      "status": "motion_pacing_review",
       "batch": "story-stills-v005",
       "startFrame": 2155,
       "endFrameExclusive": 2242,
@@ -862,7 +957,17 @@
         "end": "56.1.21",
         "grid": "generated/beatmap.json"
       },
-      "starterApproval": true
+      "starterApproval": true,
+      "videoSource": "generated/kling-tests/chamber-welcome-v001/chamber-welcome-original-1080p.mp4",
+      "videoEdit": {
+        "sourceInFrame": 36,
+        "sourceFrames": 87
+      },
+      "transitionIn": {
+        "type": "dissolve",
+        "frames": 12,
+        "alignment": "center"
+      }
     },
     {
       "id": "L5-I156",
@@ -870,10 +975,10 @@
       "startAnchor": "56.1",
       "title": "Before they understand",
       "description": "The storyteller begins. Harper and Taffy both look worried and puzzled; neither smiles. Contrast with their different responses afterward.",
-      "reviewDirection": "The storyteller begins. Harper and Taffy both look worried and puzzled; neither smiles. Contrast with their different responses afterward.",
-      "imageLabel": "Image 189",
+      "reviewDirection": "Historian begins the story; seated Harper and Taffy listen with small nods. Short dissolve implies elapsed time.",
+      "imageLabel": "Image 189 \u00b7 motion take 1",
       "starterImage": "generated/storyboard/story-listening-intro-v002/image-189.png",
-      "status": "still_pacing_review",
+      "status": "motion_pacing_review",
       "promptLock": "TA REMAINDER LOCK v036: Realistic illustrated cinematic desert-colony caper; dimensional natural faces and material detail, not Disney or photoreal live action. Approved direct character references govern identity; Harper retains her established short hair and outfit; Taffy is portly with full cheeks and large rounded ears. Humanoid hands have four fingers plus one thumb and natural wrists. Scrapper is kind beaked ant alien with four arms, two bare clawed legs, metallic-knit sleeveless top, separate teal wrap and canvas powered-tool belt. Private guards wear cream uniforms and cobalt armor. Ship is the approved broad ivory/teal Harrier motorhome, stubby wings, one fin, four side vector nozzles, fixed recessed forward nose radar and missing machinery covers. No external radar dish or pre-Harrier twin engine pods. Clean landscape16:9 single starter frame, no titles, borders, rulers, readable Earth text or montage. Depict the setup just before action; all necessary visible participants and props already present, no duplicated characters or future outcomes prematurely enacted. END LOCK.",
       "batch": "story-stills-v005",
       "startFrame": 2242,
@@ -889,7 +994,17 @@
         "end": "57.1.884",
         "grid": "generated/beatmap.json"
       },
-      "starterApproval": true
+      "starterApproval": true,
+      "videoSource": "generated/kling-tests/story-introduction-v001/story-introduction-original-1080p.mp4",
+      "videoEdit": {
+        "sourceInFrame": 30,
+        "sourceFrames": 53
+      },
+      "transitionIn": {
+        "type": "dissolve",
+        "frames": 12,
+        "alignment": "center"
+      }
     },
     {
       "id": "L3-I148",
@@ -1197,10 +1312,10 @@
       "startAnchor": "line-030:start",
       "title": "A smile and an understanding",
       "description": "Only Taffy smiles in fascination. Harper is serious and thoughtful, understanding why the civilization must remain hidden.",
-      "reviewDirection": "Only Taffy smiles in fascination. Harper is serious and thoughtful, understanding why the civilization must remain hidden.",
-      "imageLabel": "Image 190",
+      "reviewDirection": "Source2.500\u20134.417s: Taffy's delighted smile settles while Harper reacts thoughtfully. Original46-frame timing and incoming dissolve preserved.",
+      "imageLabel": "Image 190 \u00b7 motion take 1",
       "starterImage": "generated/storyboard/story-listening-response-v002/image-190.png",
-      "status": "still_pacing_review",
+      "status": "motion_pacing_review",
       "promptLock": "TA REMAINDER LOCK v036: Realistic illustrated cinematic desert-colony caper; dimensional natural faces and material detail, not Disney or photoreal live action. Approved direct character references govern identity; Harper retains her established short hair and outfit; Taffy is portly with full cheeks and large rounded ears. Humanoid hands have four fingers plus one thumb and natural wrists. Scrapper is kind beaked ant alien with four arms, two bare clawed legs, metallic-knit sleeveless top, separate teal wrap and canvas powered-tool belt. Private guards wear cream uniforms and cobalt armor. Ship is the approved broad ivory/teal Harrier motorhome, stubby wings, one fin, four side vector nozzles, fixed recessed forward nose radar and missing machinery covers. No external radar dish or pre-Harrier twin engine pods. Clean landscape16:9 single starter frame, no titles, borders, rulers, readable Earth text or montage. Depict the setup just before action; all necessary visible participants and props already present, no duplicated characters or future outcomes prematurely enacted. END LOCK.",
       "batch": "story-stills-v004",
       "startFrame": 2877,
@@ -1221,142 +1336,117 @@
         "frames": 6,
         "alignment": "center"
       },
-      "starterApproval": true
+      "starterApproval": true,
+      "videoSource": "generated/kling-tests/story-response-v001/story-response-original-1080p.mp4",
+      "videoEdit": {
+        "sourceInFrame": 60,
+        "sourceFrames": 46
+      }
     },
     {
       "id": "L9-I191",
       "sceneId": "L9",
-      "startAnchor": "line-031:start",
+      "startAnchor": "71.3.931",
       "title": "The historian leaves",
-      "description": "Brief departure glimpse, then a passage-of-time dissolve to Harper already using the small terminal.",
-      "reviewDirection": "Historian leaves. Hold9frames, then24-frame soft left-to-right wipe to later room, finishing on Open up the secret room.",
+      "description": "Historian leaves while Taffy eats. Harper notices the terminal. A longer clean departure before the time transition.",
+      "reviewDirection": "Longer departure: parting gesture, Taffy eats, Harper notices controls.6-frame dissolve in;12-frame time-passage wipe out.",
       "starterImage": "generated/storyboard/storyteller-departure-v003/image-191.png",
-      "imageLabel": "Image 191",
+      "imageLabel": "Image 191 \u00b7 motion take 1",
       "starterApproval": true,
-      "status": "still_transition_review",
+      "status": "motion_pacing_review",
       "promptLock": "TA REMAINDER LOCK v036: Realistic illustrated cinematic desert-colony caper; dimensional natural faces and material detail, not Disney or photoreal live action. Approved direct character references govern identity; Harper retains her established short hair and outfit; Taffy is portly with full cheeks and large rounded ears. Humanoid hands have four fingers plus one thumb and natural wrists. Scrapper is kind beaked ant alien with four arms, two bare clawed legs, metallic-knit sleeveless top, separate teal wrap and canvas powered-tool belt. Private guards wear cream uniforms and cobalt armor. Ship is the approved broad ivory/teal Harrier motorhome, stubby wings, one fin, four side vector nozzles, fixed recessed forward nose radar and missing machinery covers. No external radar dish or pre-Harrier twin engine pods. Clean landscape16:9 single starter frame, no titles, borders, rulers, readable Earth text or montage. Depict the setup just before action; all necessary visible participants and props already present, no duplicated characters or future outcomes prematurely enacted. END LOCK.",
-      "batch": "story-stills-v012",
+      "batch": "story-stills-v068",
       "startFrame": 2923,
-      "endFrameExclusive": 2956,
-      "frames": 33,
+      "endFrameExclusive": 2977,
+      "frames": 54,
       "startSeconds": 121.79166666666667,
-      "endSeconds": 123.16666666666667,
+      "endSeconds": 124.04166666666667,
       "start": "71.3.931",
-      "end": "72.3.25",
-      "seconds": 1.375
+      "end": "72.4.930",
+      "seconds": 2.25,
+      "videoSource": "generated/kling-tests/historian-departure-v001/historian-departure-original-1080p.mp4",
+      "videoEdit": {
+        "sourceInFrame": 24,
+        "sourceFrames": 54
+      },
+      "transitionIn": {
+        "type": "dissolve",
+        "frames": 6,
+        "alignment": "center"
+      },
+      "boundaryBasis": {
+        "start": "71.3.931",
+        "end": "72.4.930",
+        "grid": "generated/beatmap.json"
+      }
     },
     {
       "id": "L9-I192",
       "sceneId": "L9",
-      "startAnchor": "line-032:start",
-      "title": "A little later \u2014 Harper investigates",
-      "description": "Dimmer same room, food eaten, historian gone; Harper works at the small terminal and Taffy watches.",
-      "reviewDirection": "Settle after the one-second time-passage wipe; Harper has already accessed the small terminal.",
+      "startAnchor": "73.1",
+      "title": "37A \u2014 Harper works; Taffy joins",
+      "description": "Source0.292\u20133.000s. Harper explores controls, Taffy rises and joins. Cut before terminal starts sliding.",
+      "reviewDirection": "Source0.292\u20133.000s. Harper explores controls, Taffy rises and joins. Cut before terminal starts sliding.",
       "starterImage": "generated/storyboard/terminal-later-v001/image-192.png",
-      "imageLabel": "Image 192",
-      "starterApproval": false,
-      "status": "starter_and_transition_review",
+      "imageLabel": "Image192 \u00b7 motion take1 \u00b7 split edit",
+      "starterApproval": true,
+      "status": "motion_pacing_review",
       "transitionIn": {
         "type": "feathered_wipe",
-        "frames": 24,
-        "alignment": "end",
+        "frames": 12,
+        "alignment": "center",
         "direction": "left-to-right",
-        "featherFraction": 0.3
+        "featherFraction": 0.4
       },
       "promptLock": "TA REMAINDER LOCK v036: Realistic illustrated cinematic desert-colony caper; dimensional natural faces and material detail, not Disney or photoreal live action. Approved direct character references govern identity; Harper retains her established short hair and outfit; Taffy is portly with full cheeks and large rounded ears. Humanoid hands have four fingers plus one thumb and natural wrists. Scrapper is kind beaked ant alien with four arms, two bare clawed legs, metallic-knit sleeveless top, separate teal wrap and canvas powered-tool belt. Private guards wear cream uniforms and cobalt armor. Ship is the approved broad ivory/teal Harrier motorhome, stubby wings, one fin, four side vector nozzles, fixed recessed forward nose radar and missing machinery covers. No external radar dish or pre-Harrier twin engine pods. Clean landscape16:9 single starter frame, no titles, borders, rulers, readable Earth text or montage. Depict the setup just before action; all necessary visible participants and props already present, no duplicated characters or future outcomes prematurely enacted. END LOCK.",
-      "batch": "story-stills-v014",
-      "startFrame": 2956,
-      "endFrameExclusive": 2968,
-      "frames": 12,
-      "startSeconds": 123.16666666666667,
-      "endSeconds": 123.66666666666667,
-      "start": "72.3.25",
-      "end": "72.4.128",
-      "animaticTreatment": "static_hold",
-      "seconds": 0.5,
+      "batch": "story-stills-v069",
+      "startFrame": 2977,
+      "endFrameExclusive": 3042,
+      "frames": 65,
+      "startSeconds": 124.04166666666667,
+      "endSeconds": 126.75,
+      "start": "72.4.930",
+      "end": "74.2.951",
+      "seconds": 2.7083333333333335,
       "boundaryBasis": {
-        "start": "line-032:start",
-        "end": "72.4.128",
+        "start": "72.4.930",
+        "end": "74.2.951",
         "grid": "generated/beatmap.json"
+      },
+      "actionReferenceImage": "generated/storyboard/terminal-explanation-v001/image-195.png",
+      "videoSource": "generated/kling-tests/terminal-discovery-v001/terminal-discovery-original-1080p.mp4",
+      "videoEdit": {
+        "sourceInFrame": 7,
+        "sourceFrames": 65
       }
     },
     {
-      "id": "L10-I194",
-      "sceneId": "L10",
-      "startAnchor": "72.4.119",
-      "title": "A familiar entrance on the screen",
-      "description": "Harper studies the entrance diagram. Hacking access is already established; no typing montage.",
-      "reviewDirection": "Harper studies the entrance diagram. Hacking access is already established; no typing montage.",
-      "starterImage": "generated/storyboard/terminal-close-v002/image-194.png",
-      "imageLabel": "Image 194",
-      "status": "animatic_still_review",
-      "animaticTreatment": "static_hold",
+      "id": "L9-I192-B",
+      "startAnchor": "74.3",
+      "title": "37B \u2014 The entrance control",
       "promptLock": "TA REMAINDER LOCK v036: Realistic illustrated cinematic desert-colony caper; dimensional natural faces and material detail, not Disney or photoreal live action. Approved direct character references govern identity; Harper retains her established short hair and outfit; Taffy is portly with full cheeks and large rounded ears. Humanoid hands have four fingers plus one thumb and natural wrists. Scrapper is kind beaked ant alien with four arms, two bare clawed legs, metallic-knit sleeveless top, separate teal wrap and canvas powered-tool belt. Private guards wear cream uniforms and cobalt armor. Ship is the approved broad ivory/teal Harrier motorhome, stubby wings, one fin, four side vector nozzles, fixed recessed forward nose radar and missing machinery covers. No external radar dish or pre-Harrier twin engine pods. Clean landscape16:9 single starter frame, no titles, borders, rulers, readable Earth text or montage. Depict the setup just before action; all necessary visible participants and props already present, no duplicated characters or future outcomes prematurely enacted. END LOCK.",
-      "batch": "story-stills-v014",
-      "startFrame": 2968,
-      "endFrameExclusive": 3004,
-      "frames": 36,
-      "startSeconds": 123.66666666666667,
-      "endSeconds": 125.16666666666667,
-      "start": "72.4.128",
-      "end": "73.3.451",
-      "seconds": 1.5,
-      "boundaryBasis": {
-        "start": "72.4.119",
-        "end": "73.3.451",
-        "grid": "generated/beatmap.json"
-      }
-    },
-    {
-      "id": "L10-I31",
-      "sceneId": "L10",
-      "startAnchor": "line-033:start",
-      "title": "Recognizing the entrance",
-      "description": "Brief visual recall of the exposed entrance, NOT a present-day concealment shutdown.",
-      "reviewDirection": "Brief visual recall of the exposed entrance, NOT a present-day concealment shutdown.",
-      "starterImage": "generated/storyboard/crater-exterior-v004/image-31.png",
-      "imageLabel": "Image 31",
-      "status": "animatic_still_review",
-      "animaticTreatment": "static_hold",
-      "promptLock": "TA REMAINDER LOCK v036: Realistic illustrated cinematic desert-colony caper; dimensional natural faces and material detail, not Disney or photoreal live action. Approved direct character references govern identity; Harper retains her established short hair and outfit; Taffy is portly with full cheeks and large rounded ears. Humanoid hands have four fingers plus one thumb and natural wrists. Scrapper is kind beaked ant alien with four arms, two bare clawed legs, metallic-knit sleeveless top, separate teal wrap and canvas powered-tool belt. Private guards wear cream uniforms and cobalt armor. Ship is the approved broad ivory/teal Harrier motorhome, stubby wings, one fin, four side vector nozzles, fixed recessed forward nose radar and missing machinery covers. No external radar dish or pre-Harrier twin engine pods. Clean landscape16:9 single starter frame, no titles, borders, rulers, readable Earth text or montage. Depict the setup just before action; all necessary visible participants and props already present, no duplicated characters or future outcomes prematurely enacted. END LOCK.",
-      "batch": "story-stills-v014",
-      "startFrame": 3004,
-      "endFrameExclusive": 3019,
-      "frames": 15,
-      "startSeconds": 125.16666666666667,
-      "endSeconds": 125.79166666666667,
-      "start": "73.3.451",
-      "end": "73.4.821",
-      "seconds": 0.625,
-      "boundaryBasis": {
-        "start": "line-033:start",
-        "end": "73.4.821",
-        "grid": "generated/beatmap.json"
-      }
-    },
-    {
-      "id": "L10-I195",
-      "sceneId": "L10",
-      "startAnchor": "73.4.844",
-      "title": "A possible way out",
-      "description": "Taffy joins Harper at the terminal. She quietly explains the available exit control without activating it.",
-      "reviewDirection": "Taffy joins Harper at the terminal. She quietly explains the available exit control without activating it.",
-      "starterImage": "generated/storyboard/terminal-explanation-v001/image-195.png",
-      "imageLabel": "Image 195",
-      "status": "animatic_still_review",
-      "animaticTreatment": "static_hold",
-      "promptLock": "TA REMAINDER LOCK v036: Realistic illustrated cinematic desert-colony caper; dimensional natural faces and material detail, not Disney or photoreal live action. Approved direct character references govern identity; Harper retains her established short hair and outfit; Taffy is portly with full cheeks and large rounded ears. Humanoid hands have four fingers plus one thumb and natural wrists. Scrapper is kind beaked ant alien with four arms, two bare clawed legs, metallic-knit sleeveless top, separate teal wrap and canvas powered-tool belt. Private guards wear cream uniforms and cobalt armor. Ship is the approved broad ivory/teal Harrier motorhome, stubby wings, one fin, four side vector nozzles, fixed recessed forward nose radar and missing machinery covers. No external radar dish or pre-Harrier twin engine pods. Clean landscape16:9 single starter frame, no titles, borders, rulers, readable Earth text or montage. Depict the setup just before action; all necessary visible participants and props already present, no duplicated characters or future outcomes prematurely enacted. END LOCK.",
-      "batch": "story-stills-v014",
-      "startFrame": 3019,
+      "status": "motion_pacing_review",
+      "batch": "story-stills-v069",
+      "startFrame": 3042,
       "endFrameExclusive": 3113,
-      "frames": 94,
-      "startSeconds": 125.79166666666667,
+      "frames": 71,
+      "startSeconds": 126.75,
       "endSeconds": 129.70833333333334,
-      "start": "73.4.821",
+      "start": "74.2.951",
       "end": "76.1.535",
-      "seconds": 3.9166666666666665,
+      "videoSource": "generated/kling-tests/terminal-discovery-v001/terminal-discovery-original-1080p.mp4",
+      "videoEdit": {
+        "sourceInFrame": 120,
+        "sourceFrames": 71
+      },
+      "seconds": 2.9583333333333335,
+      "description": "Source5.000\u20137.958s. Hard cut to settled closer view, skipping terminal movement; Harper explains the entrance diagram.",
+      "reviewDirection": "Source5.000\u20137.958s. Hard cut to settled closer view, skipping terminal movement; Harper explains the entrance diagram.",
+      "imageLabel": "Image192 \u00b7 motion take1 \u00b7 split edit",
+      "starterImage": "generated/storyboard/terminal-later-v001/image-192.png",
+      "starterApproval": true,
       "boundaryBasis": {
-        "start": "73.4.844",
+        "start": "74.2.951",
         "end": "76.1.535",
         "grid": "generated/beatmap.json"
       }
@@ -1364,16 +1454,15 @@
     {
       "id": "L10-I196",
       "sceneId": "L10",
-      "startAnchor": "line-034:start",
-      "title": "What opening it would expose",
-      "description": "SCREEN SIMULATION: concealment could be removed, exposing their hosts. The real entrance remains hidden.",
-      "reviewDirection": "SCREEN SIMULATION: concealment could be removed, exposing their hosts. The real entrance remains hidden.",
-      "starterImage": "generated/storyboard/terminal-insert-v001/image-196.png",
-      "imageLabel": "Image 196",
-      "status": "animatic_still_review",
-      "animaticTreatment": "static_hold",
+      "startAnchor": "76.1.535",
+      "title": "Entrance control preview",
+      "description": "Harper demonstrates access on the terminal: closed amber barrier clears and schematic turns green.",
+      "reviewDirection": "SCREEN PREVIEW ONLY: finger slides; amber barrier clears and schematic turns green. Physical buttons remain unpressed.",
+      "starterImage": "generated/storyboard/terminal-insert-v002/image-352.png",
+      "imageLabel": "Image 352 \u00b7 motion take 1",
+      "status": "motion_pacing_review",
       "promptLock": "TA REMAINDER LOCK v036: Realistic illustrated cinematic desert-colony caper; dimensional natural faces and material detail, not Disney or photoreal live action. Approved direct character references govern identity; Harper retains her established short hair and outfit; Taffy is portly with full cheeks and large rounded ears. Humanoid hands have four fingers plus one thumb and natural wrists. Scrapper is kind beaked ant alien with four arms, two bare clawed legs, metallic-knit sleeveless top, separate teal wrap and canvas powered-tool belt. Private guards wear cream uniforms and cobalt armor. Ship is the approved broad ivory/teal Harrier motorhome, stubby wings, one fin, four side vector nozzles, fixed recessed forward nose radar and missing machinery covers. No external radar dish or pre-Harrier twin engine pods. Clean landscape16:9 single starter frame, no titles, borders, rulers, readable Earth text or montage. Depict the setup just before action; all necessary visible participants and props already present, no duplicated characters or future outcomes prematurely enacted. END LOCK.",
-      "batch": "story-stills-v014",
+      "batch": "story-stills-v070",
       "startFrame": 3113,
       "endFrameExclusive": 3177,
       "frames": 64,
@@ -1383,121 +1472,136 @@
       "end": "77.3.464",
       "seconds": 2.6666666666666665,
       "boundaryBasis": {
-        "start": "line-034:start",
+        "start": "76.1.535",
         "end": "77.3.464",
         "grid": "generated/beatmap.json"
+      },
+      "starterCandidate": {
+        "path": "generated/storyboard/terminal-insert-v002/image-352.png",
+        "imageLabel": "Image 352",
+        "status": "approved",
+        "reference": "production/terminal-insert-v002/shot38-last-frame.png"
+      },
+      "starterApproval": true,
+      "videoSource": "generated/kling-tests/terminal-preview-v001/terminal-preview-original-1080p.mp4",
+      "videoEdit": {
+        "sourceInFrame": 24,
+        "sourceFrames": 64
       }
     },
     {
-      "id": "L11-I200",
-      "sceneId": "L11",
-      "startAnchor": "line-035:start",
-      "title": "Absorbed, then interrupted \u2014 one continuous shot",
-      "description": "0\u20132.42s absorbed at terminal; 2.42\u20135.25s pull back to historian and startled turn. Reverse-generation plan from200; still represents ending pose, not animated footage.",
-      "reviewDirection": "0\u20132.42s absorbed at terminal; 2.42\u20135.25s pull back to historian and startled turn. Reverse-generation plan from200; still represents ending pose, not animated footage.",
-      "starterImage": "generated/storyboard/historian-summons-v003/image-200.png",
-      "imageLabel": "Image 200",
-      "status": "animatic_still_review",
-      "animaticTreatment": "static_hold",
+      "id": "L11-REACTION",
+      "startAnchor": "77.3.464",
+      "title": "Interrupted at the terminal",
+      "description": "Harper hides the entrance controls as someone arrives; Taffy follows her startled gaze.",
       "promptLock": "TA REMAINDER LOCK v036: Realistic illustrated cinematic desert-colony caper; dimensional natural faces and material detail, not Disney or photoreal live action. Approved direct character references govern identity; Harper retains her established short hair and outfit; Taffy is portly with full cheeks and large rounded ears. Humanoid hands have four fingers plus one thumb and natural wrists. Scrapper is kind beaked ant alien with four arms, two bare clawed legs, metallic-knit sleeveless top, separate teal wrap and canvas powered-tool belt. Private guards wear cream uniforms and cobalt armor. Ship is the approved broad ivory/teal Harrier motorhome, stubby wings, one fin, four side vector nozzles, fixed recessed forward nose radar and missing machinery covers. No external radar dish or pre-Harrier twin engine pods. Clean landscape16:9 single starter frame, no titles, borders, rulers, readable Earth text or montage. Depict the setup just before action; all necessary visible participants and props already present, no duplicated characters or future outcomes prematurely enacted. END LOCK.",
-      "batch": "story-stills-v015",
+      "status": "motion_pacing_review",
+      "batch": "story-stills-v071",
       "startFrame": 3177,
-      "endFrameExclusive": 3303,
-      "frames": 126,
+      "endFrameExclusive": 3235,
+      "frames": 58,
       "startSeconds": 132.375,
-      "endSeconds": 137.625,
+      "endSeconds": 134.79166666666666,
       "start": "77.3.464",
-      "end": "80.3.133",
-      "seconds": 5.25,
+      "end": "78.4.811",
+      "seconds": 2.4166666666666665,
       "boundaryBasis": {
-        "start": "line-035:start",
-        "end": "80.3.133",
+        "start": "77.3.464",
+        "end": "78.4.811",
         "grid": "generated/beatmap.json"
       },
-      "actionTimes": [
-        {
-          "startFrame": 3177,
-          "endFrameExclusive": 3235,
-          "text": "Tight on pair absorbed in terminal. Cloak remains active. Still200 shows the planned END pose."
-        },
-        {
-          "startFrame": 3235,
-          "endFrameExclusive": 3303,
-          "text": "SAME SHOT: pull back, reveal historian beckoning; pair turn startled. End in this pose."
-        }
-      ],
-      "generationPlan": "Generate forward from200: push in while pair return attention to screen; historian lowers hand. Reverse finished take. Keep historian planted and speech minimal.",
-      "directionHistory": [
-        {
-          "supersededByBatch": "story-stills-v015",
-          "id": "L11-I200",
-          "sceneId": "L11",
-          "startAnchor": "line-036:start",
-          "title": "The historian interrupts",
-          "description": "Historian alone beckons from behind. Both startle; it is unclear whether he saw the screen. No guard in this shot.",
-          "reviewDirection": "Historian alone beckons from behind. Both startle; it is unclear whether he saw the screen. No guard in this shot.",
-          "starterImage": "generated/storyboard/historian-summons-v003/image-200.png",
-          "imageLabel": "Image 200",
-          "status": "animatic_still_review",
-          "animaticTreatment": "static_hold",
-          "promptLock": "TA REMAINDER LOCK v036: Realistic illustrated cinematic desert-colony caper; dimensional natural faces and material detail, not Disney or photoreal live action. Approved direct character references govern identity; Harper retains her established short hair and outfit; Taffy is portly with full cheeks and large rounded ears. Humanoid hands have four fingers plus one thumb and natural wrists. Scrapper is kind beaked ant alien with four arms, two bare clawed legs, metallic-knit sleeveless top, separate teal wrap and canvas powered-tool belt. Private guards wear cream uniforms and cobalt armor. Ship is the approved broad ivory/teal Harrier motorhome, stubby wings, one fin, four side vector nozzles, fixed recessed forward nose radar and missing machinery covers. No external radar dish or pre-Harrier twin engine pods. Clean landscape16:9 single starter frame, no titles, borders, rulers, readable Earth text or montage. Depict the setup just before action; all necessary visible participants and props already present, no duplicated characters or future outcomes prematurely enacted. END LOCK.",
-          "batch": "story-stills-v014",
-          "startFrame": 3303,
-          "endFrameExclusive": 3385,
-          "frames": 82,
-          "startSeconds": 137.625,
-          "endSeconds": 141.04166666666666,
-          "start": "80.3.133",
-          "end": "82.2.707",
-          "seconds": 3.4166666666666665,
-          "boundaryBasis": {
-            "start": "line-036:start",
-            "end": "82.2.707",
-            "grid": "generated/beatmap.json"
-          }
-        }
-      ],
-      "starterApproval": true
+      "starterImage": "generated/storyboard/terminal-interruption-v002/image-354.png",
+      "imageLabel": "Image 354 \u00b7 motion take 2",
+      "starterApproval": true,
+      "reviewDirection": "Harper taps amber shutoff; green preview goes dark. Both look off frame RIGHT toward the historian at the doorway.",
+      "starterCandidate": {
+        "path": "generated/storyboard/terminal-interruption-v002/image-354.png",
+        "imageLabel": "Image 354",
+        "status": "approved"
+      },
+      "motionCandidate": {
+        "source": "generated/kling-tests/terminal-interruption-v002/terminal-interruption-original-1080p.mp4",
+        "sourceInFrame": 12,
+        "sourceFrames": 58,
+        "status": "selected by user: half-second entry"
+      },
+      "videoSource": "generated/kling-tests/terminal-interruption-v002/terminal-interruption-original-1080p.mp4",
+      "videoEdit": {
+        "sourceInFrame": 12,
+        "sourceFrames": 58
+      },
+      "lightingReview": "v074 corrects saturation increase from v073: proportional RGB scaling preserves hue/chroma relationship under same luminance darkening. High luminance untouched. Sampled wall, tunic, scarf; original remains retained.",
+      "colorGradeLut": "production/story-stills-v074/shot40-night.cube"
+    },
+    {
+      "id": "L11-DOORWAY",
+      "startAnchor": "78.4.811",
+      "title": "The historian at the doorway",
+      "description": "Approved departure from source1.5s through end, natural speed; dissolve into Council arrival.",
+      "promptLock": "TA REMAINDER LOCK v036: Realistic illustrated cinematic desert-colony caper; dimensional natural faces and material detail, not Disney or photoreal live action. Approved direct character references govern identity; Harper retains her established short hair and outfit; Taffy is portly with full cheeks and large rounded ears. Humanoid hands have four fingers plus one thumb and natural wrists. Scrapper is kind beaked ant alien with four arms, two bare clawed legs, metallic-knit sleeveless top, separate teal wrap and canvas powered-tool belt. Private guards wear cream uniforms and cobalt armor. Ship is the approved broad ivory/teal Harrier motorhome, stubby wings, one fin, four side vector nozzles, fixed recessed forward nose radar and missing machinery covers. No external radar dish or pre-Harrier twin engine pods. Clean landscape16:9 single starter frame, no titles, borders, rulers, readable Earth text or montage. Depict the setup just before action; all necessary visible participants and props already present, no duplicated characters or future outcomes prematurely enacted. END LOCK.",
+      "status": "approved_motion_provisional_edit",
+      "batch": "story-stills-v075",
+      "startFrame": 3235,
+      "endFrameExclusive": 3336,
+      "frames": 101,
+      "startSeconds": 134.79166666666666,
+      "endSeconds": 139.0,
+      "start": "78.4.811",
+      "end": "81.2.185",
+      "seconds": 4.208333333333333,
+      "boundaryBasis": {
+        "start": "78.4.811",
+        "end": "81.2.185",
+        "grid": "generated/beatmap.json"
+      },
+      "storyCard": false,
+      "imageLabel": "Image 356 \u00b7 Kling take1",
+      "starterApproval": true,
+      "reviewDirection": "Historian beckons, turns into the hall; Harper and Taffy follow. Gentle camera follow through the doorway.",
+      "generationPlan": "Take1 approved and integrated; retain complete source.",
+      "starterCandidate": {
+        "path": "generated/storyboard/historian-doorway-v003/image-356.png",
+        "imageLabel": "Image 356",
+        "status": "approved by user"
+      },
+      "starterImage": "generated/storyboard/historian-doorway-v003/image-356.png",
+      "motionDirectionFile": "production/historian-summons-kling-v001/motion.prompt.txt",
+      "animaticTreatment": "video",
+      "videoSource": "generated/kling-tests/historian-summons-v001/historian-summons-original-1080p.mp4",
+      "videoEdit": {
+        "sourceInFrame": 36,
+        "sourceFrames": 101,
+        "reverse": false
+      },
+      "motionApproval": true
     },
     {
       "id": "L12-I216",
       "sceneId": "L12",
-      "startAnchor": "line-036:start",
+      "startAnchor": "81.2.185",
       "title": "Council of Three \u2014 establish the chamber",
-      "description": "Establish all Three, their circular seating and shared display for4.92s. Historian presents the pair; councillors invite an explanation.",
-      "reviewDirection": "Establish all Three, their circular seating and shared display for4.92s. Historian presents the pair; councillors invite an explanation.",
+      "description": "Source2.000s enters during half-second dissolve; full-opacity section begins2.500s and runs through final frame. Straight cut to43.",
+      "reviewDirection": "The Three formally greet their visitors; historian lowers his hand and bows; Harper and Taffy bow in acknowledgment. Gentle push.",
       "starterImage": "generated/storyboard/council-arrival-v010/image-216.png",
-      "imageLabel": "Image 216",
-      "status": "animatic_still_review",
-      "animaticTreatment": "static_hold",
+      "imageLabel": "Image 216 \u00b7 Kling take1",
+      "status": "approved_motion_provisional_edit",
+      "animaticTreatment": "video",
       "promptLock": "TA REMAINDER LOCK v036: Realistic illustrated cinematic desert-colony caper; dimensional natural faces and material detail, not Disney or photoreal live action. Approved direct character references govern identity; Harper retains her established short hair and outfit; Taffy is portly with full cheeks and large rounded ears. Humanoid hands have four fingers plus one thumb and natural wrists. Scrapper is kind beaked ant alien with four arms, two bare clawed legs, metallic-knit sleeveless top, separate teal wrap and canvas powered-tool belt. Private guards wear cream uniforms and cobalt armor. Ship is the approved broad ivory/teal Harrier motorhome, stubby wings, one fin, four side vector nozzles, fixed recessed forward nose radar and missing machinery covers. No external radar dish or pre-Harrier twin engine pods. Clean landscape16:9 single starter frame, no titles, borders, rulers, readable Earth text or montage. Depict the setup just before action; all necessary visible participants and props already present, no duplicated characters or future outcomes prematurely enacted. END LOCK.",
-      "batch": "story-stills-v015",
-      "startFrame": 3303,
+      "batch": "story-stills-v075",
+      "startFrame": 3336,
       "endFrameExclusive": 3421,
-      "frames": 118,
-      "startSeconds": 137.625,
+      "frames": 85,
+      "startSeconds": 139.0,
       "endSeconds": 142.54166666666666,
-      "start": "80.3.133",
+      "start": "81.2.185",
       "end": "83.2.64",
-      "seconds": 4.916666666666667,
+      "seconds": 3.5416666666666665,
       "boundaryBasis": {
-        "start": "line-036:start",
+        "start": "81.2.185",
         "end": "83.2.64",
         "grid": "generated/beatmap.json"
       },
       "starterApproval": true,
-      "actionTimes": [
-        {
-          "startFrame": 3303,
-          "endFrameExclusive": 3385,
-          "text": "Establish the Council room, all Three and circular display. Historian introduces the visitors."
-        },
-        {
-          "startFrame": 3385,
-          "endFrameExclusive": 3421,
-          "text": "SAME SHOT: the Three attend to the pair; an inviting gesture asks why they are here."
-        }
-      ],
       "directionHistory": [
         {
           "supersededByBatch": "story-stills-v015",
@@ -1528,32 +1632,34 @@
           },
           "starterApproval": true
         }
-      ]
+      ],
+      "transitionIn": {
+        "type": "dissolve",
+        "frames": 12,
+        "alignment": "end"
+      },
+      "generationPlan": "Take1 approved and integrated v075; complete source retained.",
+      "motionDirectionFile": "production/council-greeting-kling-v001/motion.prompt.txt",
+      "videoSource": "generated/kling-tests/council-greeting-v001/council-greeting-original-1080p.mp4",
+      "videoEdit": {
+        "sourceInFrame": 60,
+        "sourceFrames": 85,
+        "reverse": false
+      },
+      "motionApproval": true
     },
     {
       "id": "L12-I223",
       "startAnchor": "83.2.23",
       "title": "Harper explains; Taffy wishes \u2014 one continuous shot",
-      "reviewDirection": "Harper indicates current moon, then yields to Taffy, who eagerly indicates blue destination. No cut between speakers;224 is acting reference only.",
+      "reviewDirection": "Harper indicates their ant moon; Taffy takes over with an urgent appeal toward the blue destination. Harper lowers her hand and listens.",
       "actionReferenceImage": "generated/storyboard/council-taffy-wishes-v001/image-224.png",
-      "actionTimes": [
-        {
-          "startFrame": 3421,
-          "endFrameExclusive": 3495,
-          "text": "Harper explains and indicates their current moon. Taffy listens, ready to contribute."
-        },
-        {
-          "startFrame": 3495,
-          "endFrameExclusive": 3533,
-          "text": "SAME SHOT: Taffy eagerly indicates the blue destination; Harper turns to listen. No cut to224."
-        }
-      ],
       "sceneId": "L12",
       "starterImage": "generated/storyboard/council-explanation-reverse-v001/image-223.png",
-      "imageLabel": "Image 223",
+      "imageLabel": "Image223 \u00b7 Kling take3",
       "description": "Harper indicates current moon, then yields to Taffy, who eagerly indicates blue destination. No cut between speakers;224 is acting reference only.",
-      "status": "animatic_still_review",
-      "animaticTreatment": "static_hold",
+      "status": "approved_motion_provisional_edit",
+      "animaticTreatment": "video",
       "promptLock": "TA REMAINDER LOCK v036: Realistic illustrated cinematic desert-colony caper; dimensional natural faces and material detail, not Disney or photoreal live action. Approved direct character references govern identity; Harper retains her established short hair and outfit; Taffy is portly with full cheeks and large rounded ears. Humanoid hands have four fingers plus one thumb and natural wrists. Scrapper is kind beaked ant alien with four arms, two bare clawed legs, metallic-knit sleeveless top, separate teal wrap and canvas powered-tool belt. Private guards wear cream uniforms and cobalt armor. Ship is the approved broad ivory/teal Harrier motorhome, stubby wings, one fin, four side vector nozzles, fixed recessed forward nose radar and missing machinery covers. No external radar dish or pre-Harrier twin engine pods. Clean landscape16:9 single starter frame, no titles, borders, rulers, readable Earth text or montage. Depict the setup just before action; all necessary visible participants and props already present, no duplicated characters or future outcomes prematurely enacted. END LOCK.",
       "batch": "story-stills-v015",
       "startFrame": 3421,
@@ -1569,102 +1675,146 @@
         "end": "85.4.423",
         "grid": "generated/beatmap.json"
       },
-      "starterApproval": true
+      "starterApproval": true,
+      "motionDirectionFile": "production/council-explanation-kling-v003/motion.prompt.txt",
+      "generationPlan": "Retry v003: moons foreground, characters/hands behind, accidental overlap occluded by moons. Taffy chest-height hand below chin points upward from a safe distance; Harper indicates only ant moon then lowers hand. Same223/64/66 verified,7s Omni. Take2 first3s salvage fallback retained; no integration.",
+      "fallbackMotion": {
+        "source": "generated/kling-tests/council-explanation-v002/council-explanation-original-1080p.mp4",
+        "sourceInFrame": 0,
+        "sourceFrames": 72,
+        "note": "User identifies approximately first3s as salvageable if continuous take retry fails; not currently selected."
+      },
+      "approvedMotionCandidate": {
+        "source": "generated/kling-tests/council-explanation-v003/council-explanation-original-1080p.mp4",
+        "receipt": "production/council-explanation-kling-v003/receipt.json",
+        "status": "approved; trim and integration pending"
+      },
+      "videoSource": "generated/kling-tests/council-explanation-v003/council-explanation-original-1080p.mp4",
+      "videoEdit": {
+        "sourceInFrame": 24,
+        "sourceFrames": 112,
+        "reverse": false
+      },
+      "motionApproval": true
     },
     {
       "id": "L12-I225",
       "sceneId": "L12",
-      "startAnchor": "line-039:start",
+      "startAnchor": "85.4.423",
       "title": "The Council refuses",
-      "description": "Council exchanges a look; a restrained gesture signals refusal. Current living outfits and four clear arms.",
-      "reviewDirection": "Council exchanges a look; a restrained gesture signals refusal. Current living outfits and four clear arms.",
+      "description": "Quarter-second entry preserves part of the head turn before Stability delivers his refusal directly to us.",
+      "reviewDirection": "Stability turns toward us, ignores Expression, and delivers a horizontal hand sweep with an emphatic open-beak no.",
       "starterImage": "generated/storyboard/council-deliberation-v004/image-225.png",
-      "imageLabel": "Image 225",
+      "imageLabel": "Image 225 \u00b7 Kling take2",
       "starterApproval": true,
-      "status": "approved_starter_animatic_review",
-      "animaticTreatment": "static_hold",
+      "status": "approved_motion_provisional_edit",
+      "animaticTreatment": "video",
       "actionTimes": [
         {
           "startFrame": 3533,
-          "endFrameExclusive": 3576,
-          "text": "Council exchanges a look; a restrained gesture signals refusal. Current living outfits and four clear arms."
+          "endFrameExclusive": 3605,
+          "text": "Stability turns toward us, ignores Expression, and delivers a horizontal hand sweep with an emphatic open-beak no."
         }
       ],
       "replacesShot": "L12-I89",
       "promptLock": "TA REMAINDER LOCK v036: Realistic illustrated cinematic desert-colony caper; dimensional natural faces and material detail, not Disney or photoreal live action. Approved direct character references govern identity; Harper retains her established short hair and outfit; Taffy is portly with full cheeks and large rounded ears. Humanoid hands have four fingers plus one thumb and natural wrists. Scrapper is kind beaked ant alien with four arms, two bare clawed legs, metallic-knit sleeveless top, separate teal wrap and canvas powered-tool belt. Private guards wear cream uniforms and cobalt armor. Ship is the approved broad ivory/teal Harrier motorhome, stubby wings, one fin, four side vector nozzles, fixed recessed forward nose radar and missing machinery covers. No external radar dish or pre-Harrier twin engine pods. Clean landscape16:9 single starter frame, no titles, borders, rulers, readable Earth text or montage. Depict the setup just before action; all necessary visible participants and props already present, no duplicated characters or future outcomes prematurely enacted. END LOCK.",
-      "batch": "story-stills-v016",
+      "batch": "story-stills-v078",
       "startFrame": 3533,
-      "endFrameExclusive": 3576,
-      "frames": 43,
+      "endFrameExclusive": 3605,
+      "frames": 72,
       "startSeconds": 147.20833333333334,
-      "endSeconds": 149.0,
+      "endSeconds": 150.20833333333334,
       "start": "85.4.423",
-      "end": "86.4.408",
-      "seconds": 1.7916666666666667,
+      "end": "87.3.106",
+      "seconds": 3.0,
       "boundaryBasis": {
-        "start": "line-039:start",
-        "end": "86.4.408",
+        "start": "85.4.423",
+        "end": "87.3.106",
         "grid": "generated/beatmap.json"
+      },
+      "generationPlan": "User accepts take2; try source0.25s first, source1s fallback if opening pause feels long.",
+      "motionDirectionFile": "production/council-refusal-kling-v002/motion.prompt.txt",
+      "videoSource": "generated/kling-tests/council-refusal-v002/council-refusal-original-1080p.mp4",
+      "videoEdit": {
+        "sourceInFrame": 6,
+        "sourceFrames": 72,
+        "reverse": false
+      },
+      "motionApproval": true,
+      "alternateVideoEdit": {
+        "sourceInFrame": 24,
+        "sourceFrames": 72,
+        "reverse": false,
+        "note": "User fallback if quarter-second entry pause does not work; not selected."
       }
     },
     {
       "id": "L12-I226",
       "sceneId": "L12",
-      "startAnchor": "line-039:end",
+      "startAnchor": "87.3.106",
       "title": "The decision sinks in",
-      "description": "Taffy\u2019s hope fades; Harper understands they must remain. Hold their reaction through the echoes.",
-      "reviewDirection": "Taffy\u2019s hope fades; Harper understands they must remain. Hold their reaction through the echoes.",
+      "description": "Taffy protests; Harper turns and rests her hand on his shoulder, quieting him. He lowers his hands, crushed; she remains serious.",
+      "reviewDirection": "Taffy protests; Harper turns and rests her hand on his shoulder, quieting him. He lowers his hands, crushed; she remains serious.",
       "starterImage": "generated/storyboard/pair-council-reaction-v002/image-226.png",
-      "imageLabel": "Image 226",
+      "imageLabel": "Image 226 \u00b7 Kling take1",
       "starterApproval": true,
-      "status": "approved_starter_animatic_review",
-      "animaticTreatment": "static_hold",
+      "status": "approved_motion_provisional_edit",
+      "animaticTreatment": "video",
       "actionTimes": [
         {
-          "startFrame": 3576,
+          "startFrame": 3605,
           "endFrameExclusive": 3673,
-          "text": "Taffy\u2019s hope fades; Harper understands they must remain. Hold their reaction through the echoes."
+          "text": "Taffy protests; Harper turns and rests her hand on his shoulder, quieting him. He lowers his hands, crushed; she remains serious."
         }
       ],
       "replacesShot": "L12-I91",
       "promptLock": "TA REMAINDER LOCK v036: Realistic illustrated cinematic desert-colony caper; dimensional natural faces and material detail, not Disney or photoreal live action. Approved direct character references govern identity; Harper retains her established short hair and outfit; Taffy is portly with full cheeks and large rounded ears. Humanoid hands have four fingers plus one thumb and natural wrists. Scrapper is kind beaked ant alien with four arms, two bare clawed legs, metallic-knit sleeveless top, separate teal wrap and canvas powered-tool belt. Private guards wear cream uniforms and cobalt armor. Ship is the approved broad ivory/teal Harrier motorhome, stubby wings, one fin, four side vector nozzles, fixed recessed forward nose radar and missing machinery covers. No external radar dish or pre-Harrier twin engine pods. Clean landscape16:9 single starter frame, no titles, borders, rulers, readable Earth text or montage. Depict the setup just before action; all necessary visible participants and props already present, no duplicated characters or future outcomes prematurely enacted. END LOCK.",
-      "batch": "story-stills-v016",
-      "startFrame": 3576,
+      "batch": "story-stills-v077",
+      "startFrame": 3605,
       "endFrameExclusive": 3673,
-      "frames": 97,
-      "startSeconds": 149.0,
+      "frames": 68,
+      "startSeconds": 150.20833333333334,
       "endSeconds": 153.04166666666666,
-      "start": "86.4.408",
+      "start": "87.3.106",
       "end": "89.1.402",
-      "seconds": 4.041666666666667,
+      "seconds": 2.8333333333333335,
       "boundaryBasis": {
-        "start": "line-039:end",
+        "start": "87.3.106",
         "end": "89.1.402",
         "grid": "generated/beatmap.json"
-      }
+      },
+      "generationPlan": "User-approved take1 integrated at natural speed from source1s; complete source retained.",
+      "videoSource": "generated/kling-tests/council-reaction-v001/council-reaction-original-1080p.mp4",
+      "videoEdit": {
+        "sourceInFrame": 24,
+        "sourceFrames": 68,
+        "reverse": false
+      },
+      "motionApproval": true,
+      "motionDirectionFile": "production/council-reaction-kling-v001/motion.prompt.txt"
     },
     {
       "id": "L13-I228",
       "sceneId": "L13",
       "startAnchor": "line-040:start",
       "title": "The historian watches unseen",
-      "description": "In his own archive, historian watches the pair on a circular live display. He pauses his work, attentive but undecided.",
-      "reviewDirection": "In his own archive, historian watches the pair on a circular live display. He pauses his work, attentive but undecided.",
+      "description": "The historian studies his card, becomes absorbed in the live monitor, and the camera pushes toward it as Taffy joins Harper at the terminal.",
+      "reviewDirection": "Card study gives way to absorbed watching; gentle push toward the monitor. Taffy joins Harper, preparing the cut into their room.",
       "starterImage": "generated/storyboard/historian-private-watch-v002/image-228.png",
-      "imageLabel": "Image 228",
+      "imageLabel": "Image 228 \u00b7 Kling take1",
       "starterApproval": true,
-      "status": "approved_starter_animatic_review",
-      "animaticTreatment": "static_hold",
+      "status": "approved_motion_provisional_edit",
+      "animaticTreatment": "video",
       "actionTimes": [
         {
           "startFrame": 3673,
           "endFrameExclusive": 3840,
-          "text": "In his own archive, historian watches the pair on a circular live display. He pauses his work, attentive but undecided."
+          "text": "Card study gives way to absorbed watching; gentle push toward the monitor. Taffy joins Harper, preparing the cut into their room."
         }
       ],
       "replacesShot": "L13-I96",
       "promptLock": "TA REMAINDER LOCK v036: Realistic illustrated cinematic desert-colony caper; dimensional natural faces and material detail, not Disney or photoreal live action. Approved direct character references govern identity; Harper retains her established short hair and outfit; Taffy is portly with full cheeks and large rounded ears. Humanoid hands have four fingers plus one thumb and natural wrists. Scrapper is kind beaked ant alien with four arms, two bare clawed legs, metallic-knit sleeveless top, separate teal wrap and canvas powered-tool belt. Private guards wear cream uniforms and cobalt armor. Ship is the approved broad ivory/teal Harrier motorhome, stubby wings, one fin, four side vector nozzles, fixed recessed forward nose radar and missing machinery covers. No external radar dish or pre-Harrier twin engine pods. Clean landscape16:9 single starter frame, no titles, borders, rulers, readable Earth text or montage. Depict the setup just before action; all necessary visible participants and props already present, no duplicated characters or future outcomes prematurely enacted. END LOCK.",
-      "batch": "story-stills-v016",
+      "batch": "story-stills-v080",
       "startFrame": 3673,
       "endFrameExclusive": 3840,
       "frames": 167,
@@ -1677,7 +1827,21 @@
         "start": "line-040:start",
         "end": "92.4.858",
         "grid": "generated/beatmap.json"
-      }
+      },
+      "transitionIn": {
+        "type": "dissolve",
+        "frames": 12,
+        "alignment": "center"
+      },
+      "generationPlan": "Take1 provisionally placed from source1s at natural speed.12frame centered incoming dissolve; straight outgoing cut to47.",
+      "videoSource": "generated/kling-tests/historian-watch-v001/historian-watch-original-1080p.mp4",
+      "videoEdit": {
+        "sourceInFrame": 24,
+        "sourceFrames": 167,
+        "reverse": false
+      },
+      "motionDirectionFile": "production/historian-watch-kling-v001/motion.prompt.txt",
+      "motionApproval": true
     },
     {
       "id": "L14-I230",
@@ -4048,7 +4212,163 @@
         "grid": "generated/beatmap.json"
       },
       "supersededByBatch": "story-stills-v016"
+    },
+    {
+      "id": "L10-I194",
+      "sceneId": "L10",
+      "startAnchor": "72.4.119",
+      "title": "A familiar entrance on the screen",
+      "description": "Harper studies the entrance diagram. Hacking access is already established; no typing montage.",
+      "reviewDirection": "Harper studies the entrance diagram. Hacking access is already established; no typing montage.",
+      "starterImage": "generated/storyboard/terminal-close-v002/image-194.png",
+      "imageLabel": "Image 194",
+      "status": "animatic_still_review",
+      "animaticTreatment": "static_hold",
+      "promptLock": "TA REMAINDER LOCK v036: Realistic illustrated cinematic desert-colony caper; dimensional natural faces and material detail, not Disney or photoreal live action. Approved direct character references govern identity; Harper retains her established short hair and outfit; Taffy is portly with full cheeks and large rounded ears. Humanoid hands have four fingers plus one thumb and natural wrists. Scrapper is kind beaked ant alien with four arms, two bare clawed legs, metallic-knit sleeveless top, separate teal wrap and canvas powered-tool belt. Private guards wear cream uniforms and cobalt armor. Ship is the approved broad ivory/teal Harrier motorhome, stubby wings, one fin, four side vector nozzles, fixed recessed forward nose radar and missing machinery covers. No external radar dish or pre-Harrier twin engine pods. Clean landscape16:9 single starter frame, no titles, borders, rulers, readable Earth text or montage. Depict the setup just before action; all necessary visible participants and props already present, no duplicated characters or future outcomes prematurely enacted. END LOCK.",
+      "batch": "story-stills-v014",
+      "startFrame": 2968,
+      "endFrameExclusive": 3004,
+      "frames": 36,
+      "startSeconds": 123.66666666666667,
+      "endSeconds": 125.16666666666667,
+      "start": "72.4.128",
+      "end": "73.3.451",
+      "seconds": 1.5,
+      "boundaryBasis": {
+        "start": "72.4.119",
+        "end": "73.3.451",
+        "grid": "generated/beatmap.json"
+      },
+      "supersededByBatch": "story-stills-v068"
+    },
+    {
+      "id": "L10-I31",
+      "sceneId": "L10",
+      "startAnchor": "line-033:start",
+      "title": "Recognizing the entrance",
+      "description": "Brief visual recall of the exposed entrance, NOT a present-day concealment shutdown.",
+      "reviewDirection": "Brief visual recall of the exposed entrance, NOT a present-day concealment shutdown.",
+      "starterImage": "generated/storyboard/crater-exterior-v004/image-31.png",
+      "imageLabel": "Image 31",
+      "status": "animatic_still_review",
+      "animaticTreatment": "static_hold",
+      "promptLock": "TA REMAINDER LOCK v036: Realistic illustrated cinematic desert-colony caper; dimensional natural faces and material detail, not Disney or photoreal live action. Approved direct character references govern identity; Harper retains her established short hair and outfit; Taffy is portly with full cheeks and large rounded ears. Humanoid hands have four fingers plus one thumb and natural wrists. Scrapper is kind beaked ant alien with four arms, two bare clawed legs, metallic-knit sleeveless top, separate teal wrap and canvas powered-tool belt. Private guards wear cream uniforms and cobalt armor. Ship is the approved broad ivory/teal Harrier motorhome, stubby wings, one fin, four side vector nozzles, fixed recessed forward nose radar and missing machinery covers. No external radar dish or pre-Harrier twin engine pods. Clean landscape16:9 single starter frame, no titles, borders, rulers, readable Earth text or montage. Depict the setup just before action; all necessary visible participants and props already present, no duplicated characters or future outcomes prematurely enacted. END LOCK.",
+      "batch": "story-stills-v014",
+      "startFrame": 3004,
+      "endFrameExclusive": 3019,
+      "frames": 15,
+      "startSeconds": 125.16666666666667,
+      "endSeconds": 125.79166666666667,
+      "start": "73.3.451",
+      "end": "73.4.821",
+      "seconds": 0.625,
+      "boundaryBasis": {
+        "start": "line-033:start",
+        "end": "73.4.821",
+        "grid": "generated/beatmap.json"
+      },
+      "supersededByBatch": "story-stills-v068"
+    },
+    {
+      "id": "L10-I195",
+      "sceneId": "L10",
+      "startAnchor": "73.4.844",
+      "title": "A possible way out",
+      "description": "Taffy joins Harper at the terminal. She quietly explains the available exit control without activating it.",
+      "reviewDirection": "Taffy joins Harper at the terminal. She quietly explains the available exit control without activating it.",
+      "starterImage": "generated/storyboard/terminal-explanation-v001/image-195.png",
+      "imageLabel": "Image 195",
+      "status": "animatic_still_review",
+      "animaticTreatment": "static_hold",
+      "promptLock": "TA REMAINDER LOCK v036: Realistic illustrated cinematic desert-colony caper; dimensional natural faces and material detail, not Disney or photoreal live action. Approved direct character references govern identity; Harper retains her established short hair and outfit; Taffy is portly with full cheeks and large rounded ears. Humanoid hands have four fingers plus one thumb and natural wrists. Scrapper is kind beaked ant alien with four arms, two bare clawed legs, metallic-knit sleeveless top, separate teal wrap and canvas powered-tool belt. Private guards wear cream uniforms and cobalt armor. Ship is the approved broad ivory/teal Harrier motorhome, stubby wings, one fin, four side vector nozzles, fixed recessed forward nose radar and missing machinery covers. No external radar dish or pre-Harrier twin engine pods. Clean landscape16:9 single starter frame, no titles, borders, rulers, readable Earth text or montage. Depict the setup just before action; all necessary visible participants and props already present, no duplicated characters or future outcomes prematurely enacted. END LOCK.",
+      "batch": "story-stills-v014",
+      "startFrame": 3019,
+      "endFrameExclusive": 3113,
+      "frames": 94,
+      "startSeconds": 125.79166666666667,
+      "endSeconds": 129.70833333333334,
+      "start": "73.4.821",
+      "end": "76.1.535",
+      "seconds": 3.9166666666666665,
+      "boundaryBasis": {
+        "start": "73.4.844",
+        "end": "76.1.535",
+        "grid": "generated/beatmap.json"
+      },
+      "supersededByBatch": "story-stills-v068"
+    },
+    {
+      "id": "L11-I200",
+      "sceneId": "L11",
+      "startAnchor": "line-035:start",
+      "title": "Absorbed, then interrupted \u2014 one continuous shot",
+      "description": "0\u20132.42s absorbed at terminal; 2.42\u20135.25s pull back to historian and startled turn. Reverse-generation plan from200; still represents ending pose, not animated footage.",
+      "reviewDirection": "0\u20132.42s absorbed at terminal; 2.42\u20135.25s pull back to historian and startled turn. Reverse-generation plan from200; still represents ending pose, not animated footage.",
+      "starterImage": "generated/storyboard/historian-summons-v003/image-200.png",
+      "imageLabel": "Image 200",
+      "status": "animatic_still_review",
+      "animaticTreatment": "static_hold",
+      "promptLock": "TA REMAINDER LOCK v036: Realistic illustrated cinematic desert-colony caper; dimensional natural faces and material detail, not Disney or photoreal live action. Approved direct character references govern identity; Harper retains her established short hair and outfit; Taffy is portly with full cheeks and large rounded ears. Humanoid hands have four fingers plus one thumb and natural wrists. Scrapper is kind beaked ant alien with four arms, two bare clawed legs, metallic-knit sleeveless top, separate teal wrap and canvas powered-tool belt. Private guards wear cream uniforms and cobalt armor. Ship is the approved broad ivory/teal Harrier motorhome, stubby wings, one fin, four side vector nozzles, fixed recessed forward nose radar and missing machinery covers. No external radar dish or pre-Harrier twin engine pods. Clean landscape16:9 single starter frame, no titles, borders, rulers, readable Earth text or montage. Depict the setup just before action; all necessary visible participants and props already present, no duplicated characters or future outcomes prematurely enacted. END LOCK.",
+      "batch": "story-stills-v015",
+      "startFrame": 3177,
+      "endFrameExclusive": 3303,
+      "frames": 126,
+      "startSeconds": 132.375,
+      "endSeconds": 137.625,
+      "start": "77.3.464",
+      "end": "80.3.133",
+      "seconds": 5.25,
+      "boundaryBasis": {
+        "start": "line-035:start",
+        "end": "80.3.133",
+        "grid": "generated/beatmap.json"
+      },
+      "actionTimes": [
+        {
+          "startFrame": 3177,
+          "endFrameExclusive": 3235,
+          "text": "Tight on pair absorbed in terminal. Cloak remains active. Still200 shows the planned END pose."
+        },
+        {
+          "startFrame": 3235,
+          "endFrameExclusive": 3303,
+          "text": "SAME SHOT: pull back, reveal historian beckoning; pair turn startled. End in this pose."
+        }
+      ],
+      "generationPlan": "Generate forward from200: push in while pair return attention to screen; historian lowers hand. Reverse finished take. Keep historian planted and speech minimal.",
+      "directionHistory": [
+        {
+          "supersededByBatch": "story-stills-v015",
+          "id": "L11-I200",
+          "sceneId": "L11",
+          "startAnchor": "line-036:start",
+          "title": "The historian interrupts",
+          "description": "Historian alone beckons from behind. Both startle; it is unclear whether he saw the screen. No guard in this shot.",
+          "reviewDirection": "Historian alone beckons from behind. Both startle; it is unclear whether he saw the screen. No guard in this shot.",
+          "starterImage": "generated/storyboard/historian-summons-v003/image-200.png",
+          "imageLabel": "Image 200",
+          "status": "animatic_still_review",
+          "animaticTreatment": "static_hold",
+          "promptLock": "TA REMAINDER LOCK v036: Realistic illustrated cinematic desert-colony caper; dimensional natural faces and material detail, not Disney or photoreal live action. Approved direct character references govern identity; Harper retains her established short hair and outfit; Taffy is portly with full cheeks and large rounded ears. Humanoid hands have four fingers plus one thumb and natural wrists. Scrapper is kind beaked ant alien with four arms, two bare clawed legs, metallic-knit sleeveless top, separate teal wrap and canvas powered-tool belt. Private guards wear cream uniforms and cobalt armor. Ship is the approved broad ivory/teal Harrier motorhome, stubby wings, one fin, four side vector nozzles, fixed recessed forward nose radar and missing machinery covers. No external radar dish or pre-Harrier twin engine pods. Clean landscape16:9 single starter frame, no titles, borders, rulers, readable Earth text or montage. Depict the setup just before action; all necessary visible participants and props already present, no duplicated characters or future outcomes prematurely enacted. END LOCK.",
+          "batch": "story-stills-v014",
+          "startFrame": 3303,
+          "endFrameExclusive": 3385,
+          "frames": 82,
+          "startSeconds": 137.625,
+          "endSeconds": 141.04166666666666,
+          "start": "80.3.133",
+          "end": "82.2.707",
+          "seconds": 3.4166666666666665,
+          "boundaryBasis": {
+            "start": "line-036:start",
+            "end": "82.2.707",
+            "grid": "generated/beatmap.json"
+          }
+        }
+      ],
+      "starterApproval": true,
+      "supersededByBatch": "story-stills-v068"
     }
   ],
-  "reviewScope": "Shot9 camera-move trial:1.22x crop pulls back to original framing, slight drift, settles before unchanged clap snap701. All shot timing and other edits retained."
+  "reviewScope": "v071: shot40 corrected rightward interruption take begins0.5s in; original58-frame slot retained. All other timing unchanged."
 }

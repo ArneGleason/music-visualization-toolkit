@@ -1,0 +1,49 @@
+{
+  "status": "completed; pending user review",
+  "model": "Kling 4.0",
+  "mode": "Omni reference",
+  "durationSeconds": 6,
+  "resolution": "1080p",
+  "ratio": "16:9",
+  "credits": 90,
+  "references": [
+    188,
+    64,
+    66,
+    187,
+    132
+  ],
+  "allUploadsVerifiedBeforeSubmission": true,
+  "shotId": "L2-I134",
+  "editFrames": 87,
+  "fps": 24,
+  "source": "generated/kling-tests/chamber-welcome-v001/chamber-welcome-original-1080p.mp4",
+  "sha256": "aab21be86a73fdfb002b5c2f89c1f0d883fd3c1ade48b56799e6a282dc1abdf2",
+  "providerUrl": "https://kling.ai/app/creations/grid?ac=1&designerRouteName=all-tools&project=927884373590937657&slotId=958649202539249750&materialId=328559780529640",
+  "probe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_type": "audio",
+        "r_frame_rate": "0/0",
+        "duration": "6.037007",
+        "nb_frames": "262"
+      },
+      {
+        "codec_type": "video",
+        "width": 1920,
+        "height": 1080,
+        "r_frame_rate": "24/1",
+        "duration": "6.041667",
+        "nb_frames": "145"
+      }
+    ]
+  },
+  "animaticSelection": {
+    "version": "v065",
+    "sourceInFrame": 36,
+    "sourceFrames": 87,
+    "fps": 24
+  }
+}

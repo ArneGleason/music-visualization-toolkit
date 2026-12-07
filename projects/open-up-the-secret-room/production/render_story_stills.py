@@ -7,7 +7,7 @@ import subprocess
 import sys
 import textwrap
 from PIL import Image, ImageDraw, ImageFont, ImageOps
-from society_transitions import dissolve_frames
+from society_transitions import dissolve_frames, video_filters
 BASE = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(BASE.parents[1] / 'tools'))
 from timeline import MusicalGrid
@@ -61,6 +61,9 @@ def main():
                 if source_count != s['frames']:
                     filters+=f',setpts=PTS*{s["frames"]}/{source_count},fps={fps},tpad=stop_mode=clone:stop_duration=1'
                 filters+=',scale=1280:720,setsar=1'
+                grade = video_filters(BASE, s)
+                if grade:
+                    filters += ',' + ','.join(grade)
                 decoder=subprocess.Popen(['ffmpeg','-v','error','-i',str(source),'-vf',filters,'-frames:v',str(s['frames']),'-f','rawvideo','-pix_fmt','rgb24','pipe:1'],stdout=subprocess.PIPE)
             elif s.get('starterImage'):
                 source=(BASE/s['starterImage']).resolve()

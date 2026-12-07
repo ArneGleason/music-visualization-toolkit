@@ -1,0 +1,40 @@
+{
+  "status": "completed; pending user review",
+  "model": "Kling 4.0",
+  "mode": "Omni reference",
+  "durationSeconds": 5,
+  "resolution": "1080p",
+  "ratio": "16:9",
+  "credits": 75,
+  "references": [
+    354,
+    64,
+    66
+  ],
+  "allUploadsVerifiedBeforeSubmission": true,
+  "shotId": "L11-REACTION",
+  "editFrames": 58,
+  "fps": 24,
+  "source": "generated/kling-tests/terminal-interruption-v001/terminal-interruption-original-1080p.mp4",
+  "sha256": "e79096b4bff3136c1b310de8daa022a4ea66e8572ca56be8bd027b66f4a07495",
+  "providerUrl": "https://kling.ai/app/creations/grid?ac=1&designerRouteName=all-tools&project=927884373590937657&slotId=958679035788279860&materialId=328566893536445",
+  "probe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_type": "audio",
+        "r_frame_rate": "0/0",
+        "nb_frames": "219"
+      },
+      {
+        "codec_type": "video",
+        "width": 1920,
+        "height": 1080,
+        "r_frame_rate": "24/1",
+        "nb_frames": "121"
+      }
+    ]
+  },
+  "review": "Contact-sheet review: amber button tap and screen blank around1s; Harper turns left around2s, Taffy follows by2.5s; both look left by3s. Fuller Taffy retained. Framing widened somewhat versus starter. Candidate selection source18\u201375 inclusive (0.750\u20133.167s), pending playback review."
+}

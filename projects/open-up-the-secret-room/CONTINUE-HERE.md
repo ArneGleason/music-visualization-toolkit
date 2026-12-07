@@ -1,4 +1,232 @@
+# Evening checkpoint — v080 approved, resume at shot47
+
+User reviewed v080 and says the sequence is working well. Keep44 take2 at0.25s,45 shoulder-touch reaction,46 historian monitor push with quick dissolve in and straight cut to47. Next: plan/animate47 (Taffy appeals to Harper at terminal); starter230, include full64/66 identity references and inspect before generation. Current full edit5602frames24fps. No cleanup requested; all original takes retained locally. Supplemental stills backup: production/checkpoint-20261206-evening/media-manifest.json. Videos excluded from this backup per standing preference.
+
+# Current animatic: v080 — historian monitor push integrated
+
+Shot46 nine-second take1 placed source24–190 inclusive (1–7.958s),167frames natural speed. Incoming12frame centered dissolve45→46 retained, uses source18–29 across transition; straight cut to47 still230. Card study, historian attention turns to monitor, Taffy rises/joins Harper, gentle push brings monitor closer. Contextual review pending. All musical boundaries and other shots unchanged. Full5602frames24fps with audio validated. Review http://127.0.0.1:8796/?frame=3533&v=080. Latest notes copied forward, originals retained, no cleanup.
+
+# Latest: shot46 historian watching take ready for review
+
+Nine-second Kling4 Omni1080p generated with228 starter,187/64/66 identities,230 monitor-only staging reference; all five verified before135-credit submission. Card study → absorbed monitor watching → gentle push; Taffy rises and joins Harper beside terminal inside screen. Sampled ending preserves Taffy-left/Harper-right/terminal-right relationship for47, wider view than230. Source `generated/kling-tests/historian-watch-v001/historian-watch-original-1080p.mp4`; exact prompt/receipt/contact sheet production/historian-watch-kling-v001/. Await full-motion review/167frame trim. Current v079 is quick12frame dissolve45→46 with46 still; no new motion integrated. Sources retained, no cleanup.
+
+# Current animatic: v079 — quick dissolve into historian still
+
+Added12frame/0.5s centered dissolve45→46 to signal time passing. Musical boundaries unchanged;46 remains228 still. Render validated5602frames24fps with audio. Review http://127.0.0.1:8796/?frame=3605&v=079. Latest notes retained. Shot46 nine-second Omni take queued, references228/187/64/66/230 all verified: card study, attention to monitor, gentle push, Taffy joins Harper at terminal inside screen to prepare cut47. Prompt/receipt production/historian-watch-kling-v001/. No cleanup.
+
+# Current animatic: v078 — refusal take2, quarter-second entry
+
+User accepted44 take2 and requested trying0.25s entry first. Shot44 now uses source6–77 inclusive,72frames/3s natural speed: partial head turn, pause, decisive horizontal sweep and open-beak refusal. Source24/1s entry recorded as alternateVideoEdit, not selected. Shot45 unchanged and user approved in context. All musical boundaries and other shots unchanged;5602frames24fps with audio validated. Review http://127.0.0.1:8796/?frame=3421&v=078. Notes carried forward; originals retained; no cleanup.
+
+# Latest: shot44 emphatic refusal retry ready for review
+
+User approves45 acting in v077, but44 take1 reads as discussion. New five-second Kling4 Omni1080p take2 uses225/209/210, all uploaded before75-credit submission. Stability faces camera, ignores Expression, makes one horizontal palm-down sweep and opens rigid beak visibly; Expression appeals beside him. Source `generated/kling-tests/council-refusal-v002/council-refusal-original-1080p.mp4`; exact prompt/receipt/contact sheet production/council-refusal-kling-v002/. Await user review; v077 unchanged. Retain previous take, no cleanup.
+
+# Current animatic: v077 — Council refusal and shoulder-touch reaction
+
+User-approved shots44/45 integrated at natural speed. Shot44 uses source24–95 inclusive (1–4s),72frames; shot45 uses source24–91 inclusive (1–3.833s),68frames: Taffy protests, Harper rests her hand on his shoulder, he falters and lowers his hands. Hard cuts retained. All musical boundaries unchanged, all other shots unchanged. Full5602frame24fps render validated with audio. Review http://127.0.0.1:8796/?frame=3336&v=077. Latest notes copied forward; complete takes retained; no cleanup.
+
+# Latest: shot45 reaction with shoulder touch ready for review
+
+Five-second Kling4 Omni1080p take,226 starter +64/66 identities, all uploads verified before75-credit submission. Taffy protests; Harper turns and rests her nearest hand on his shoulder, he falters and lowers his hands. Sampled contact around2s, downcast tail around4s. Source `generated/kling-tests/council-reaction-v001/council-reaction-original-1080p.mp4`; exact prompt, receipt and contact sheet in production/council-reaction-kling-v001/. Await full-motion user review and68frame selection; v076 animatic unchanged. Shot44 refusal user accepted (less negative than imagined), integration pending. Originals retained, no cleanup.
+
+# Latest: shot44 refusal take ready for review
+
+Five-second Kling4 Omni1080p take with225 starter,209 Stability,210 Expression fully loaded before75-credit submission. Strong palm-out refusal toward screen-right visitors; Expression sympathetic/almost pleading. Prompt specifies single small rigid-beak opening held, no human lips/flapping. Source `generated/kling-tests/council-refusal-v001/council-refusal-original-1080p.mp4`; exact prompt/receipt/contact sheet production/council-refusal-kling-v001/. Sampled action suggests1–4s for72frame edit; beak opening subtle, review full motion. Animaticv076 unchanged; shot45 reaction pending. No cleanup.
+
+# Current animatic: v076 — Council refusal gets more time
+
+Shot44 now72frames/3.000s (3533–3605), shot45 now68frames/2.833s (3605–3673):29frames/1.208s donated from reaction to refusal via shotplan --merge. Later timing unchanged. Existing225 starter inspected, four-arm reads clear; keep Stability/Expression two-shot, no need to include Understanding. Planned refusal firm palm-out from Stability with Expression supporting; reaction Harper disappointed, Taffy crushed/mortified. Both remain stills, no generation submitted. Also integrated user-approved shot43 take3 with provisional source24–135/112frames (1–5.667s) natural speed. Full5602frame24fps render verified with audio. Review http://127.0.0.1:8796/?frame=3421&v=076. Notes retained, no cleanup. Consult generated-video lessons before generation.
+
+# Latest: reusable lessons guide; shot43 take3 approved
+
+User approves shot43 take3 and requests ongoing general lessons/solutions. See [generated-video lessons](../../docs/GENERATED_VIDEO_LESSONS.md) before motion/retry work; add reviewed results as they occur. Guide records depth/occlusion and bounded gestures, anatomy/reference checks, natural turns, Omni tradeoffs, action handles, reference tweening, camera choices and shadow grading with exact evidence links/confidence. Shot43 take3 marked approved candidate; trim/integration still pending, animaticv075 unchanged. No new generation or cleanup.
+
+# Latest: shot43 foreground-depth retry take3 ready for review
+
+Seven-second Omni with223/64/66 CDN-verified,105credits. Prompt explicitly foreground moons occlude characters and Taffy gestures low. Source `generated/kling-tests/council-explanation-v003/council-explanation-original-1080p.mp4`; prompt/receipt/contact sheet production/council-explanation-kling-v003/. Contact sheet suggests better hand clearance, but Omni enlarged/repositioned ochre moon and enlarged blue moon instead of preserving exact223. Review required; no approval claimed. Take2 first3s recorded canonical fallback. Animaticv075 unchanged. Originals retained, no cleanup.
+
+# Latest: shot43 corrected gesture take2 ready for review
+
+User rejected Harper pointing to blue due perspective mismatch. Regenerated full seven-second Omni take with223/64/66 verified before105-credit submission. Harper now points only ochre ant moon, lowers hand; Taffy alone points blue and appeals. Contact sheet confirms requested division. Source `generated/kling-tests/council-explanation-v002/council-explanation-original-1080p.mp4`; exact prompt/receipt/contact sheet in production/council-explanation-kling-v002/. Await review and112frame selection. Take1 retained. Animaticv075 unchanged. No cleanup.
+
+# Latest: shot43 moon explanation take ready for review
+
+Seven-second Kling4 Omni1080p locked-camera take,105credits. Approved223 starter and64/66 identity refs all CDN-loaded before submission. Original at `generated/kling-tests/council-explanation-v001/council-explanation-original-1080p.mp4`; exact prompt/receipt/contact sheet in production/council-explanation-kling-v001/. Harper indicates ant moon then blue; Taffy joins and appeals earnestly about his engineer sister, Harper listens. Subtle projected surface motion; fixed sphere positions. Await review/112frame trim. Current animatic remainsv075 with42 integrated. No cleanup.
+
+# Current animatic: v075 — Council greeting integrated
+
+Shot42 approved: visible source48–144 (2.000s through end) at natural speed. Incoming12frame/0.5s end-aligned dissolve uses48–59; nominal85frame shot uses60–144. Boundary moved3344→3336 via shotplan --merge, borrowing8frames from41 (now101frames, source36–136). Straight cut into43 unchanged at3421. All later timings unchanged. Full5602frame24fps render verified with audio. Review http://127.0.0.1:8796/?frame=3235&v=075. Shot40 v074 color correction retained. Notes carried forward, sources retained, no cleanup.
+
+# Latest: shot42 Council greeting take ready for review
+
+Shot40 v074 grade approved. Shot42 six-second Kling4 Omni1080p take generated with216 starter +64/66/187/209/210/211 identities, all seven CDN thumbnails verified before90-credit submission. Source `generated/kling-tests/council-greeting-v001/council-greeting-original-1080p.mp4`; exact prompt/receipt/contact sheet in production/council-greeting-kling-v001/. Gentle push, formal greeting, historian lowers presenting hand and bows, pair bow later around3.5–4.5s. Review before selecting77frames plus18frame incoming dissolve; v074 animatic unchanged. Sources retained, no cleanup.
+
+# Current animatic: v074 — shot40 shadow color correction
+
+Replaced v073 luma-only reduction (caused warm-channel clipping/saturation rise) with hue-preserving proportional RGB scaling using same luminance darkening curve. Chroma correction follows dimming, vanishes in highlights. Sampled corresponding wall/tunic/scarf regions in40/41; v073 median saturation1.0 in all three, corrected40 approximately0.90/0.80/0.74. Original40 was0.90/0.80/0.75. Sampling is approximate across different camera angles; no claim of exact match. LUT, reproducible build/sample scripts, comparisons in production/story-stills-v074/. Full5602frame24fps render verified with audio. Review http://127.0.0.1:8796/?frame=3113&v=074. Only40 graded; timing unchanged, sources retained, notes carried forward, no cleanup.
+
+# Current animatic: v073 — shot40 night-lighting match
+
+Only shot40 graded: reversible luma reduction in shadows/lower mids, highlights Y186+ unchanged. Chroma unchanged. Canonical videoFilters used by full renderer and transition handles. Original take retained. Timings unchanged fromv072; shots38/39/41 untouched. Full5602frame24fps render verified with audio. Review http://127.0.0.1:8796/?frame=3113&v=073. Notes retained, cleanup deferred. Comparison stills and grade description in production/story-stills-v073/.
+
+# Current animatic: v072 — longer departure into Council
+
+Shot41 approved and integrated from source36–144 inclusive (1.500s through end),109frames/4.542s natural speed. Boundary moved from3303 to3344 using musical anchor81.2.897 via shotplan --merge. Shot42 now77frames/3.208s, preceded by18frame/0.75s end-aligned cross-dissolve that uses the departing motion through its final frame. Council216 remains a still; planned animation adds a small respectful acknowledgment bow from Harper and Taffy as historian presents them. Later cuts unchanged. Full5602frame24fps preview verified with audio. Review http://127.0.0.1:8796/?frame=3177&v=072. Notes copied forward. No cleanup or new generation.
+
+# Latest: shot41 historian summons — six-second Omni take ready for review
+
+Image356 approved. Generated Kling4 Omni1080p16:9 six-second take,90credits, refs356/187/64/66/192 all CDN-loaded before submission. Source: `generated/kling-tests/historian-summons-v001/historian-summons-original-1080p.mp4`. Exact prompt/receipt/contact sheet: `production/historian-summons-kling-v001/`. Historian beckons, turns naturally, pair follow, camera follows. No animatic change yet: v071 remains current, shot41 has68frames. Review take and choose excerpt (later entry permitted). Keep all sources. Shot40 still awaits optional nondestructive night-lighting grade.
+
+# Latest: shot18 Image349 anatomy pass awaiting review
+
+User approved348 camera.349 corrects carrier and middle performer four-arm read using339 while retaining camera/flat floor. Saved generated/storyboard/performance-reveal-v012/image-349.png and production prompt/receipt. Review before canonical replacement. Animaticv056 still347;17=345,19=344,24=338;23 remains127 pending continuity update. No Kling.
+
+# Latest: shot18 Image348 awaiting camera review
+
+User identifies344 nearest right-hand burgundy spectator as camera position; move just ahead, exclude spectator, show actors on same flat floor.348 generated from344 only. Flat floor achieved; output near-frontal/close, carrier and middle actor missing clear four-arm read. Review framing before anatomy pass with339. Saved generated/storyboard/performance-reveal-v011/image-348.png and production prompt/receipt. Animaticv056 still347; no canonical replacement or Kling.
+
+# Current animatic: v056 — updated theater continuity stills
+
+17=345 approved;18=347 provisional;19=344 approved;24=338 revised corner.23 remains127. All timing and motion trims unchanged. Full5602-frame24fps render validated with audio; review notes carried forward. Review http://127.0.0.1:8796/?frame=1318&v=056 . NEXT:18 camera from nearest right-hand aisle seat in19/344, acting floor continuous with aisle/tunnel, no raised stage. User paused image generation to refresh review reference. No cleanup.
+
+# Latest: shot18 Image347 awaiting review
+
+User found346 too similar to120 and requests open left foreground entrance sightline, modest push closer with no foreground crowd barrier.347 directly uses120, clears foreground/left access aisle while retaining side and rear crowd. Saved generated/storyboard/performance-reveal-v010/image-347.png; prompt/receipt same production version. Canonical18 still120 pending review;17=345 and19=344 approved. Animaticv055 unchanged. No Kling.
+
+# Latest: shot18 Image346 awaiting review
+
+345 approved and now canonical for17;344 canonical for19.346 recalibrates120 wide reveal using120/344/339. Saved generated/storyboard/performance-reveal-v009/image-346.png; prompt/receipt production/performance-reveal-v009/. Pending review, canonical18 still120. Animaticv055 not rebuilt and still uses old17/19. Shot23 corner continuity remains pending. No Kling.
+
+# Latest: shot17 Image345 awaiting review; shot19 Image344 approved
+
+344 now canonical starter for19, user accepts audience placement.345 local edit of112 uses344 only for doorway/background stone continuity, preserving close-up reaction and lighting. Saved generated/storyboard/harper-smile-v004/image-345.png; prompt/receipt production/harper-smile-v004/. Review before replacing17. Shot23 continuity still pending. Animaticv055 not rebuilt; it still shows old19 until next preview. No Kling.
+
+# Latest: image344 — direct122 doorway-only edit awaiting review
+
+User clarified122 is preferred Harper/Taffy likeness and hair reference; abandoned resynthesis and requested ONLY stone edge correction, preserving original people, gesture, actors and crowd.344 uses122 target +337 architectural material reference. Saved generated/storyboard/come-on-through-v008/image-344.png; prompt/receipt production/come-on-through-v008/.342/343 retained as superseded takes already running when steering arrived. Canonical/animaticv055 unchanged, no Kling.
+
+# Latest: shot19 Image341 awaiting review
+
+Revision of340: shorter Harper hair, smaller woodlouse, nearer insect audience backs to establish scale; poses and hiding corner retained. Refs340/122/339/64/66. Saved generated/storyboard/come-on-through-v005/image-341.png; prompt/receipt production/come-on-through-v005/. Pending review, no canonical replacement or Kling. Animaticv055 unchanged.
+
+# Latest: shot19 Image340 awaiting review
+
+User approved performer sheet339; rebuilt image122/shot19 using338/337/339/64/66. Wide pair tucked behind matching doorway jamb, Harper low palm-down hold-back gesture, clear theater view. Saved generated/storyboard/come-on-through-v004/image-340.png; prompt/receipt production/come-on-through-v004/. Pending review, no canonical starter replacement or Kling. Animaticv055 unchanged. Shots17/23 still need corner continuity pass.
+
+# Latest: performer reference Image339 awaiting review
+
+Shared three-performer lineup plus head details based on approved120, four visible arms each. A broad teal carrier, B short burgundy adult, C tall slender teal/ochre. Pet separated to avoid obscuring anatomy; small pet inset not authoritative scale. Saved generated/character-development/performer-reference-v001/image-339.png and prompt/receipt production/performer-reference-v001/. Review before resuming shot19; no further generation or canonical changes.
+
+# Latest: shot19 revision paused for performer continuity
+
+User interrupted generation to check dedicated reference sheets for three comedy actors. No dedicated performer sheet found:120 wide and125 close ensemble reference earlier116/117. Generic society-ant sheets161–169 belong to storytelling style and are not these actors. Shot19 prompt saved production/come-on-through-v003/image.prompt.txt; generation interrupted, no result adopted or indexed. Next discuss creating clean performer identity/scale sheet before resuming19.
+
+# Latest: shot24 geography revision Image338 awaiting review
+
+User requests consistent shadowed doorway across17/23/24, starting with hardest shot24 and working backward.338 rebuilds132 with337 layered dark stone, thick jamb and hall behind sentry. Refs337/132/64/66. Pending review; antenna overlap remains to inspect before motion. No Kling or canonical replacement. Next match17 and23 one at a time after geography approval. Animaticv055 remains current.
+
+# Current animatic: v055 — platform to hall traveling wipe
+
+Shot15→16 now has matching12-frame/0.5s soft right-to-left wipe centered at1228, feather30%. Source trims and musical boundaries unchanged. Full5602-frame24fps render validated with audio; notes carried forward. Review http://127.0.0.1:8796/?frame=1158&v=055 . User approved shot16 take. No cleanup.
+
+# Current animatic: v054 — approved shot16 motion
+
+Cautious hall approach integrated at source frame24 for90frames, normal speed. Master1228–1318 unchanged; all69 shot boundaries and prompt locks preserved. Full render validated5602frames/24fps with audio. Review http://127.0.0.1:8796/?frame=1158 starts on disk descent before new shot16. All review notes carried forward. No cleanup.
+
+# Latest: shot16 cautious approach ready for review
+
+Six-second Kling4.0 Omni take completed with336/337/64/66, all reference uploads verified before submission. Original `generated/kling-tests/dark-hall-approach-v001/dark-hall-approach-original-1080p.mp4`; prompt/receipt `production/dark-hall-approach-kling-v001/`. Pending user approval; animaticv053 unchanged. Existing shot16 edit is90frames/3.75s. No cleanup.
+
+# Latest: shot16 cautious approach submitted
+
+Kling4.0 Omni,6s1080p, refs336/337/64/66 fully loaded and verified. Gentle following camera, guarded approach and uncertain glance, remain in shadows. Prompt/receipt `production/dark-hall-approach-kling-v001/`. Image337 approved for reference. Await completion and user review; animaticv053 unchanged.
+
+# Latest: entrance reference Image337 awaiting review
+
+Closer performance entrance environment reference generated from336/120; no Harper or Taffy, ant performance remains inside hall. `generated/environment-development/performance-entrance-reference-v001/image-337.png`. Reference only; shot16 starter336 remains approved. No Kling submitted.
+
+# Latest: shot16 Image336 APPROVED
+
+Canonical shot L2-I109 now uses336: open cavern landing without disk, dim organic hall guide lights, distant performance. Existing90-frame/3.75s timing unchanged. Motion pending; no Kling submitted. Animatic v053 still shows previous shot16 until next render. Consider a closer character-free entrance reference before animation, as discussed, to avoid duplicate travelers.
+
+# Latest: shot16 Image336 awaiting review
+
+Removed disk altogether at user request. Broad fixed landing through side arch overlooks lower cavern settlements; pair, dim organic hall guide lights and distant performance retained. `generated/storyboard/open-hall-approach-v004/image-336.png`. No animation submitted; no canonical starter change until approved.335 rejected for embedded disk geometry.
+
+# Latest: shot16 starter Image335 awaiting review
+
+New starter `generated/storyboard/open-hall-approach-v003/image-335.png`: larger side landing with parked disk, sparse organic guide lighting, distant performance hall matched to120. Refs109/120/333/64/66. No Kling submitted or animatic replacement yet. If needed next, generate closer environment-only entrance reference without Harper/Taffy after starter review. User approved animatic v053.
+
+# Current animatic: v053
+
+Approved shot15 disk descent take4 integrated at source frame24 for70 frames, normal speed; original shot boundaries unchanged. Full render validated: 5602 frames at24fps with audio. Review: http://127.0.0.1:8796/?frame=1017 starts at flyer close-up, followed by platform approach and descent. All earlier previews and original takes retained.
+
+# Latest: shot 15 take 4 APPROVED
+
+User approved the Omni descent take 4. Use `generated/kling-tests/disk-descent-v004/disk-descent-original-1080p.mp4` for the next animatic integration; select 70 frames for shot L2-I106 without changing timing. No selection integrated yet. Successful approach: disk + both character references, permission to correct footing inward near the center, passengers and disk explicitly descending together. Retain prior takes; no cleanup. Prompt and approval receipt: `production/disk-descent-kling-v004/`.
+
+# Latest: shot 15 Omni take 4
+
+User rejected starter-only take 3: disk dropped away from passengers. Authorized another Omni attempt using disk + both character references, repositioning passengers near center and explicitly moving them and deck together. Take 4 completed, awaiting review: `generated/kling-tests/disk-descent-v004/disk-descent-original-1080p.mp4`. Prompt/receipt: `production/disk-descent-kling-v004/`. Animatic unchanged. Retain all takes.
+
+# Latest: shot 15 starter-only take 3
+
+Take 2 rejected for changed opening and scale. Take 3 uses approved image 334 as an actual first keyframe, no additional references, simplified prompt, Kling 4.0 / 5s / 1080p. Completed, awaiting user review. Original: `generated/kling-tests/disk-descent-v003/disk-descent-original-1080p.mp4`; prompt/receipt: `production/disk-descent-kling-v003/`. Animatic unchanged.
+
 # Open Up the Secret Room
+
+## Shot15 fixed-framing descent take2
+
+Take1 rejected: pullback revealed legs embedded in deck and no clear travel. Take2 uses334/64/66 only, explicit exact opening; camera rides disk with fixed close framing, cavern drifts upward to show descent. Five-second1080p original generated/kling-tests/disk-descent-v002/disk-descent-original-1080p.mp4. Prompt/receipt production/disk-descent-kling-v002/. Pending review; animaticv052 unchanged. No cleanup.
+
+## Shot15 disk descent take1
+
+User approves334 starter and requests tracking pair plus gentle pullback as disk travels down/screen-left, level without spin. Five-secondKling4.0 Omni take generated with334/64/66/333; all4refs verified, explicit Image1 first-frame wording retained. Original generated/kling-tests/disk-descent-v001/disk-descent-original-1080p.mp4. Prompt/receipt production/disk-descent-kling-v001/. Pending review; animaticv052 unchanged. Shot14 fixed camera accepted in context. No cleanup.
+
+## Animaticv052 — platform take2 in context
+
+Approved shot14 motion integrated at source1.00–4.67s,88frames at native24fps. No digital camera move, all cut points unchanged. Shot13 already has flyer tracking motion. Shot15 now uses revised334 still for visual continuity (motion approval pending). Full5602-frame24fps render validated with audio. Player http://127.0.0.1:8796/?frame=1017 . Await pacing review. No cleanup.
+
+## Shot14 controlled Omni retry take2
+
+User approved experiment retaining Omni331/64/66, omitting disk reference, stronger exact-opening and stationary-camera/disk wording. Six-second1080p take completed; original at generated/kling-tests/platform-approach-v002/platform-approach-original-1080p.mp4. All3refs verified before Generate. Prompt/receipt production/platform-approach-kling-v002/. Pending review; animatic unchanged. No cleanup.
+
+## Shot14 take1 rejected — opening recomposed
+
+First frame already changes people/platform scale and placement from331. User also reports disk movement/intersection. Omni reference submission used331 as reference Image1, not explicit locked start-frame input. All references had loaded; no evidence of missing uploads. Do not integrate. Next attempt should inspect available start-frame controls and preserve composition; no new take submitted yet. Original retained.
+
+## Shot14 platform approach take1
+
+Six-second Kling4.0 Omni reference take generated with331/64/66/333, all four uploads verified before submission (90credits). Harper inspects terminal, Taffy cautiously tests disk; no descent requested. Original retained generated/kling-tests/platform-approach-v001/platform-approach-original-1080p.mp4. Prompt/receipt production/platform-approach-kling-v001/. Pending user motion review and trim selection for88frames; animaticv051 unchanged.334 shot15 starter still pending review. No cleanup.
+
+## Image334 — shot15 descent revision
+
+333 approved disk reference.334 preserves close two-shot performance from314 using Harper64/Taffy66 identity refs; updates radial deck and recessed well to333 and cavern to331. Pending starter review; shot15 canonical314 unchanged until approval. Shot14 canonical331 approved; renderedv051 unchanged. Next image335. Prompt/receipt production/platform-descent-v003/. No Kling or cleanup.
+
+## Image333 — recessed central mechanism
+
+User clarifies disk center is a recessed well, not a printed flat motif.333 corrects overhead view B so conduits converge at central low node, preserving A/C. Pending review; next image334.331 remains approved shot14 starter. Next shot15 close-up revision after reference approval. No Kling or cleanup.
+
+## Image332 — transport disk reference
+
+331 approved and selected in canonical shot14 L2-I105; timing and prompt lock unchanged.332 standalone disk reference shows three-quarter/top/side views, pending review. Next: revise shot15 close-up to match approved disk after reference review. Next image333. Rendered animaticv051 still shows older platform; not rebuilt yet. Prompt/receipt production/transport-disk-reference-v001/. No Kling or cleanup.
+
+## Image331 — local lift control station
+
+330 platform geometry approved.331 replaces left-edge pillar/floor blend with an integrated self-service terminal behind the pair, providing route/status graphics and organic lights. Pending review; canonical312 and animaticv051 unchanged. Next image332. Prompt/receipt production/circular-lift-v005/. No Kling or cleanup.
+
+## Image330 — docked circular lift geometry
+
+329 background approved.330 separates the lift from a broader fixed landing with a narrow step-across gap; thin radial deck around a heavier concentric hub. Pending starter review. Canonical312 and animaticv051 unchanged. Next image331. Prompt/receipt production/circular-lift-v004/. No Kling or cleanup.
+
+## Image329 — physically scaled cavern revision
+
+328 rejected: crowds and interiors too visible, scale cartoonishly exaggerated, buildings all above platform.329 freshly recomposes from312 with enclosed distant masses, no visible people beyond pair, substantial settlements below lift, tiny light motes only. Pending review. Canonical312/v051 unchanged; next image330. Prompt/receipt production/circular-lift-v003/. No Kling or cleanup.
+
+## December6 — shot14 inhabited backdrop revision
+
+Image328 revises312 background while retaining large circular platform and pair. Nearer occupied terraces, distinct major construct across cavern, distant clustered transport-flyer lights. Pending starter review; canonical shot14 still312 and animatic v051 unchanged. Next image329. Prompt/receipt production/circular-lift-v002/. No Kling submitted; no cleanup.
 
 ## End-of-session checkpoint — December5
 
@@ -2480,3 +2708,123 @@ Continuous exterior take1 completed, retained at generated/kling-tests/concealme
 User approves v038 through8, requests new smooth9 pullback from close concealed32 to wide33. Submitted5s1080p with both refs verified; direction prioritizes continuous travel over exact end matching. User clap landmark just after700; full-mix energy peaks near701/707/712/715, not isolated claps. v038 unchanged pending take review. See production/concealed-wall-pullback-kling-v001/.
 
 Dedicated shot9 take1 completed, original retained generated/kling-tests/concealed-wall-pullback-v001/. Await user review before replacing v038 shot9. Receipt includes hash/provider URL.
+
+
+### Comedy performance Omni draft — 2026-12-06
+Image 349 approved as starting frame, with performer sheet 339. Twelve-second continuous wide-to-close fruit-exchange skit prepared in Kling, both uploads verified. Not submitted: cost 180 credits, displayed balance 173. Receipt: `production/comedy-fruit-exchange-kling-v001/receipt.json`. Await credit top-up or user choice of shorter take. No footage or animatic change yet.
+
+Comedy performance generation completed: 12-second Omni take, images 349 and 339 fully uploaded before submission. Original retained at `generated/kling-tests/comedy-fruit-exchange-v001/comedy-fruit-exchange-original-1080p.mp4`. Full prompt and receipt in `production/comedy-fruit-exchange-kling-v001/`. Await user review before extracting shot 18/22 or changing animatic. Prior insufficient-credit blocker resolved by user top-up.
+
+### Animatic v057 — comedy excerpts
+Shot18 uses take1 frames24–71 (1–3s); shot22 uses179–263 (7.458–11s), natural speed, retaining fruit drop and reaction. All musical boundaries unchanged. Full animatic verified5602frames/24fps with audio. Review http://127.0.0.1:8796/?frame=1398&v=057 . Cleanup remains deferred.
+
+### Shots17 and19 generated — pending review
+Six-second Harper whisper from image345 +64/66; seven-second concealed watching from344 +64/66/339. All uploads verified complete before each Omni submission. Original1080p takes retained in `generated/kling-tests/harper-whisper-v001/` and `generated/kling-tests/concealed-watch-v001/`. Prompts/receipts in corresponding `production/*-kling-v001/` folders. Animatic v057 unchanged pending review.
+
+### Animatic v058 — watching reactions in context
+Shot17 uses Harper-whisper take1 at1.000–4.333s (80frames); shot19 uses concealed-watch take1 at0.500–4.958s (107frames). Normal speed, existing cuts/transitions and total5602frames unchanged. User requested context review; not final approval. Review http://127.0.0.1:8796/?frame=1318&v=058 . Original takes retained; cleanup deferred.
+
+### Animatic v059 — earlier comedy return
+21→22 cut moved22frames earlier to1722 (bar44.1.0), during trailing ohs. Shot20 unchanged2.75s; shot21 now4.292s; shot22 now4.458s, source157–263 (6.542–11s). Fruit-drop ending preserved. Verified5602frames/24fps plus audio. Review http://127.0.0.1:8796/?frame=1553&v=059 . Survey animation directions saved in production/story-stills-v059/survey-animation-plan.md; no survey generation submitted. Cleanup deferred.
+
+### Animatic v060 — first-echo cut trial
+21→22 moved another22frames earlier to1700 (bar43.3.0,70.833s), intended after first oh echo; echo timings approximate so confirm by listening. Shot21 now3.375s;22 now5.375s, source135–263 (5.625–11s). Shot20 and fruit-drop ending unchanged. Full5602frame/24fps render verified with audio. Review http://127.0.0.1:8796/?frame=1619&v=060 . Cleanup deferred.
+
+### Survey shots20/21 — generated, awaiting review
+Shot20:5s cockpit take, image123 starting composition +124 craft reference. Shot21:6s departure take, image124 starting frame. Both1080p Omni, all references uploaded before submission. Originals retained in generated/kling-tests/survey-scan-v001/ and survey-departure-v001/. Exact prompts and receipts in production/survey-scan-kling-v001/ and survey-departure-kling-v001/. Animatic v060 remains unchanged; current approved timing20=66frames,21=81frames,22=129frames. User approved earlier first-echo cut.
+
+### Animatic v061 — survey motion integrated
+Both takes enter at1.5s/frame36 per user. Shot20 uses66frames (1.500–4.250s);21 uses81frames (1.500–4.875s). Natural speed, earlier first-echo return to comedy unchanged. Full5602frame/24fps render verified with audio. Review http://127.0.0.1:8796/?frame=1553&v=061 . Retain originals; cleanup deferred.
+
+### Animatic v062 — matched iris transitions
+Added feathered center-out iris reveals19→20 and21→22,16frames centered8+8 on unchanged boundaries,8% feather relative to half-diagonal.20→21 remains straight cut. Source clips continue moving through retained handles. Full5602frames/24fps verified with audio. Transition midpoint visually checked. Review http://127.0.0.1:8796/?frame=1498&v=062 . Cleanup deferred.
+
+### Animatic v063 — opposed iris directions
+19→20 now incoming cockpit fills from edges inward, leaving shrinking circle of theater.21→22 remains incoming theater center-out. Same16frame duration/feather and all timings unchanged. Full5602frame render verified; inward midpoint visually checked. Review http://127.0.0.1:8796/?frame=1498&v=063 . Cleanup deferred.
+
+### Shot23 background continuity trial — image350
+One built-in image_gen edit of127 using344 only for layered doorway architecture. Preserves close two-shot expressions and lighting; replaces chunky right-edge blocks with curved layered stone. Saved generated/storyboard/quiet-laughter-v002/image-350.png; prompt/receipt in production/quiet-laughter-v002/. Pending user review. Canonical shot23 remains127 and animatic remainsv063; no Kling requested or submitted.
+
+### Shot23 quiet laughter motion
+Image350 accepted for motion. Seven-second1080p Omni take submitted with350/64/66 fully uploaded and verified. Taffy laughs; Harper looks at him and shushes; he suppresses laughter before guard encounter. Locked camera, moving handles for108frame4.5s slot. Prompt/receipt in production/quiet-laughter-kling-v001/. Animaticv063 unchanged pending review.
+
+Shot23 take1 completed and retained: generated/kling-tests/quiet-laughter-v001/quiet-laughter-original-1080p.mp4 (169frames24fps,7.041667s). Contact-sheet review shows laugh at1–2s, clear finger-to-own-lips shush around3s, sheepish settling4–5s, return to watching6s. Candidate108frame selection from frame24 (1–5.5s), subject to user review. No animatic change yet. Original, prompt, provider URL and hash retained.
+
+### Shot24 sentry discovery motion
+Shot23 take1 approved. Shot24 seven-second1080p Omni take submitted with338/64/66/132 fully uploaded and verified.132 supplies sentry identity only. Reset lead-in: lamp lowers, pair looks toward performance; lamp rises and pair turns in surprise, followed by apologetic exchange.84frame3.5s slot; trim reset away and cut into surprise. Prompt/receipt production/sentry-discovery-kling-v001/. No shot25 generation or animatic change yet.
+
+Shot24 take1 completed, retained at generated/kling-tests/sentry-discovery-v001/sentry-discovery-original-1080p.mp4 (169frames24fps). Contact review: reset/lamp sweep, then unrequested closer framing~2s, surprise turn~2.5s, apologetic exchange3–5s. Candidate84frame selection2–5.5s; pending user review. Prompt/hash/provider/receipt retained. Animaticv063 unchanged; no shot25 work yet.
+
+### Animatic v064 — laughter interrupted by sentry
+Shot23 uses image350 take1 source24–131 (1–5.5s); shot24 uses338 take1 source54–137 (2.25–5.75s), trimming reset and entering surprised turn. Straight cut at master1937, no transition effect. All musical boundaries unchanged. Full5602frame24fps render verified with audio. Shot25 remains existing still pending revision. Review http://127.0.0.1:8796/?frame=1700&v=064 . Notes carried forward. Cleanup deferred.
+
+### Shot25 escorted journey starter — image351
+User approved v064 cut. New351 pending starter review: sentry leads compliant pair along layered corridor, service console and cavern aperture with distant transport lights, warm waiting chamber doorway ahead matching188.134frames5.583s unchanged. Prompt/receipt production/guard-direction-v002/. Four sentry arms visible; inspect overlapping antennae. Canonical still133 and animaticv064 unchanged pending approval. No Kling submitted.
+
+### Shot25 escorted walk animation
+Eight-second1080p Omni take submitted using351 starting frame,64/66 likeness sheets,132 sentry identity only. All four uploads verified before generation. Taffy animatedly explains while walking; Harper glances back with quiet-follow response and palm-down gesture; sentry remains forward-facing. Smooth tracking camera and distant transport light motion.134frame slot unchanged. Prompt/receipt production/escorted-walk-kling-v001/. Animaticv064 unchanged pending take review.
+
+Shot25 take1 completed, retained generated/kling-tests/escorted-walk-v001/escorted-walk-original-1080p.mp4 (193frames24fps,8.041667s). Contact review: steady walk toward room; Taffy gestures around2–4s; Harper looks back around3–6s with low calming gesture, then turns forward by7s. Candidate134frame edit roughly1.5–7.083s, pending user review. Prompt/hash/provider and contact sheet retained. Animaticv064 unchanged.
+
+### Shots26/27 generation and tail edit plan
+Shot25 approved: use latest134frames leaving about6source frames at tail for quick dissolve into26. Shot26 six-second Omni take submitted188/64/66/187/132 verified, historian offers couch then food; Taffy starts toward food, gentle push. Shot27 five-second take submitted189/64/66/187 verified: seated listening, small separate nods, storyteller speaking, locked camera.87frame and53frame slots unchanged. Plan short dissolve26→27 for passage of time. Current animaticv064 unchanged while takes render.
+
+### Shots26/27 completed — v065 assembly
+Both originals retained at generated/kling-tests/chamber-welcome-v001/ and story-introduction-v001/, with exact prompts, verified reference lists, provider links and hashes in corresponding production directories. Contact review:26 offers couch then food, Taffy steps toward tray around4.5–5.5s;27 restrained listening/nods. v065 selects25 from52 for134frames,26 from36 for87frames,27 from30 for53frames, natural speed.12-frame centered dissolves25→26 and26→27. All musical boundaries and prompt locks unchanged. Render underway; user review pending. Cleanup remains deferred.
+
+Animatic v065 complete: full5602-frame24fps render with audio verified by renderer. Player refreshed at http://127.0.0.1:8796/?frame=2021&v=065 ; current project/index updated, notes carried forward. New26/27 takes and both dissolves ready for user review. No cleanup performed.
+
+### Shot35 story response motion
+Image190 reviewed and approved for generation. Five-second1080p Omni take submitted with190/64/66/187 fully uploaded and verified. Locked camera; Taffy smiles in delighted fascination, Harper gives one thoughtful serious acknowledgment nod.46frame1.917s slot, generous moving handles. Prompt/receipt production/story-response-kling-v001/. Shots36–38 durations33/12/36frames confirmed;37 also appears during preceding24-frame end-aligned wipe. User wants to revisit their pacing next; no changes made. Animatic remainsv065 pending response take review.
+
+Shot35 take1 completed and retained at generated/kling-tests/story-response-v001/story-response-original-1080p.mp4 (121frames24fps,5.041667s). Contact review: clear smiling Taffy/serious Harper contrast, restrained head motion, later blink; framing slightly wider than190. Candidate46frames from30 (1.25–3.167s), pending user playback review. Original/prompt/provider/hash retained. Animaticv065 unchanged.
+
+### Animatic v066 — story response
+User approved shot35 take1 and requested later entry around2.5s. Selected source60–105 inclusive,2.500–4.417s,46frames at natural speed. Six-frame incoming dissolve and all musical cuts unchanged. Full5602-frame24fps render with audio verified. Player http://127.0.0.1:8796/?frame=2829&v=066 starts two seconds before35. Notes carried forward. Shots36–38 unchanged pending timing review. No cleanup.
+
+### Shot36 departure motion
+Approved191 with64/66/187 refs fully uploaded before five-second1080p Omni generation. Historian speaks briefly while departing away from camera, Taffy eats, Harper looks from historian to small door terminal. Prompt/receipt production/historian-departure-kling-v001/. Planned12-frame centered dissolve35→36, preserving existing24-frame end-aligned36→37 wipe and all boundaries. v067 prepared, current player remainsv066 while take renders.
+
+### Animatic v067 — departure and dissolve
+Shot36 take1 completed and retained with prompt/hash/provider/refs receipt. Source45–77 inclusive,1.875–3.250s. New12-frame centered35→36 dissolve, existing24-frame end-aligned36→37 wipe. Full5602frame24fps render with audio verified. Player http://127.0.0.1:8796/?frame=2877&v=067 starts at35. Timing remains tight, especially wipe-covered36 and12-frame37; review pacing next. Take includes Harper reaching toward terminal near3s. All source originals retained, notes carried forward, no cleanup.
+
+### Animatic v068 — fewer shots before Council
+Replanned via tools/shotplan.py --merge using production/story-stills-v068/repace-batch.json, preserving authored work and retiring old38/39/40/42 into supersededShots. Old36–42 now five beats:36 departure54f;37 continuous working/push136f;38 concealment screen64f;39 pair reaction58f;40 historian doorway68f. Council becomes41, still image216 and frame3303 (2:17.625), unchanged timing thereafter.35→36 dissolve6f,36→37 soft wipe12f centered. No new Kling spend.37/38/39 are still placeholders with action labels,40 is explicit new-shot card; image200 retired for geometry. Full5602frame24fps render verified with audio. Review http://127.0.0.1:8796/?frame=2877&v=068 . Detailed mapping and next generation needs in motion-notes.md. User must approve new/revised starters before Kling. Notes retained, no cleanup.
+
+### Shot37 continuous terminal discovery
+User approved v068 pacing and existing192 starter. Eight-second1080p Kling4 Omni take submitted with192/64/66/195/196 fully uploaded and CDN-verified first.192 controls dim room/starting geometry;64/66 full character identities;195 closer wall/terminal relationship only;196 screen design only. Hold first2s, push2–5s while Taffy joins, resolve entrance schematic4–6s, brief explanation and living tail. No physical activation or cloak removal yet. Prompt/receipt production/terminal-discovery-kling-v001/. Animaticv068 unchanged pending video review.
+
+Shot37 take1 completed, retained generated/kling-tests/terminal-discovery-v001/terminal-discovery-original-1080p.mp4 (193frames24fps,8.041667s). Contact review shows wide start, Taffy rising/joining, push to medium close, diagram resolves around4s and Harper explains. Candidate136frames from24 (1–6.667s), subject to user playback review. Exact prompt, provider URL, hash, refs and contact sheet retained. Animaticv068 still unchanged.
+
+
+### 2026-12-06 — v069 terminal split
+User identified terminal drift around source 3–5 seconds. Shot 37 now uses 37A (source frames 7–71, 65 frames) and 37B (120–190, 71 frames), with a straight cut at master frame 3042 / 74.3. Both play at natural speed; the original 136-frame span and Council arrival at 3303 are unchanged. Original take retained. Full v069 render verified: 5602 frames at 24 fps with audio. Review from frame 2923 on localhost:8796. No cleanup performed.
+
+### 2026-12-06 — Shot39 closed-terminal starter candidate
+Image352 reconstructs a close screen insert from source frame190, the actual last frame of current shot38 (master3112). Amber mesh fills the entrance: closed preview state. Built-in ImageGen; prompt and receipt in production/terminal-insert-v002. Candidate recorded on L10-I196; awaiting user review before Kling. Existing animatic remains v069. Intended animation clears amber barrier and turns green as access preview only; subsequent pair reaction and historian doorway reverse remain planned.
+
+### 2026-12-06 — Shot39 animated in v070
+Approved Image352 with Harper64 fully uploaded and verified before Kling4 Omni,5s1080p,75credits. Original retained at generated/kling-tests/terminal-preview-v001/terminal-preview-original-1080p.mp4 (121frames24fps), exact prompt/provider/hash in production/terminal-preview-kling-v001. Screen-only amber barrier clears around2.5s, schematic turns green; physical controls remain unpressed. v070 selects source24–87 inclusive (1.000–3.667s),64frames natural speed, master3113–3177 unchanged. All other shot content, boundaries and prompt locks verified unchanged. Full render5602frames24fps with audio; review from3042 at localhost:8796. Shot40 reaction and41 historian doorway still await revised starter/motion work. No cleanup performed.
+
+### 2026-12-06 — Shot40 starter Image353
+New starter based on195, actual end of39/source87 and character64/66 references. Green preview matches39; Harper has noticed something, hand poised near original amber-left physical button. Taffy has not fully reacted. Awaiting review before Kling. Intended motion: quick screen shutoff, staggered surprise, both turn toward door;41 historian calmly beckons. No historian in40. Candidate recorded canonically; v070 playback unchanged. Prompt/receipt retained in production/terminal-interruption-v001.
+
+### 2026-12-06 — Shot40 Taffy build correction
+Image354 supersedes candidate353: Taffy has fuller rounded torso/belly and broader waist with relaxed rope belt, same height and face. Harper/terminal setup retained. Candidate awaits user review before motion. Prompt/receipt in production/terminal-interruption-v002. v070 animatic unchanged.
+
+### 2026-12-06 — Shot40 motion take1
+Approved354 plus64/66 fully uploaded and verified before Kling4 Omni5s1080p75credits. Original retained at generated/kling-tests/terminal-interruption-v001/terminal-interruption-original-1080p.mp4. Prompt/provider/hash/probe/contact sheet in production/terminal-interruption-kling-v001. Screen blanks on amber press around1s; Harper turns first, Taffy follows, both looking toward unseen door by3s. Taffy remains fuller; framing is somewhat wider. Candidate58frame cut source18–75 (0.750–3.167s), pending user playback review. Current v070 animatic unchanged.
+
+### 2026-12-06 — Shot40 take2: corrected doorway eyeline
+User clarified doorway is immediately to RIGHT beside terminal jamb, not behind pair. Take1 leftward direction was wrong, retained only as original. Take2 uses same354/64/66 fully uploaded and verified,5s1080p Omni75credits. Original at generated/kling-tests/terminal-interruption-v002/terminal-interruption-original-1080p.mp4; prompt/provider/hash/contact in production/terminal-interruption-kling-v002. Amber tap blanks screen around1s; both look off frame right by1.5–2s, no rear door introduced. Candidate58frames source8–65 (0.333–2.750s), pending playback review. Animatic staysv070 until selection.
+
+### 2026-12-06 — v071 shot40 half-second entry
+User selected take2 and requested0.5s source entry after considering0.25s. Shot40 now uses source12–69 inclusive (0.500–2.917s),58frames natural speed, master3177–3235 unchanged. All shot boundaries, prompt locks and other shot content verified unchanged againstv070. Straight cuts preserved to judge the screen shutoff against39. Shot41 remains the planned historian doorway card, not generated footage. Full v071 render in progress; no cleanup.
+
+V071 render completed and verified5602frames24fps with audio. Player refreshed from3042 to review38→39→40; latest review notes copied fromv070.
+
+### 2026-12-06 — Shot41 starter Image355
+Historian alone at open organic doorway, calm small invitation, corridor beyond. Based on191 architecture and187 identity; four arms, two legs, rooted antennae and left-shoulder pale sash/emblem checked. Built-in ImageGen; prompt/receipt production/historian-doorway-v001. Candidate recorded onL11-DOORWAY, awaiting user review before motion. Currentv071 still has doorway story card; timing68frames unchanged.
+
+### 2026-12-06 — Shot41 night room Image356
+User corrected solo doorway concept: return to shot37/Image192 framing and dim light, empty trays, terminal off, both travelers standing nearby, Taffy shorter/chunky, historian approaching. Image356 generated with192/187/354/64/66. Four historian arms visible; antennae cross in projection; Harper remains left of terminal rather than requested side-step right. Candidate awaits user review. V002 prompt was interrupted before generation; v003 is actual generation. Shot40 video may need nondestructive night grade to match192; noted but not applied. Currentv071 unchanged.

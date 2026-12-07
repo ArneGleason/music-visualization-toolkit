@@ -1,0 +1,48 @@
+{
+  "status": "completed; pending user review",
+  "model": "Kling 4.0",
+  "mode": "Omni reference",
+  "durationSeconds": 5,
+  "resolution": "1080p",
+  "ratio": "16:9",
+  "credits": 75,
+  "references": [
+    189,
+    64,
+    66,
+    187
+  ],
+  "allUploadsVerifiedBeforeSubmission": true,
+  "shotId": "L5-I156",
+  "editFrames": 53,
+  "fps": 24,
+  "source": "generated/kling-tests/story-introduction-v001/story-introduction-original-1080p.mp4",
+  "sha256": "efe42c97c05605170849aa1edfc71fbe02b2b6b2330534c710ab49f4524f446b",
+  "providerUrl": "https://kling.ai/app/creations/grid?ac=1&designerRouteName=all-tools&project=927884373590937657&slotId=958649414703923253&materialId=328559831535248",
+  "probe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_type": "audio",
+        "r_frame_rate": "0/0",
+        "duration": "5.039002",
+        "nb_frames": "219"
+      },
+      {
+        "codec_type": "video",
+        "width": 1920,
+        "height": 1080,
+        "r_frame_rate": "24/1",
+        "duration": "5.041667",
+        "nb_frames": "121"
+      }
+    ]
+  },
+  "animaticSelection": {
+    "version": "v065",
+    "sourceInFrame": 30,
+    "sourceFrames": 53,
+    "fps": 24
+  }
+}

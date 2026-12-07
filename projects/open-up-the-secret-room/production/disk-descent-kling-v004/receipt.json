@@ -1,0 +1,26 @@
+{
+  "shotId": "L2-I106",
+  "displayShot": 15,
+  "status": "approved_pending_animatic_integration",
+  "model": "Kling 4.0",
+  "mode": "Omni reference",
+  "durationSeconds": 5,
+  "resolution": "1080p",
+  "aspectRatio": "16:9",
+  "outputs": 1,
+  "credits": 75,
+  "references": [
+    "generated/storyboard/platform-descent-v003/image-334.png",
+    "generated/character-development/harper-angle-reference-v001/image-64.png",
+    "generated/character-development/taffy-angle-reference-v002/image-66.png",
+    "generated/environment-development/transport-disk-reference-v002/image-333.png"
+  ],
+  "referencesVerifiedBeforeGenerate": true,
+  "prompt": "production/disk-descent-kling-v004/motion.prompt.txt",
+  "experiment": "User authorized recomposition with both passengers inward near center, feet supported on deck, platform and passengers descending together. No exact first-frame constraint.",
+  "sourcePath": "generated/kling-tests/disk-descent-v004/disk-descent-original-1080p.mp4",
+  "sha256": "2953a25043ca8616ec133cd308f3952229faf6e3be7a9f100a5b43b3c946e735",
+  "providerUrl": "https://kling.ai/app/creations/grid?ac=1&designerRouteName=all-tools&project=927884373590937657&slotId=958575581136826422&materialId=328542227325846",
+  "userReview": "User approved: this one worked great.",
+  "lesson": "Successful take allowed Omni to recompose passengers inward on solid deck using disk and character references, and explicitly coupled passenger and disk descent. This is an observed successful combination, not proof of which change caused the improvement."
+}

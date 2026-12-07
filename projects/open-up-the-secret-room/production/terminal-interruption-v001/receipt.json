@@ -1,0 +1,14 @@
+{
+  "tool": "built-in image_gen",
+  "image": "generated/storyboard/terminal-interruption-v001/image-353.png",
+  "references": [
+    "generated/storyboard/terminal-explanation-v001/image-195.png",
+    "production/terminal-interruption-v001/shot39-last-frame.png",
+    "generated/character-development/harper-angle-reference-v001/image-64.png",
+    "generated/character-development/taffy-angle-reference-v002/image-66.png"
+  ],
+  "screenReferenceSource": "generated/kling-tests/terminal-preview-v001/terminal-preview-original-1080p.mp4",
+  "screenSourceFrame": 87,
+  "status": "pending starter review; no video submitted",
+  "prompt": "production/terminal-interruption-v001/image.prompt.txt"
+}

@@ -1,0 +1,28 @@
+{
+  "status": "completed; integrated v070 for review",
+  "model": "Kling 4.0",
+  "mode": "Omni reference",
+  "durationSeconds": 5,
+  "resolution": "1080p",
+  "ratio": "16:9",
+  "credits": 75,
+  "references": [
+    352,
+    64
+  ],
+  "allUploadsVerifiedBeforeSubmission": true,
+  "shotId": "L10-I196",
+  "editFrames": 64,
+  "fps": 24,
+  "source": "generated/kling-tests/terminal-preview-v001/terminal-preview-original-1080p.mp4",
+  "sha256": "bae3df463d8463e3489a80fd72f9b01b9ccc193f1141cdad357c1dc91b39a1d3",
+  "providerUrl": "https://kling.ai/app/creations/grid?ac=1&designerRouteName=all-tools&project=927884373590937657&slotId=958674961600757774&materialId=328565922536046",
+  "sourceFrames": 121,
+  "animaticSelection": {
+    "version": "v070",
+    "sourceInFrame": 24,
+    "sourceFrames": 64,
+    "fps": 24
+  },
+  "review": "Closed amber entrance remains readable through early finger motion; mesh clears around2.5s; entire terrain schematic becomes green; housing/buttons stay fixed and unpressed."
+}

@@ -1,0 +1,41 @@
+{
+  "status": "generated; awaiting user review",
+  "shotNumber": 43,
+  "shotId": "L12-I223",
+  "model": "Kling 4.0",
+  "mode": "Omni reference",
+  "durationSeconds": 7,
+  "resolution": "1080p",
+  "ratio": "16:9",
+  "credits": 105,
+  "references": [
+    223,
+    64,
+    66
+  ],
+  "allUploadsVerifiedBeforeSubmission": true,
+  "editFrames": 112,
+  "fps": 24,
+  "source": "generated/kling-tests/council-explanation-v001/council-explanation-original-1080p.mp4",
+  "sha256": "0057643ddd251908a1ca3c4a558385c270638f7dc61f637ec949bba74724abc9",
+  "providerUrl": "https://kling.ai/app/creations/grid?ac=1&designerRouteName=all-tools&project=927884373590937657&slotId=958727117486424096&materialId=328578357313009",
+  "review": "Contact sheet: Harper speaks indicating ochre moon initially, changes to blue around1.5\u20132s; Taffy begins appeal around3\u20133.5s; Harper lowers hand and looks toward him around4.5\u20135s. Spheres remain in stable arrangement; internal texture motion present. Await full-motion user review and trim. No integration yet.",
+  "probe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_type": "audio",
+        "r_frame_rate": "0/0",
+        "nb_frames": "305"
+      },
+      {
+        "codec_type": "video",
+        "width": 1920,
+        "height": 1080,
+        "r_frame_rate": "24/1",
+        "nb_frames": "169"
+      }
+    ]
+  }
+}

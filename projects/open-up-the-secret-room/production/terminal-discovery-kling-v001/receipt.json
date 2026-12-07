@@ -1,0 +1,59 @@
+{
+  "status": "completed; pending user review",
+  "model": "Kling 4.0",
+  "mode": "Omni reference",
+  "durationSeconds": 8,
+  "resolution": "1080p",
+  "ratio": "16:9",
+  "references": [
+    192,
+    64,
+    66,
+    195,
+    196
+  ],
+  "shotId": "L9-I192",
+  "editFrames": 136,
+  "fps": 24,
+  "credits": 120,
+  "allUploadsVerifiedBeforeSubmission": true,
+  "source": "generated/kling-tests/terminal-discovery-v001/terminal-discovery-original-1080p.mp4",
+  "sha256": "0f92f6d836fa66ce1f15457133549240edd1741edc29fbbc9174c43f17df0703",
+  "providerUrl": "https://kling.ai/app/creations/grid?ac=1&designerRouteName=all-tools&project=927884373590937657&slotId=958670104361844777&materialId=328564764533041",
+  "probe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_type": "audio",
+        "r_frame_rate": "0/0",
+        "duration": "8.033991",
+        "nb_frames": "348"
+      },
+      {
+        "codec_type": "video",
+        "width": 1920,
+        "height": 1080,
+        "r_frame_rate": "24/1",
+        "duration": "8.041667",
+        "nb_frames": "193"
+      }
+    ]
+  },
+  "review": "Contact-sheet review: wide opening, Taffy rises and joins, camera approaches to medium close view, nodes resolve to entrance diagram around4s, Harper explains. Candidate136-frame selection starting24 (1.000\u20136.667s), pending user playback review.",
+  "animaticSelection": {
+    "version": "v069",
+    "segments": [
+      {
+        "sourceInFrame": 7,
+        "sourceFrames": 65
+      },
+      {
+        "sourceInFrame": 120,
+        "sourceFrames": 71
+      }
+    ],
+    "fps": 24,
+    "reason": "Skip terminal sliding/tween between source3\u20135s; hard cut from earlier wide to settled close view."
+  }
+}

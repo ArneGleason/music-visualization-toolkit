@@ -1,0 +1,1 @@
+Shot17: source24–103 (1.000–4.333s),80frames. Shot19: source12–118 (0.500–4.958s),107frames. Natural speed; musical boundaries and existing transitions unchanged. Review context before final approval.

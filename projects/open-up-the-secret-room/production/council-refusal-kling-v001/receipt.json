@@ -1,0 +1,50 @@
+{
+  "status": "retained in v077 pending retry; user finds refusal too conversational",
+  "shotNumber": 44,
+  "shotId": "L12-I225",
+  "model": "Kling 4.0",
+  "mode": "Omni reference",
+  "durationSeconds": 5,
+  "resolution": "1080p",
+  "ratio": "16:9",
+  "credits": 75,
+  "references": [
+    225,
+    209,
+    210
+  ],
+  "allUploadsVerifiedBeforeSubmission": true,
+  "editFrames": 72,
+  "fps": 24,
+  "source": "generated/kling-tests/council-refusal-v001/council-refusal-original-1080p.mp4",
+  "sha256": "554e0c52046c6aa504e772a4e34c45d39c47c4e6d8c72377cfb1028b745cd5d1",
+  "providerUrl": "https://kling.ai/app/creations/grid?ac=1&designerRouteName=all-tools&project=927884373590937657&slotId=958733958697594948&materialId=328579988523081",
+  "review": "Contact sheet: Stability leans/turns screen-right and raises firm palm by1s, holding until4s; Expression tilts sympathetically and eases hand inward. Four arms remain readable in samples. Requested small prolonged beak opening is subtle/not clearly visible in samples; full-motion review needed. Candidate72frames source24\u201395 (~1\u20134s); not integrated.",
+  "probe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_type": "audio",
+        "r_frame_rate": "0/0",
+        "nb_frames": "219"
+      },
+      {
+        "codec_type": "video",
+        "width": 1920,
+        "height": 1080,
+        "r_frame_rate": "24/1",
+        "nb_frames": "121"
+      }
+    ]
+  },
+  "userVerdict": "Stability not quite as negative as imagined, but accepted.",
+  "edit": {
+    "version": 77,
+    "sourceInFrame": 24,
+    "sourceFrames": 72,
+    "timelineStartFrame": 3533,
+    "timelineEndFrameExclusive": 3605
+  },
+  "userVerdictAfterAnimatic": "Does not sell no; looks like discussion. Replace with direct-camera refusal, ignoring Expression, horizontal sweep and beak held open."
+}

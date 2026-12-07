@@ -1,0 +1,195 @@
+{
+  "status": "user-approved-selected-for-animatic",
+  "date": "2026-12-06",
+  "mode": "Kling 4.0 Omni reference",
+  "durationSeconds": 12,
+  "resolution": "1080p",
+  "aspectRatio": "16:9",
+  "costCredits": 180,
+  "availableCredits": 173,
+  "references": [
+    {
+      "image": 349,
+      "path": "generated/storyboard/performance-reveal-v012/image-349.png",
+      "role": "explicit starting frame",
+      "uploadVerified": true
+    },
+    {
+      "image": 339,
+      "path": "generated/character-development/performer-reference-v001/image-339.png",
+      "role": "three performer identities and anatomy",
+      "uploadVerified": true
+    }
+  ],
+  "browserDraft": "https://kling.ai/app/creations/grid?ac=1&designerRouteName=all-tools&project=927884373590937657",
+  "plan": [
+    "0\u20134s wide: burgundy performer offers fruit to pet; tall performer interrupts and receives fruit.",
+    "4\u20136s smooth push to medium ensemble: tall passes fruit to broad carrier free upper hand.",
+    "6\u201310s red points to pet; carrier lifts new fruit toward beak; pet takes it and nibbles.",
+    "10\u201312s reactions: red vindicated, tall offended dignity, carrier sheepish."
+  ],
+  "anatomy": "Four arms each. Carrier lower two support pet continuously; other upper hand retains existing fruit.",
+  "targetShots": [
+    18,
+    22
+  ],
+  "note": "Both references verified uploaded to Kling CDN before Generate. Queued successfully, 12s 1080p 16:9 Omni; 180 credits.",
+  "availableCreditsBeforeSubmission": "7.6k displayed after refresh",
+  "prompt": "motion.prompt.txt",
+  "source": "generated/kling-tests/comedy-fruit-exchange-v001/comedy-fruit-exchange-original-1080p.mp4",
+  "sha256": "849a992fb88e040025964703dcff7c7f3a88751728f55c46d71c4f2135417837",
+  "probe": {
+    "streams": [
+      {
+        "index": 0,
+        "codec_name": "aac",
+        "codec_long_name": "AAC (Advanced Audio Coding)",
+        "profile": "LC",
+        "codec_type": "audio",
+        "codec_tag_string": "mp4a",
+        "codec_tag": "0x6134706d",
+        "mime_codec_string": "mp4a.40.2",
+        "sample_fmt": "fltp",
+        "sample_rate": "44100",
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bits_per_sample": 0,
+        "initial_padding": 2048,
+        "id": "0x1",
+        "r_frame_rate": "0/0",
+        "avg_frame_rate": "0/0",
+        "time_base": "1/44100",
+        "start_pts": 0,
+        "start_time": "0.000000",
+        "duration_ts": 530435,
+        "duration": "12.028005",
+        "bit_rate": "128324",
+        "nb_frames": "520",
+        "extradata_size": 2,
+        "disposition": {
+          "default": 1,
+          "dub": 0,
+          "original": 0,
+          "comment": 0,
+          "lyrics": 0,
+          "karaoke": 0,
+          "forced": 0,
+          "hearing_impaired": 0,
+          "visual_impaired": 0,
+          "clean_effects": 0,
+          "attached_pic": 0,
+          "timed_thumbnails": 0,
+          "non_diegetic": 0,
+          "captions": 0,
+          "descriptions": 0,
+          "metadata": 0,
+          "dependent": 0,
+          "still_image": 0,
+          "multilayer": 0
+        },
+        "tags": {
+          "language": "und",
+          "handler_name": "SoundHandler"
+        }
+      },
+      {
+        "index": 1,
+        "codec_name": "h264",
+        "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+        "profile": "Main",
+        "codec_type": "video",
+        "codec_tag_string": "avc1",
+        "codec_tag": "0x31637661",
+        "mime_codec_string": "avc1.4d6032",
+        "width": 1920,
+        "height": 1080,
+        "coded_width": 1920,
+        "coded_height": 1080,
+        "has_b_frames": 0,
+        "pix_fmt": "yuv420p",
+        "level": 50,
+        "color_range": "tv",
+        "color_space": "bt709",
+        "color_transfer": "bt709",
+        "color_primaries": "bt709",
+        "chroma_location": "left",
+        "field_order": "progressive",
+        "is_avc": "true",
+        "nal_length_size": "4",
+        "id": "0x2",
+        "r_frame_rate": "24/1",
+        "avg_frame_rate": "24/1",
+        "time_base": "1/12288",
+        "start_pts": 0,
+        "start_time": "0.000000",
+        "duration_ts": 147968,
+        "duration": "12.041667",
+        "bit_rate": "18792459",
+        "bits_per_raw_sample": "8",
+        "nb_frames": "289",
+        "extradata_size": 44,
+        "disposition": {
+          "default": 1,
+          "dub": 0,
+          "original": 0,
+          "comment": 0,
+          "lyrics": 0,
+          "karaoke": 0,
+          "forced": 0,
+          "hearing_impaired": 0,
+          "visual_impaired": 0,
+          "clean_effects": 0,
+          "attached_pic": 0,
+          "timed_thumbnails": 0,
+          "non_diegetic": 0,
+          "captions": 0,
+          "descriptions": 0,
+          "metadata": 0,
+          "dependent": 0,
+          "still_image": 0,
+          "multilayer": 0
+        },
+        "tags": {
+          "language": "und",
+          "handler_name": "VideoHandler",
+          "encoder": "Lavc60.31.102 h264_slapi"
+        }
+      }
+    ],
+    "format": {
+      "filename": "projects/open-up-the-secret-room/generated/kling-tests/comedy-fruit-exchange-v001/comedy-fruit-exchange-original-1080p.mp4",
+      "nb_streams": 2,
+      "nb_programs": 0,
+      "nb_stream_groups": 0,
+      "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+      "format_long_name": "QuickTime / MOV",
+      "start_time": "0.000000",
+      "duration": "12.041667",
+      "size": "28504057",
+      "bit_rate": "18936950",
+      "probe_score": 100,
+      "tags": {
+        "minor_version": "512;512",
+        "major_brand": "isom;isom",
+        "compatible_brands": "isomiso2avc1mp41;isomiso2avc1mp41",
+        "AIGC": "{\"Label\":\"1\",\"ContentProducer\":\"kling\",\"ProduceID\":\"SGP_PROD_ai_web_328553858538652\",\"ReservedCode1\":null,\"ContentPropagator\":\"kling\",\"PropagateID\":\"SGP_PROD_ai_web_328553858538652\",\"ReservedCode2\":null}",
+        "encoder": "Lavf60.16.100"
+      }
+    }
+  },
+  "providerUrl": "https://kling.ai/app/creations/grid?ac=1&designerRouteName=all-tools&project=927884373590937657&slotId=958624364080021565&materialId=328553858538652",
+  "selections": [
+    {
+      "shot": 18,
+      "sourceInFrame": 24,
+      "sourceFrames": 48
+    },
+    {
+      "shot": 22,
+      "sourceInFrame": 135,
+      "sourceFrames": 129
+    }
+  ],
+  "selectionFps": 24,
+  "previewVersion": "v060"
+}

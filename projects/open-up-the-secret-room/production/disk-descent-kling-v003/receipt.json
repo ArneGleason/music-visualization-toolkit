@@ -1,0 +1,21 @@
+{
+  "shotId": "L2-I106",
+  "displayShot": 15,
+  "model": "Kling 4.0",
+  "mode": "Keyframes",
+  "durationSeconds": 5,
+  "resolution": "1080p",
+  "aspectRatio": "Adaptive from starter",
+  "outputs": 1,
+  "credits": 75,
+  "status": "rejected_passenger_platform_separation",
+  "firstFrame": "generated/storyboard/platform-descent-v003/image-334.png",
+  "references": [],
+  "firstFrameVerifiedBeforeGenerate": true,
+  "prompt": "production/disk-descent-kling-v003/motion.prompt.txt",
+  "experiment": "Starter-only first keyframe; no character or disk references; simplified motion direction.",
+  "sourcePath": "generated/kling-tests/disk-descent-v003/disk-descent-original-1080p.mp4",
+  "sha256": "c451cb7175b3051ea5f83ff099535baf9af257b461c7f33b9f66d5258b2043e9",
+  "providerUrl": "https://kling.ai/app/creations/grid?ac=1&designerRouteName=all-tools&project=927884373590937657&slotId=958572369503731763&materialId=328541462520238",
+  "review": "User observed people rising while disk dropped away beneath their feet."
+}

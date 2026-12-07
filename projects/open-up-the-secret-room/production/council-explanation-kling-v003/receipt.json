@@ -1,0 +1,50 @@
+{
+  "shotNumber": 43,
+  "shotId": "L12-I223",
+  "model": "Kling 4.0",
+  "mode": "Omni reference",
+  "durationSeconds": 7,
+  "resolution": "1080p",
+  "ratio": "16:9",
+  "credits": 105,
+  "references": [
+    223,
+    64,
+    66
+  ],
+  "editFrames": 112,
+  "fps": 24,
+  "status": "approved; provisional edit integrated v076",
+  "correction": "Taffy hand stays chest-height below chin, distant upward indication, clear of blue silhouette. Moons explicitly foreground and occlude any accidental hand overlap. Previous take first3s retained as fallback.",
+  "allUploadsVerifiedBeforeSubmission": true,
+  "source": "generated/kling-tests/council-explanation-v003/council-explanation-original-1080p.mp4",
+  "sha256": "85c43d8dfa59fc9d2640f16e391d83bec893e9aefae6546feec662bdb6aceab5",
+  "providerUrl": "https://kling.ai/app/creations/grid?ac=1&designerRouteName=all-tools&project=927884373590937657&slotId=958730457468780576&materialId=328579153520317",
+  "review": "Contact sheet: Taffy fingertip appears clear of blue sphere, though raised above requested chest height. Omni changed starting geometry: ochre moon enlarged and lower/foreground, blue larger and closer to Taffy head. Harper points ochre then lowers hand; Taffy appeals. Must review full motion/geography before approval; no integration. Take2 first3s retained fallback.",
+  "probe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_type": "audio",
+        "r_frame_rate": "0/0",
+        "nb_frames": "305"
+      },
+      {
+        "codec_type": "video",
+        "width": 1920,
+        "height": 1080,
+        "r_frame_rate": "24/1",
+        "nb_frames": "169"
+      }
+    ]
+  },
+  "userReview": "User: really great shot; approves altered moon staging and asks to record the directing nuance. Mechanism not proven by a single retry.",
+  "animaticSelection": {
+    "version": "v076",
+    "sourceInFrame": 24,
+    "sourceFrames": 112,
+    "fps": 24,
+    "note": "Centered practical excerpt1.000\u20135.667s includes explanation, change of speaker and appeal. Trim pending contextual review."
+  }
+}

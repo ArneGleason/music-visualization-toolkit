@@ -1,0 +1,50 @@
+{
+  "status": "approved; integrated v072 for pacing review",
+  "model": "Kling 4.0",
+  "mode": "Omni reference",
+  "durationSeconds": 6,
+  "resolution": "1080p",
+  "ratio": "16:9",
+  "credits": 90,
+  "references": [
+    356,
+    187,
+    64,
+    66,
+    192
+  ],
+  "allUploadsVerifiedBeforeSubmission": true,
+  "shotId": "L11-DOORWAY",
+  "editFrames": 68,
+  "fps": 24,
+  "source": "generated/kling-tests/historian-summons-v001/historian-summons-original-1080p.mp4",
+  "sha256": "0d506a2cea6e143771675de08377d7da12e1973c19a613e5bd37bb8b23766a22",
+  "providerUrl": "https://kling.ai/app/creations/grid?ac=1&designerRouteName=all-tools&project=927884373590937657&slotId=958717139467911266&materialId=328575978531039",
+  "review": "Contact sheet: beckon in opening2s; historian turns around2.5\u20133s, pair begin following3.5\u20134s; camera follows through doorway. Screen stays blank and trays empty. Review full motion before selecting68-frame excerpt; later entry may favor departure.",
+  "probe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_type": "audio",
+        "r_frame_rate": "0/0",
+        "nb_frames": "262"
+      },
+      {
+        "codec_type": "video",
+        "width": 1920,
+        "height": 1080,
+        "r_frame_rate": "24/1",
+        "nb_frames": "145"
+      }
+    ]
+  },
+  "animaticSelection": {
+    "version": "v072",
+    "sourceInFrame": 36,
+    "sourceFrames": 109,
+    "fps": 24,
+    "dissolveFrames": 18,
+    "dissolveAlignment": "end"
+  }
+}

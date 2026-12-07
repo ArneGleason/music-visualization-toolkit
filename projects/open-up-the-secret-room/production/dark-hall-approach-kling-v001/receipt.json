@@ -1,0 +1,29 @@
+{
+  "shotId": "L2-I109",
+  "displayShot": 16,
+  "status": "approved_integrated_pending_timing_review",
+  "model": "Kling 4.0",
+  "mode": "Omni reference",
+  "durationSeconds": 6,
+  "resolution": "1080p",
+  "aspectRatio": "16:9",
+  "outputs": 1,
+  "credits": 90,
+  "references": [
+    "generated/storyboard/open-hall-approach-v004/image-336.png",
+    "generated/environment-development/performance-entrance-reference-v001/image-337.png",
+    "generated/character-development/harper-angle-reference-v001/image-64.png",
+    "generated/character-development/taffy-angle-reference-v002/image-66.png"
+  ],
+  "referencesVerifiedBeforeGenerate": true,
+  "prompt": "production/dark-hall-approach-kling-v001/motion.prompt.txt",
+  "editFrames": 90,
+  "editFps": 24,
+  "sourcePath": "generated/kling-tests/dark-hall-approach-v001/dark-hall-approach-original-1080p.mp4",
+  "sha256": "778fda7ed0bd86c2933420afa8bb07ced177e987393b14c27c61ece5a6e75ce7",
+  "providerUrl": "https://kling.ai/app/creations/grid?ac=1&designerRouteName=all-tools&project=927884373590937657&slotId=958589879150706701&materialId=328545636524838",
+  "userReview": "User: I think this will work well.",
+  "animaticVersion": "v054",
+  "sourceInFrame": 24,
+  "sourceFrames": 90
+}

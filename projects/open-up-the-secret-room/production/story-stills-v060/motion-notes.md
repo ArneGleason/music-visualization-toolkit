@@ -1,0 +1,1 @@
+Trial21→22 boundary: frame1700, bar43.3.0 (~70.833s), another22frames earlier than v059. Intended after first oh echo; echo timing metadata approximate, review by ear. Shot21=81frames;22=129frames, comedy source135–263. All other cuts unchanged.

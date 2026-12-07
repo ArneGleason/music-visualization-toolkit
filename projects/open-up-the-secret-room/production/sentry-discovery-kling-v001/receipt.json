@@ -1,0 +1,49 @@
+{
+  "status": "completed; pending user review",
+  "model": "Kling 4.0",
+  "mode": "Omni reference",
+  "durationSeconds": 7,
+  "resolution": "1080p",
+  "ratio": "16:9",
+  "credits": 105,
+  "references": [
+    338,
+    64,
+    66,
+    132
+  ],
+  "referenceRoles": [
+    "starting frame",
+    "Harper identity",
+    "Taffy identity",
+    "sentry identity only; old architecture excluded"
+  ],
+  "allUploadsVerifiedBeforeSubmission": true,
+  "shotId": "L2-I132",
+  "editFrames": 84,
+  "fps": 24,
+  "source": "generated/kling-tests/sentry-discovery-v001/sentry-discovery-original-1080p.mp4",
+  "sha256": "1455302a100826a4991d3b2f37a09e261f52ae792bb35d12f1dc8f363ad6a068",
+  "providerUrl": "https://kling.ai/app/creations/grid?ac=1&designerRouteName=all-tools&project=927884373590937657&slotId=958642911955664899&materialId=328558280522850",
+  "probe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_type": "audio",
+        "r_frame_rate": "0/0",
+        "duration": "7.036009",
+        "nb_frames": "305"
+      },
+      {
+        "codec_type": "video",
+        "width": 1920,
+        "height": 1080,
+        "r_frame_rate": "24/1",
+        "duration": "7.041667",
+        "nb_frames": "169"
+      }
+    ]
+  },
+  "review": "Contact sheet: reset and lamp lowering in first~1.5s; unrequested tighter framing around2s; surprise turn~2.5s; apologetic open palm and exchange~3\u20135s. Candidate edit source2\u20135.5s (48\u2013131 inclusive) avoids reset; user review required. No automatic retry."
+}

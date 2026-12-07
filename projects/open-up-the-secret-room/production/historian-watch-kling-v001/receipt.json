@@ -1,0 +1,51 @@
+{
+  "status": "user approved in v080 context",
+  "shotNumber": 46,
+  "shotId": "L13-I228",
+  "model": "Kling 4.0",
+  "mode": "Omni reference",
+  "durationSeconds": 9,
+  "resolution": "1080p",
+  "ratio": "16:9",
+  "credits": 135,
+  "references": [
+    228,
+    187,
+    64,
+    66,
+    230
+  ],
+  "allUploadsVerifiedBeforeSubmission": true,
+  "editFrames": 167,
+  "fps": 24,
+  "source": "generated/kling-tests/historian-watch-v001/historian-watch-original-1080p.mp4",
+  "sha256": "37b89dc9233b559083dbae5bfdb216f15b50113f3a40733990449db7b6e182b5",
+  "providerUrl": "https://kling.ai/app/creations/grid?ac=1&designerRouteName=all-tools&project=927884373590937657&slotId=958748700615655432&materialId=328583502523835",
+  "review": "Contact sheet sampled once/second: historian studies card then turns toward monitor and lowers card, camera pushes closer. Taffy rises and joins Harper; final monitor shows Taffy left, Harper right beside terminal, with pleading gesture. Monitor rim remains visible. Final composition wider than230 but left/right relationship matches. Full motion review pending, not integrated.",
+  "probe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_type": "audio",
+        "r_frame_rate": "0/0",
+        "nb_frames": "391"
+      },
+      {
+        "codec_type": "video",
+        "width": 1920,
+        "height": 1080,
+        "r_frame_rate": "24/1",
+        "nb_frames": "217"
+      }
+    ]
+  },
+  "edit": {
+    "version": 80,
+    "sourceInFrame": 24,
+    "sourceFrames": 167,
+    "timelineStartFrame": 3673,
+    "timelineEndFrameExclusive": 3840,
+    "incomingDissolveFrames": 12
+  }
+}

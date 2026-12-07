@@ -1,5 +1,5 @@
 {
-  "nextImageNumber": 323,
+  "nextImageNumber": 357,
   "images": [
     {
       "label": "Image 01",
@@ -1965,6 +1965,180 @@
       "title": "Living descent \u2014 airborne cargo over open receiving shelf",
       "path": "generated/storyboard/living-descent-v005/image-327.png",
       "status": "pending user review; no new Kling submission"
+    },
+    {
+      "label": "Image 328",
+      "title": "Circular lift \u2014 inhabited cavern centers and flyer traffic",
+      "path": "generated/storyboard/circular-lift-v002/image-328.png",
+      "status": "revision requested: too close, visible crowds, exaggerated scale and open interiors"
+    },
+    {
+      "label": "Image 329",
+      "title": "Circular lift \u2014 distant enclosed settlements extending downward",
+      "path": "generated/storyboard/circular-lift-v003/image-329.png",
+      "status": "background approved; platform geometry revision requested"
+    },
+    {
+      "label": "Image 330",
+      "title": "Circular lift \u2014 separate docking apron and thin radial deck",
+      "path": "generated/storyboard/circular-lift-v004/image-330.png",
+      "status": "platform geometry approved; left-edge control station requested"
+    },
+    {
+      "label": "Image 331",
+      "title": "Circular lift \u2014 pillar-integrated local control station",
+      "path": "generated/storyboard/circular-lift-v005/image-331.png",
+      "status": "approved shot14 starter"
+    },
+    {
+      "label": "Image 332",
+      "title": "Transport disk standalone design reference \u2014 three views",
+      "path": "generated/environment-development/transport-disk-reference-v001/image-332.png",
+      "status": "revision requested: overhead well misread as flat motif; see333"
+    },
+    {
+      "label": "Image 333",
+      "title": "Transport disk reference \u2014 recessed well corrected in overhead view",
+      "path": "generated/environment-development/transport-disk-reference-v002/image-333.png",
+      "status": "approved transport disk design reference"
+    },
+    {
+      "label": "Image 334",
+      "title": "Shot15 descent \u2014 updated radial disk and cavern settlements",
+      "path": "generated/storyboard/platform-descent-v003/image-334.png",
+      "status": "approved shot15 starter; Kling take1 submitted"
+    },
+    {
+      "label": "Image 335",
+      "title": "Shot16 \u2014 parked disk, generous landing and dim organic guide lights",
+      "path": "generated/storyboard/open-hall-approach-v003/image-335.png",
+      "status": "rejected: disk appears embedded in landing; replaced by336 without disk"
+    },
+    {
+      "label": "Image 336",
+      "title": "Shot16 \u2014 open cavern landing without disk",
+      "path": "generated/storyboard/open-hall-approach-v004/image-336.png",
+      "status": "approved shot16 starter"
+    },
+    {
+      "label": "Image 337",
+      "title": "Performance entrance \u2014 closer environment reference without travelers",
+      "path": "generated/environment-development/performance-entrance-reference-v001/image-337.png",
+      "status": "approved environment reference; used for shot16 animation"
+    },
+    {
+      "label": "Image 338",
+      "title": "Shot24 \u2014 sentry discovery at coherent shadowed performance entrance",
+      "path": "generated/storyboard/sink-on-back-v006/image-338.png",
+      "status": "approved shot24 starter; motion take submitted"
+    },
+    {
+      "label": "Image 339",
+      "title": "Three comedy performers \u2014 shared scale and head reference",
+      "path": "generated/character-development/performer-reference-v001/image-339.png",
+      "status": "approved performer reference"
+    },
+    {
+      "label": "Image 340",
+      "title": "Shot19 \u2014 sheltered watching, Harper signals stay back",
+      "path": "generated/storyboard/come-on-through-v004/image-340.png",
+      "status": "revision requested: Harper hair, pet and performer/audience scale"
+    },
+    {
+      "label": "Image 341",
+      "title": "Shot19 \u2014 shorter Harper hair and audience/pet scale revision",
+      "path": "generated/storyboard/come-on-through-v005/image-341.png",
+      "status": "pending user review"
+    },
+    {
+      "label": "Image 342",
+      "title": "Superseded resynthesis using340; user corrected hair direction while running",
+      "path": "generated/storyboard/come-on-through-v006/image-342.png",
+      "status": "superseded_direction"
+    },
+    {
+      "label": "Image 343",
+      "title": "Superseded resynthesis using122; user requested doorway-only edit while running",
+      "path": "generated/storyboard/come-on-through-v007/image-343.png",
+      "status": "superseded_direction"
+    },
+    {
+      "label": "Image 344",
+      "title": "Pending review: direct122 doorway-only edit; original people, gesture and theater retained",
+      "path": "generated/storyboard/come-on-through-v008/image-344.png",
+      "status": "approved shot19 starter"
+    },
+    {
+      "label": "Image 345",
+      "title": "Shot17 \u2014 smiling close-up with matching curved doorway stone",
+      "path": "generated/storyboard/harper-smile-v004/image-345.png",
+      "status": "approved shot17 starter"
+    },
+    {
+      "label": "Image 346",
+      "title": "Shot18 \u2014 theater reveal matching344 and performer reference",
+      "path": "generated/storyboard/performance-reveal-v009/image-346.png",
+      "status": "pending user review"
+    },
+    {
+      "label": "Image 347",
+      "title": "Shot18 \u2014 open left foreground entrance sightline",
+      "path": "generated/storyboard/performance-reveal-v010/image-347.png",
+      "status": "pending user review"
+    },
+    {
+      "label": "Image 348",
+      "title": "Shot18 \u2014 audience-side close ensemble on flat floor",
+      "path": "generated/storyboard/performance-reveal-v011/image-348.png",
+      "status": "camera approved; anatomy revised in349"
+    },
+    {
+      "label": "Image 349",
+      "title": "Shot18 \u2014 four-arm performer correction",
+      "path": "generated/storyboard/performance-reveal-v012/image-349.png",
+      "status": "pending user review"
+    },
+    {
+      "label": "Image 350",
+      "title": "Shot23 \u2014 quiet laughter with matching layered doorway",
+      "path": "generated/storyboard/quiet-laughter-v002/image-350.png",
+      "status": "approved shot23 starter; motion take submitted"
+    },
+    {
+      "label": "Image 351",
+      "title": "Shot25 \u2014 escorted journey toward waiting chamber",
+      "path": "generated/storyboard/guard-direction-v002/image-351.png",
+      "status": "approved shot25 starter; animation submitted"
+    },
+    {
+      "label": "Image 352",
+      "title": "Shot39 \u2014 closed entrance terminal insert from shot38 last frame",
+      "path": "generated/storyboard/terminal-insert-v002/image-352.png",
+      "status": "approved; shot39 animation submitted"
+    },
+    {
+      "label": "Image 353",
+      "title": "Shot40 \u2014 Harper notices interruption; hand poised at shutoff",
+      "path": "generated/storyboard/terminal-interruption-v001/image-353.png",
+      "status": "pending user review"
+    },
+    {
+      "label": "Image 354",
+      "title": "Shot40 \u2014 restored portly Taffy with relaxed waist",
+      "path": "generated/storyboard/terminal-interruption-v002/image-354.png",
+      "status": "approved; animation submitted"
+    },
+    {
+      "label": "Image 355",
+      "title": "Shot41 \u2014 historian calmly summons them at doorway",
+      "path": "generated/storyboard/historian-doorway-v001/image-355.png",
+      "status": "pending user review"
+    },
+    {
+      "label": "Image 356",
+      "title": "Shot41 \u2014 night room return, empty tray, terminal off",
+      "path": "generated/storyboard/historian-doorway-v003/image-356.png",
+      "status": "pending user review"
     }
   ]
 }

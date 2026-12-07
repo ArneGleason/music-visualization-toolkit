@@ -1,0 +1,59 @@
+{
+  "status": "approved; integrated v075",
+  "shotNumber": 42,
+  "shotId": "L12-I216",
+  "model": "Kling 4.0",
+  "mode": "Omni reference",
+  "durationSeconds": 6,
+  "resolution": "1080p",
+  "ratio": "16:9",
+  "credits": 90,
+  "references": [
+    216,
+    64,
+    66,
+    187,
+    209,
+    210,
+    211
+  ],
+  "allUploadsVerifiedBeforeSubmission": true,
+  "editFrames": 77,
+  "incomingDissolveFrames": 18,
+  "fps": 24,
+  "source": "generated/kling-tests/council-greeting-v001/council-greeting-original-1080p.mp4",
+  "sha256": "a0bd576ab36537840f72df6a59afeecce257fead21ab0addb577b61e36c4fae8",
+  "providerUrl": "https://kling.ai/app/creations/grid?ac=1&designerRouteName=all-tools&project=927884373590937657&slotId=958722879364530211&materialId=328577346526515",
+  "review": "Contact sheet: gentle push, Three settle upper hands by3.5s, historian lowers hand and inclines, visitors bow around3.5\u20134.5s and recover by5s. Later pair glance toward each other. Review full motion before selecting excerpt; current77frame slot plus18frame incoming overlap. No integration yet.",
+  "probe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_type": "audio",
+        "r_frame_rate": "0/0",
+        "nb_frames": "262"
+      },
+      {
+        "codec_type": "video",
+        "width": 1920,
+        "height": 1080,
+        "r_frame_rate": "24/1",
+        "nb_frames": "145"
+      }
+    ]
+  },
+  "animaticSelection": {
+    "version": "v075",
+    "sourceInFrame": 60,
+    "sourceFrames": 85,
+    "incomingDissolveFrames": 12,
+    "alignment": "end",
+    "visibleSourceRange": [
+      48,
+      144
+    ],
+    "fps": 24,
+    "note": "Natural speed source2s through end including incoming dissolve; Council boundary8frames earlier,43 unchanged."
+  }
+}

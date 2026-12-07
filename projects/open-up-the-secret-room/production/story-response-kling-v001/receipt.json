@@ -1,0 +1,49 @@
+{
+  "status": "user approved; selected for animatic",
+  "model": "Kling 4.0",
+  "mode": "Omni reference",
+  "durationSeconds": 5,
+  "resolution": "1080p",
+  "ratio": "16:9",
+  "credits": 75,
+  "references": [
+    190,
+    64,
+    66,
+    187
+  ],
+  "allUploadsVerifiedBeforeSubmission": true,
+  "shotId": "L4-I155",
+  "editFrames": 46,
+  "fps": 24,
+  "source": "generated/kling-tests/story-response-v001/story-response-original-1080p.mp4",
+  "sha256": "403460ff666b946b9d95bd095cd42017348cd09d66a0b5f1019832d73011e45c",
+  "providerUrl": "https://kling.ai/app/creations/grid?ac=1&designerRouteName=all-tools&project=927884373590937657&slotId=958662103383031866&materialId=328562856525431",
+  "probe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_type": "audio",
+        "r_frame_rate": "0/0",
+        "duration": "5.039002",
+        "nb_frames": "219"
+      },
+      {
+        "codec_type": "video",
+        "width": 1920,
+        "height": 1080,
+        "r_frame_rate": "24/1",
+        "duration": "5.041667",
+        "nb_frames": "121"
+      }
+    ]
+  },
+  "review": "Contact-sheet review: Taffy maintains warm broad smile, Harper remains thoughtful with very restrained head movement and later blink. Composition slightly wider than starter. Candidate central excerpt1.25\u20133.167s, subject to playback review; no animatic integration yet.",
+  "animaticSelection": {
+    "version": "v066",
+    "sourceInFrame": 60,
+    "sourceFrames": 46,
+    "fps": 24
+  }
+}

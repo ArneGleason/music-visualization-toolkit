@@ -1,0 +1,42 @@
+{
+  "shotNumber": 43,
+  "shotId": "L12-I223",
+  "model": "Kling 4.0",
+  "mode": "Omni reference",
+  "durationSeconds": 7,
+  "resolution": "1080p",
+  "ratio": "16:9",
+  "credits": 105,
+  "references": [
+    223,
+    64,
+    66
+  ],
+  "editFrames": 112,
+  "fps": 24,
+  "status": "generated; awaiting user review",
+  "correction": "Harper indicates only ant moon then lowers hand; Taffy alone indicates blue destination. Entire take regenerated; no masking.",
+  "allUploadsVerifiedBeforeSubmission": true,
+  "source": "generated/kling-tests/council-explanation-v002/council-explanation-original-1080p.mp4",
+  "sha256": "2ca2d7ca0016a3af0b19afa873d92206dcda5730d8c1af38a0034813f1cecf2c",
+  "providerUrl": "https://kling.ai/app/creations/grid?ac=1&designerRouteName=all-tools&project=927884373590937657&slotId=958728890984312867&materialId=328578779531841",
+  "review": "Contact sheet confirms Harper indicates only ochre moon, lowers hand around2.5s; Taffy points blue around3s and appeals while Harper listens. No Harper cross-display reach. Await full-motion user review and112frame trim; no integration.",
+  "probe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_type": "audio",
+        "r_frame_rate": "0/0",
+        "nb_frames": "305"
+      },
+      {
+        "codec_type": "video",
+        "width": 1920,
+        "height": 1080,
+        "r_frame_rate": "24/1",
+        "nb_frames": "169"
+      }
+    ]
+  }
+}

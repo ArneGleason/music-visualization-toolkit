@@ -1,0 +1,55 @@
+{
+  "status": "approved in v078 context; quarter-second entry retained",
+  "shotNumber": 44,
+  "shotId": "L12-I225",
+  "model": "Kling 4.0",
+  "mode": "Omni reference",
+  "durationSeconds": 5,
+  "resolution": "1080p",
+  "ratio": "16:9",
+  "credits": 75,
+  "references": [
+    225,
+    209,
+    210
+  ],
+  "allUploadsVerifiedBeforeSubmission": true,
+  "editFrames": 72,
+  "fps": 24,
+  "reason": "Take1 reads as discussion in animatic. User requests Stability looking directly at camera, ignoring Expression, horizontal palm-down chop/sweep and sustained open rigid beak.",
+  "source": "generated/kling-tests/council-refusal-v002/council-refusal-original-1080p.mp4",
+  "sha256": "992be07c26409cc5c57c6532721d5ed05fd36b9a6845a45307dd494840229603",
+  "providerUrl": "https://kling.ai/app/creations/grid?ac=1&designerRouteName=all-tools&project=927884373590937657&slotId=958739510773301286&materialId=328581311535832",
+  "review": "Sampled contact sheet: Stability faces camera by0.5s; arm sweeps across chest around1.5\u20132s; visible open beak through roughly2\u20133.5s, then closes. Expression watches and lowers her appeal. Needs full-motion user review. Not integrated; v077 retains take1.",
+  "probe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_type": "audio",
+        "r_frame_rate": "0/0",
+        "nb_frames": "219"
+      },
+      {
+        "codec_type": "video",
+        "width": 1920,
+        "height": 1080,
+        "r_frame_rate": "24/1",
+        "nb_frames": "121"
+      }
+    ]
+  },
+  "edit": {
+    "version": 78,
+    "sourceInFrame": 6,
+    "sourceFrames": 72,
+    "timelineStartFrame": 3533,
+    "timelineEndFrameExclusive": 3605
+  },
+  "alternateEdit": {
+    "sourceInFrame": 24,
+    "sourceFrames": 72,
+    "note": "User fallback; not rendered"
+  },
+  "userVerdict": "Pause works well; retain quarter-second source entry."
+}

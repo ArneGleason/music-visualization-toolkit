@@ -1,0 +1,12 @@
+{
+  "imageNumber": 337,
+  "tool": "built-in image_gen",
+  "status": "approved_reference",
+  "purpose": "Closer entrance reference without Harper or Taffy, not a replacement starter.",
+  "output": "generated/environment-development/performance-entrance-reference-v001/image-337.png",
+  "prompt": "production/performance-entrance-reference-v001/image.prompt.txt",
+  "references": [
+    "generated/storyboard/open-hall-approach-v004/image-336.png",
+    "generated/storyboard/performance-reveal-v008/image-120.png"
+  ]
+}

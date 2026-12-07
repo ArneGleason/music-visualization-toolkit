@@ -1,0 +1,49 @@
+{
+  "status": "user approved; integrated v077 provisional trim",
+  "shotNumber": 45,
+  "shotId": "L12-I226",
+  "model": "Kling 4.0",
+  "mode": "Omni reference",
+  "durationSeconds": 5,
+  "resolution": "1080p",
+  "ratio": "16:9",
+  "credits": 75,
+  "references": [
+    226,
+    64,
+    66
+  ],
+  "allUploadsVerifiedBeforeSubmission": true,
+  "editFrames": 68,
+  "fps": 24,
+  "acting": "Taffy protests; Harper rests nearest hand on his near shoulder to stop him; his protest falters. Harper remains serious and thinking.",
+  "source": "generated/kling-tests/council-reaction-v001/council-reaction-original-1080p.mp4",
+  "sha256": "a00102427b9283fef344b55ff434d91cde34eca97df443d7b43559c5c0a031c9",
+  "providerUrl": "https://kling.ai/app/creations/grid?ac=1&designerRouteName=all-tools&project=927884373590937657&slotId=958736635179446325&materialId=328580626530236",
+  "review": "Sampled contact sheet: protest underway by0.5s, Harper turns at1s and touches shoulder around2s, Taffy looks to her and lowers hands by3.5s, gaze downcast by4s. Hand remains on shoulder. Full motion and trim await user review; not integrated.",
+  "probe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_type": "audio",
+        "r_frame_rate": "0/0",
+        "nb_frames": "219"
+      },
+      {
+        "codec_type": "video",
+        "width": 1920,
+        "height": 1080,
+        "r_frame_rate": "24/1",
+        "nb_frames": "121"
+      }
+    ]
+  },
+  "edit": {
+    "version": 77,
+    "sourceInFrame": 24,
+    "sourceFrames": 68,
+    "timelineStartFrame": 3605,
+    "timelineEndFrameExclusive": 3673
+  }
+}

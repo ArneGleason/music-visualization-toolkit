@@ -1,0 +1,1 @@
+19→20 iris reversed to edges-in: incoming cockpit fills from perimeter toward center.21→22 remains center-out. Same16frames, centered8+8, feather0.08. All musical timing and clip selections unchanged.

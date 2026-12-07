@@ -1,0 +1,1 @@
+Matched center-out circular reveals at19→20 and21→22.16frames (0.667s),8 either side of existing cuts, feather8% of half-diagonal. Both sources keep moving through retained handles.20→21 straight cut. All timings/source selections unchanged.

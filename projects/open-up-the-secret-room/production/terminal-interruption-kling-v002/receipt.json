@@ -1,0 +1,48 @@
+{
+  "status": "approved; integrated v071 for pacing review",
+  "model": "Kling 4.0",
+  "mode": "Omni reference",
+  "durationSeconds": 5,
+  "resolution": "1080p",
+  "ratio": "16:9",
+  "credits": 75,
+  "references": [
+    354,
+    64,
+    66
+  ],
+  "allUploadsVerifiedBeforeSubmission": true,
+  "shotId": "L11-REACTION",
+  "editFrames": 58,
+  "fps": 24,
+  "correction": "Doorway is immediately off frame RIGHT beside terminal, not behind pair. Both look right; no new door.",
+  "source": "generated/kling-tests/terminal-interruption-v002/terminal-interruption-original-1080p.mp4",
+  "sha256": "16eb471db7596cd8a677b3a7df28a6f1bfb215b58040958781f06c7a9a9d1c77",
+  "providerUrl": "https://kling.ai/app/creations/grid?ac=1&designerRouteName=all-tools&project=927884373590937657&slotId=958681195901632518&materialId=328567408313444",
+  "probe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_type": "audio",
+        "r_frame_rate": "0/0",
+        "nb_frames": "219"
+      },
+      {
+        "codec_type": "video",
+        "width": 1920,
+        "height": 1080,
+        "r_frame_rate": "24/1",
+        "nb_frames": "121"
+      }
+    ]
+  },
+  "review": "Screen blanks around1s after amber tap; both look off frame right by1.5\u20132s. No rear door introduced. Candidate58frame edit source8\u201365 inclusive (0.333\u20132.750s), subject to playback review.",
+  "animaticSelection": {
+    "version": "v071",
+    "sourceInFrame": 12,
+    "sourceFrames": 58,
+    "fps": 24,
+    "reason": "User requested half-second entry to judge against preceding shot."
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "imageNumber": 346,
+  "shotId": "L2-I120",
+  "displayShot": 18,
+  "tool": "built-in image_gen",
+  "status": "pending_user_review",
+  "source": "/Users/arnegleason/.codex/generated_images/01a213d6-5dc3-7223-bfcc-c98aad91d8a8/exec-43c1671c-a409-4a59-991c-94d9142f99df.png",
+  "output": "generated/storyboard/performance-reveal-v009/image-346.png",
+  "prompt": "production/performance-reveal-v009/image.prompt.txt",
+  "references": [
+    "generated/storyboard/performance-reveal-v008/image-120.png",
+    "generated/storyboard/come-on-through-v008/image-344.png",
+    "generated/character-development/performer-reference-v001/image-339.png"
+  ],
+  "review": "Wide populated amphitheater reveal recalibrated with shot19 and performer sheet. Crowd reads as ant ensemble, three actors and pet clear. Pending user scale/anatomy review; canonical still120."
+}

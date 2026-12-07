@@ -1,0 +1,1 @@
+Secret Room checkpoint through animatic v080. Includes new stills and character/environment references; prompts, directions, edit snapshots and continuation notes are in the repository. Videos and assembled renders are excluded and retained locally. Archive SHA-256: 2eb3ccc9000a70871ae4a62384dc7fcff337d85b3dced9c6bed3a714ea97727e

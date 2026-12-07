@@ -1,0 +1,1 @@
+Shot40 only: luma reduction below Y186 with smooth sine-shaped falloff; peak reduction28 code values. Chroma untouched, highlight code values186–255 unchanged. Source retained, no timing changes. before.png and graded-luma.png show sourceframe40. graded.png is an unused RGB-curve comparison.
